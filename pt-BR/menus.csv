@@ -1,0 +1,433 @@
+english,text
+"And here's a free memory crystal, kupo! If you want|to mimic, come ask me!","E aqui está um cristal da|memória de graça, kupo!|Se quiser imitar, fale comigo!"
+I'll stop mimicking now.,Vou parar de imitar.
+I want to mimic.,Quero imitar.
+Clavat,Clavat
+Lilty,Lilty
+Yuke,Yuke
+Selkie,Selkie
+Yes,Sim
+No,Não
+Multiplayer,Multijogador
+Local,Local
+Online,Online
+Travel with friends on other PCs.,Viaje com amigos em outros PCs.
+Play together on this PC.,Joguem juntos neste PC.
+Update Available,Nova versão
+The download page is open in your browser.,A página de download abriu no navegador.
+"To join a caravan from the web page, go back to the title first, then use the link again.","Para entrar em uma caravana pelo site, volte à tela de título e use o link de novo."
+more above,mais acima
+more below,mais abaixo
+Choose a Server,Escolha um servidor
+There are no servers in servers.txt.,Não há servidores em servers.txt.
+Your own server,Seu próprio servidor
+Australia,Austrália
+New York,Nova York
+Offline,Offline
+No answer right now,Sem resposta agora
+Looking...,Procurando...
+Outdated client,Jogo antigo
+Outdated server,Servidor antigo
+Older than v0.3.0,Anterior à v0.3.0
+1 caravan,1 caravana
+This server comes with the game.,Este servidor vem com o jogo.
+"Remove this server from the list?
+Your caravans stay on this PC.","Remover este servidor da lista?
+Suas caravanas continuam neste PC."
+This server does not answer right now. Please try again later.,Este servidor não está respondendo agora. Tente de novo mais tarde.
+Travelling to the server...,Viajando até o servidor...
+You are with this caravan already.,Você já está com esta caravana.
+Join a Caravan,Entrar em uma caravana
+Your Caravans,Suas caravanas
+Nobody is playing on this server right now.,Ninguém está jogando neste servidor agora.
+Caravans appear here while somebody is with them.,As caravanas aparecem aqui quando há alguém com elas.
+Join a caravan,Entrar em uma caravana
+Create a caravan,Criar uma caravana
+1 caravan is open,1 caravana aberta
+No saved progress yet,Nada salvo ainda
+Has not set out yet,Ainda não partiu
+In camp,No acampamento
+Nobody in camp,Acampamento vazio
+New Caravan,Nova caravana
+Name,Nome
+Crest,Brasão
+Password,Senha
+Options,Opções
+None,Nenhuma
+Standard,Padrão
+Your own,Do seu jeito
+Create,Criar
+"The name everyone sees, and the name of your village.","O nome que todos veem, e também o da sua aldeia."
+"LEFT, RIGHT: Choose the crest.","ESQUERDA, DIREITA: Escolher o brasão."
+New members need it once. Leave it empty to let everyone in.,Novos membros a usam uma vez. Deixe vazia para todos entrarem.
+Caravan name,Nome da caravana
+Password (empty: everyone may join),Senha (vazia: qualquer um entra)
+Give your caravan a name first.,Primeiro dê um nome à sua caravana.
+Creating the caravan...,Criando a caravana...
+The caravan could not be deleted.,Não foi possível apagar a caravana.
+Asking for a place...,Pedindo um lugar...
+Joining the caravan...,Entrando na caravana...
+Nobody is with that caravan any more.,Não há mais ninguém com essa caravana.
+Space,Espaço
+Erase,Apagar
+Done,Pronto
+The character could not be saved to this PC.,Não foi possível salvar o personagem neste PC.
+There is no room for another character.,Não há lugar para outro personagem.
+This character is away on another memory card.,"Este personagem está fora, em outro Memory Card."
+A friend is choosing a character.,Alguém está escolhendo um personagem.
+The caravan is in camp.,A caravana está no acampamento.
+getting ready,se preparando
+travelling,viajando
+in camp,presente
+away,ausente
+Full,Cheia
+A: Join,A: Entrar
+Join Your Friends,Ir até os amigos
+Set Out,Partir
+Leave the caravan's camp?,Sair do acampamento da caravana?
+Getting the caravan ready...,Preparando a caravana...
+This caravan has no saved progress yet and starts from the beginning. Watch the opening?,Esta caravana ainda não tem nada salvo e começa do início. Assistir à abertura?
+Changing the options...,Mudando as opções...
+The caravan sets out...,A caravana parte...
+Players,Jogadores
+Prizes,Prêmios
+Loot,Espólio
+Moogle,Moogle
+Chalice's circle,Círculo do cálice
+Up to 3,Até 3
+Up to 4,Até 4
+Shared,Em comum
+One each,Um para cada
+Off,Desligado
+Fast,Rápido
+Original,Original
+"How many may play together, those on one PC included.","Quantos podem jogar juntos, contando os do mesmo PC."
+"After a level, several players may choose the same prize.","Depois da fase, vários podem escolher o mesmo prêmio."
+After a level you choose in turn. Each prize goes to one player.,"Depois da fase, um por vez escolhe. Cada prêmio é de um só."
+Every PC gets its own. Artefacts and quest items go to whoever is first.,Cada PC recebe os seus. Artefatos e itens de missão: de quem pegar antes.
+What monsters and chests drop goes to whoever is first.,O que sai de monstros e baús é de quem pegar primeiro.
+He stays away. One of you has to carry the chalice.,Ele não vem. Um de vocês tem que levar o cálice.
+"He carries the chalice, keeps up with your group and stops right in its middle.","Ele leva o cálice, acompanha o grupo e para bem no meio de vocês."
+"He carries the chalice and follows the host, as in the original game.","Ele leva o cálice e segue o líder, como no jogo original."
+How far the chalice keeps the miasma away.,Até onde o cálice afasta o miasma.
+Caravan Options,Opções da caravana
+Mimic,Imitar
+Choose,Escolher
+"Another look for your character, or somebody else's. Moogles know how, too.","Outro visual para o seu personagem, ou o de outra pessoa. Os Moogles também sabem."
+One moment...,Um momento...
+"LEFT, RIGHT: Change","ESQUERDA, DIREITA: Mudar"
+By Name,Por nome
+By Tribe,Por tribo
+Your own look,Seu visual
+New look,Novo visual
+Confirm,Confirmar
+Locked,Bloqueado
+"Finish the game, with any caravan",Termine o jogo com qualquer caravana
+Black Knight,Cavaleiro Negro
+Princess Fiona,Princesa Fiona
+Marr's Pass,Passo de Marr
+"Tipa, Fields of Fum","Tipa, Campos de Fum"
+"Alfitaria, Shella","Alfitaria, Shella"
+"Jegon River, River Belle Path, Leuda","Rio Jegon, Trilha River Belle, Leuda"
+"Port Tipa, Mushroom Forest, Daemon's Court","Porto de Tipa, Floresta dos Cogumelos, Corte do Demônio"
+"Mt. Kilanda, Veo Lu Sluice, Selepation Cave","Monte Kilanda, Comporta de Veo Lu, Caverna Selepation"
+"Goblin Wall, Lynari Desert, Conall Curach","Muralha dos Goblins, Deserto de Lynari, Conall Curach"
+"Cathuriges, Tida, Moschet Manor","Cathuriges, Tida, Mansão Moschet"
+"Rebena Te Ra, Mt. Vellenge, Mag Mell","Rebena Te Ra, Monte Vellenge, Mag Mell"
+Goblin Wall,Muralha dos Goblins
+the Mine of Cathuriges,Mina de Cathuriges
+Mt. Kilanda,Monte Kilanda
+the Lynari Desert,Deserto de Lynari
+Conall Curach,Conall Curach
+Rebena Te Ra,Rebena Te Ra
+You lead the way,Você vai na frente
+You are the host now.,Agora você lidera a caravana.
+The caravan moves on...,A caravana segue viagem...
+No players here,Ninguém aqui
+1 player here,1 jogador aqui
+Your friends are on the world map.,Seus amigos estão no mapa-múndi.
+"The host has saved. Your character is saved, too.",O líder salvou. Seu personagem também está salvo.
+Your character could not be saved to this PC!,Não foi possível salvar seu personagem no PC!
+The caravan's progress could not be saved to this PC!,Não foi possível salvar o progresso da caravana no PC!
+The caravan's new progress could not be saved to this PC!,Não foi possível salvar o novo progresso da caravana!
+The caravan's options could not be saved to this PC!,Não foi possível salvar as opções da caravana no PC!
+Connection lost. Trying to get back to your friends...,Conexão perdida. Tentando voltar aos seus amigos...
+No connection to the server. Your progress is saved on this PC.,Sem conexão com o servidor. Seu progresso fica salvo no PC.
+You have left the caravan online. Your progress is saved on this PC.,Você saiu da caravana online. Seu progresso fica salvo no PC.
+Connected again.,Conectado de novo.
+The server is out of reach. Your progress is saved on this PC and sent later.,Servidor fora de alcance. Seu progresso fica no PC e é enviado depois.
+"The caravan's progress is saved, and every traveller has it.","O progresso da caravana está salvo, e todos o receberam."
+What you saved while cut off is put away in caravans/backup.,O que você salvou sem conexão está em caravans/backup.
+Characters are managed in the caravan's camp while you play online.,"No jogo online, os personagens são trocados no acampamento."
+You have fallen! A friend standing close to you can help you up.,Você caiu! Um amigo bem perto de você pode levantar você.
+Fused spells come apart with others around. Cast them together!,"Com mais gente, as magias fundidas se separam. Lancem juntos!"
+A friend was quicker.,Alguém foi mais rápido.
+A friend,Alguém
+There are no prizes left.,Não sobrou nenhum prêmio.
+Game paused,Jogo pausado
+Game not paused,Jogo não pausado
+Paused,Pausado
+Not paused,Não pausado
+The connection to the server was lost.,A conexão com o servidor foi perdida.
+The server cannot be reached.,Não foi possível alcançar o servidor.
+The server gave no answer.,O servidor não respondeu.
+There is no connection to the server right now.,Não há conexão com o servidor agora.
+The caravan is damaged.,A caravana está danificada.
+The caravan on this PC is damaged.,A caravana neste PC está danificada.
+The caravan's progress is damaged.,O progresso da caravana está danificado.
+The caravan could not be saved to this PC.,Não foi possível salvar a caravana neste PC.
+You are banned from this server.,Você foi banido deste servidor.
+The server's admin has disconnected you.,O administrador do servidor desconectou você.
+This character joined from somewhere else.,Este personagem entrou a partir de outro lugar.
+Join a caravan first.,Primeiro entre em uma caravana.
+Too many wrong passwords. Wait a few minutes.,Muitas senhas erradas. Espere alguns minutos.
+That password is not right.,Essa senha não está certa.
+The server is busy. Try again in a moment.,O servidor está ocupado. Tente de novo daqui a pouco.
+This server has no room for more caravans.,Este servidor não tem lugar para mais caravanas.
+Too many new caravans. Try again later.,Muitas caravanas novas. Tente de novo mais tarde.
+This caravan is full: it has no room for more members.,Esta caravana está cheia: não cabem mais membros.
+This server is full.,Este servidor está cheio.
+Only the host can change the caravan's options.,Só o líder pode mudar as opções da caravana.
+"The caravan goes on with the host's progress. To play yours, open the caravan first.","A caravana segue com o progresso do líder. Para jogar o seu, abra a caravana primeiro."
+"The caravan moved on without you. Your version is kept on this PC; to play it, open the caravan first.","A caravana seguiu sem você. Sua versão fica neste PC; para jogá-la, abra a caravana primeiro."
+The players are damaged.,Os dados dos jogadores estão danificados.
+The save data is damaged.,Os dados salvos estão danificados.
+The save data has the wrong size.,Os dados salvos têm o tamanho errado.
+The number of players is not valid.,O número de jogadores não é válido.
+The caravan's options are not valid.,As opções da caravana não são válidas.
+The character,Personagem
+The character's name,Nome do personagem
+The caravan,Caravana
+The caravan's name,Nome da caravana
+The crest,Brasão
+The password,Senha
+The date,Data
+The save,Dados salvos
+The year,Ano
+The number of players,Número de jogadores
+The rule for prizes,Regra dos prêmios
+The rule for loot,Regra do espólio
+The rule for the moogle,Regra do Moogle
+The size of the chalice's circle,Círculo do cálice
+The moogle's speed,Velocidade do Moogle
+F1: Controls,F1: Controles
+Controls,Controles
+Move,Andar
+"Use the command, confirm","Usar o comando, confirmar"
+"Pick up, put down, cancel","Pegar, largar, cancelar"
+Next command,Próximo comando
+Previous command,Comando anterior
+Menu,Menu
+Moogle carries the chalice (alone),Moogle leva o cálice (1 jogador)
+"Menu, skip a scene","Menu, pular uma cena"
+"Caravan options (menu, map)","Opções da caravana (menu, mapa)"
+The game's own texts show the buttons of a GameCube controller:,Os textos do jogo mostram os botões do controle de GameCube:
+F1: Close      F10: Change the buttons,F1: Fechar      F10: Trocar os botões
+Keyboard,Teclado
+Controller,Controle
+Arrow keys,Setas
+Left stick,Analógico esq.
+Right stick,Analógico dir.
+Cross,Xis
+Circle,Círculo
+Square,Quadrado
+Triangle,Triângulo
+Cross up,Cruz cima
+Cross down,Cruz baixo
+Cross left,Cruz esq.
+Cross right,Cruz dir.
+Up,Cima
+Down,Baixo
+Left,Esquerda
+Right,Direita
+Left Shift,Shift esq.
+Right Shift,Shift dir.
+Left Ctrl,Ctrl esq.
+Right Ctrl,Ctrl dir.
+Left Alt,Alt esq.
+Right Alt,Alt dir.
+"Player {}   {}, Blacksmith's family   {}: Travel   {}: Back","Jogador {}   {}, família de ferreiro   {}: Viajar   {}: Voltar"
+"Player {}   {}, Blacksmith's family   Plays already","Jogador {}   {}, família de ferreiro   Já está jogando"
+"Player {}   {}, Tailor's family   {}: Travel   {}: Back","Jogador {}   {}, família de alfaiate   {}: Viajar   {}: Voltar"
+"Player {}   {}, Tailor's family   Plays already","Jogador {}   {}, família de alfaiate   Já está jogando"
+"Player {}   {}, Farmer's family   {}: Travel   {}: Back","Jogador {}   {}, família de agricultor   {}: Viajar   {}: Voltar"
+"Player {}   {}, Farmer's family   Plays already","Jogador {}   {}, família de agricultor   Já está jogando"
+"Player {}   {}, Rancher's family   {}: Travel   {}: Back","Jogador {}   {}, família de pecuarista   {}: Viajar   {}: Voltar"
+"Player {}   {}, Rancher's family   Plays already","Jogador {}   {}, família de pecuarista   Já está jogando"
+"Player {}   {}, Miller's family   {}: Travel   {}: Back","Jogador {}   {}, família de moleiro   {}: Viajar   {}: Voltar"
+"Player {}   {}, Miller's family   Plays already","Jogador {}   {}, família de moleiro   Já está jogando"
+"Player {}   {}, Fisherman's family   {}: Travel   {}: Back","Jogador {}   {}, família de pescador   {}: Viajar   {}: Voltar"
+"Player {}   {}, Fisherman's family   Plays already","Jogador {}   {}, família de pescador   Já está jogando"
+"Player {}   {}, Merchant's family   {}: Travel   {}: Back","Jogador {}   {}, família de mercador   {}: Viajar   {}: Voltar"
+"Player {}   {}, Merchant's family   Plays already","Jogador {}   {}, família de mercador   Já está jogando"
+"Player {}   {}, Alchemist's family   {}: Travel   {}: Back","Jogador {}   {}, família de alquimista   {}: Viajar   {}: Voltar"
+"Player {}   {}, Alchemist's family   Plays already","Jogador {}   {}, família de alquimista   Já está jogando"
+"{}, Blacksmith's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de ferreiro   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Blacksmith's family   {}: Travel   {}: Farewell","{}, família de ferreiro   {}: Viajar   {}: Despedida"
+"{}, Tailor's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de alfaiate   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Tailor's family   {}: Travel   {}: Farewell","{}, família de alfaiate   {}: Viajar   {}: Despedida"
+"{}, Farmer's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de agricultor   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Farmer's family   {}: Travel   {}: Farewell","{}, família de agricultor   {}: Viajar   {}: Despedida"
+"{}, Rancher's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de pecuarista   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Rancher's family   {}: Travel   {}: Farewell","{}, família de pecuarista   {}: Viajar   {}: Despedida"
+"{}, Miller's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de moleiro   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Miller's family   {}: Travel   {}: Farewell","{}, família de moleiro   {}: Viajar   {}: Despedida"
+"{}, Fisherman's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de pescador   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Fisherman's family   {}: Travel   {}: Farewell","{}, família de pescador   {}: Viajar   {}: Despedida"
+"{}, Merchant's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de mercador   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Merchant's family   {}: Travel   {}: Farewell","{}, família de mercador   {}: Viajar   {}: Despedida"
+"{}, Alchemist's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de alquimista   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Alchemist's family   {}: Travel   {}: Farewell","{}, família de alquimista   {}: Viajar   {}: Despedida"
+Player {}   {}: Create a character   {}: Back,Jogador {}   {}: Criar um personagem   {}: Voltar
+"{}: Create a character   {}: Back   L, R: Page {} of {}","{}: Criar um personagem   {}: Voltar   L, R: Página {} de {}"
+{}: Create a character   {}: Back,{}: Criar um personagem   {}: Voltar
+"Player {}: Type, or {}: Choose   {}: Erase   {}: Done","Jogador {}: Digite, ou {}: Escolher   {}: Apagar   {}: Pronto"
+Player {}   {}: Choose   {}: Back,Jogador {}   {}: Escolher   {}: Voltar
+Player {} on {}'s PC is still getting ready. Go without them? They follow as soon as they are ready.,O jogador {} no PC de {} ainda está se preparando. Partir assim mesmo? Ele vai atrás assim que estiver pronto.
+Player {},Jogador {}
+"Type on your keyboard, or {}: Choose   {}: Erase   {}: Done","Digite no teclado, ou {}: Escolher   {}: Apagar   {}: Pronto"
+{}: Travel there   {}: Remove   {}: Back,{}: Viajar até lá   {}: Remover   {}: Voltar
+{}: Travel there   {}: Back,{}: Viajar até lá   {}: Voltar
+{}: Join this caravan   {}: Back,{}: Entrar nesta caravana   {}: Voltar
+{}: Continue   {}: Delete   {}: Back,{}: Continuar   {}: Apagar   {}: Voltar
+{}: See who is playing   {}: Back,{}: Ver quem está jogando   {}: Voltar
+{}: Create your own caravan   {}: Back,{}: Criar sua própria caravana   {}: Voltar
+{}: Create the caravan   {}: Back,{}: Criar a caravana   {}: Voltar
+"{}: Players, prizes, loot, the moogle and the chalice. You can change them later, too.","{}: Jogadores, prêmios, espólio, o Moogle e o cálice. Você pode mudar depois também."
+"LEFT, RIGHT: Change   {}: Done","ESQUERDA, DIREITA: Mudar   {}: Pronto"
+Only the caravan's host can change these.   {}: Back,Só o líder da caravana pode mudar isto.   {}: Voltar
+This needs the connection to the server.   {}: Back,Isto precisa da conexão com o servidor.   {}: Voltar
+Begin on the world map.   {}: Options,Comece no mapa-múndi.   {}: Opções
+Go straight to where your friends are.   {}: Options,Vá direto para onde seus amigos estão.   {}: Opções
+{}: Go to your friends   {}: Options   {}: Leave the camp,{}: Ir até os amigos   {}: Opções   {}: Sair do acampamento
+{}: Set out   {}: Options   {}: Leave the camp,{}: Partir   {}: Opções   {}: Sair do acampamento
+{}: Options   {}: Leave the camp,{}: Opções   {}: Sair do acampamento
+"{}: Confirm   {}: Back   {}: Order   L, R: Page","{}: Confirmar   {}: Voltar   {}: Ordem   L, R: Página"
+{}: Decide   {}: No,{}: Decidir   {}: Não
+{}: Choose   {}: Back,{}: Escolher   {}: Voltar
+{}: Continue,{}: Continuar
+{}: Caravan options,{}: Opções da caravana
+{}: Party & Menu,{}: Grupo e menu
+{}: Mimic,{}: Imitar
+{}: Skip the opening   {},{}: Pular a abertura   {}
+{}: Skip the opening,{}: Pular a abertura
+{}: Skip the intro   {},{}: Pular a introdução   {}
+{}: green A   {}: red B   {}: Y   {}: X   {}: Start,{}: A verde   {}: B vermelho   {}: Y   {}: X   {}: Start
+{}: Back,{}: Voltar
+"Your game: v{}, for servers v{}","Seu jogo: v{}, para servidores v{}"
+Your game is too old for v{},Seu jogo é antigo para v{}
+Still has v{},Ainda tem a v{}
+"Outdated client. This server has version {}, and your game (v{}) is made for servers of version {}. Please update the game.","Jogo desatualizado. Este servidor tem a versão {}, e o seu jogo (v{}) é feito para servidores da versão {}. Atualize o jogo."
+Outdated client. This server needs version {} of the game.,Jogo desatualizado. Este servidor precisa da versão {} do jogo.
+"Outdated server. It is from before version 0.3.0, and your game (v{}) is made for servers of version {}.","Servidor desatualizado. Ele é anterior à versão 0.3.0, e o seu jogo (v{}) é feito para servidores da versão {}."
+"Outdated server. It has version {}, and your game (v{}) is made for servers of version {}.","Servidor desatualizado. Ele tem a versão {}, e o seu jogo (v{}) é feito para servidores da versão {}."
+"Outdated server. It runs version {}, and your game is version {}.","Servidor desatualizado. Ele usa a versão {}, e o seu jogo é a versão {}."
+{} caravans are open,{} caravanas abertas
+{} caravans,{} caravanas
+Password of {},Senha de {}
+"Delete {} from this PC?
+Other members keep their copies, and your characters stay.","Apagar {} deste PC?
+Os outros membros mantêm suas cópias, e seus personagens ficam."
+"Say farewell to {}?
+This removes the character from this PC.","Despedir-se de {}?
+Isto remove o personagem deste PC."
+"The caravan goes on with the host's progress (year {}). Yours (year {}) becomes a backup when you set out. To play yours, be the first in the camp.","A caravana segue com o progresso do líder (ano {}). O seu (ano {}) vira uma cópia de segurança quando você partir. Para jogar o seu, chegue antes de todos ao acampamento."
+Eight characters belong to {}'s party already.,O grupo de {} já tem oito personagens.
+"This caravan is on a server that is not in your list: {}. If you trust it, add it to servers.txt in the game's folder and use the link again.","Esta caravana está em um servidor que não está na sua lista: {}. Se você confia nele, adicione-o ao servers.txt na pasta do jogo e use o link de novo."
+Leave {} and join the caravan from the web page?,Sair de {} e entrar na caravana do site?
+"Year {}, 1 member, joined","Ano {}, 1 membro, você participa"
+"Year {}, 1 member, password","Ano {}, 1 membro, com senha"
+"Year {}, 1 member, open to all","Ano {}, 1 membro, aberta a todos"
+"Year {}, 1 member, played today","Ano {}, 1 membro, jogada hoje"
+"Year {}, 1 member, played yesterday","Ano {}, 1 membro, jogada ontem"
+"Year {}, 1 member, played {} days ago","Ano {}, 1 membro, jogada há {} dias"
+"Year {}, {} members, joined","Ano {}, {} membros, você participa"
+"Year {}, {} members, password","Ano {}, {} membros, com senha"
+"Year {}, {} members, open to all","Ano {}, {} membros, aberta a todos"
+"Year {}, {} members, played today","Ano {}, {} membros, jogada hoje"
+"Year {}, {} members, played yesterday","Ano {}, {} membros, jogada ontem"
+"Year {}, {} members, played {} days ago","Ano {}, {} membros, jogada há {} dias"
+"Year {}, shared prizes, {} players","Ano {}, prêmios em comum, {} jogadores"
+"Year {}, shared prizes","Ano {}, prêmios em comum"
+"Year {}, {} players","Ano {}, {} jogadores"
+Year {},Ano {}
+"{} players, full","{} jog., cheia"
+{} friends are choosing a character.,{} amigos estão escolhendo um personagem.
+{} and {} more are travelling.,{} e mais {} estão viajando.
+{} is travelling.,{} está viajando.
+{} is travelling,{} está viajando
+{} in camp,{} no acampamento
+in camp (+{}),presente (+{})
+travelling (+{}),viajando (+{})
+and {} more,e mais {}
+"{} sets out, and you go along...","{} parte, e você vai junto..."
+"You set out together with {}, the host.","Você parte com {}, que lidera a caravana."
+< Up to {} >,< Até {} >
+< {} >,< {} >
+Up to {},Até {}
+"Players: {}, Prizes: {}, Loot: {}, Moogle: {}, Chalice's circle: {}","Jogadores: {}, Prêmios: {}, Espólio: {}, Moogle: {}, Círculo do cálice: {}"
+"Players: {}, Prizes: {}, Loot: {}, Moogle: {}","Jogadores: {}, Prêmios: {}, Espólio: {}, Moogle: {}"
+"Players: {}, Prizes: {}, Loot: {}, Chalice's circle: {}","Jogadores: {}, Prêmios: {}, Espólio: {}, Círculo do cálice: {}"
+"Players: {}, Prizes: {}, Moogle: {}, Chalice's circle: {}","Jogadores: {}, Prêmios: {}, Moogle: {}, Círculo do cálice: {}"
+"Players: {}, Loot: {}, Moogle: {}, Chalice's circle: {}","Jogadores: {}, Espólio: {}, Moogle: {}, Círculo do cálice: {}"
+"Prizes: {}, Loot: {}, Moogle: {}, Chalice's circle: {}","Prêmios: {}, Espólio: {}, Moogle: {}, Círculo do cálice: {}"
+"Players: {}, Prizes: {}, Loot: {}","Jogadores: {}, Prêmios: {}, Espólio: {}"
+"Players: {}, Prizes: {}, Moogle: {}","Jogadores: {}, Prêmios: {}, Moogle: {}"
+"Players: {}, Prizes: {}, Chalice's circle: {}","Jogadores: {}, Prêmios: {}, Círculo do cálice: {}"
+"Players: {}, Loot: {}, Moogle: {}","Jogadores: {}, Espólio: {}, Moogle: {}"
+"Players: {}, Loot: {}, Chalice's circle: {}","Jogadores: {}, Espólio: {}, Círculo do cálice: {}"
+"Players: {}, Moogle: {}, Chalice's circle: {}","Jogadores: {}, Moogle: {}, Círculo do cálice: {}"
+"Prizes: {}, Loot: {}, Moogle: {}","Prêmios: {}, Espólio: {}, Moogle: {}"
+"Prizes: {}, Loot: {}, Chalice's circle: {}","Prêmios: {}, Espólio: {}, Círculo do cálice: {}"
+"Prizes: {}, Moogle: {}, Chalice's circle: {}","Prêmios: {}, Moogle: {}, Círculo do cálice: {}"
+"Loot: {}, Moogle: {}, Chalice's circle: {}","Espólio: {}, Moogle: {}, Círculo do cálice: {}"
+"Players: {}, Prizes: {}","Jogadores: {}, Prêmios: {}"
+"Players: {}, Loot: {}","Jogadores: {}, Espólio: {}"
+"Players: {}, Moogle: {}","Jogadores: {}, Moogle: {}"
+"Players: {}, Chalice's circle: {}","Jogadores: {}, Círculo do cálice: {}"
+"Prizes: {}, Loot: {}","Prêmios: {}, Espólio: {}"
+"Prizes: {}, Moogle: {}","Prêmios: {}, Moogle: {}"
+"Prizes: {}, Chalice's circle: {}","Prêmios: {}, Círculo do cálice: {}"
+"Loot: {}, Moogle: {}","Espólio: {}, Moogle: {}"
+"Loot: {}, Chalice's circle: {}","Espólio: {}, Círculo do cálice: {}"
+"Moogle: {}, Chalice's circle: {}","Moogle: {}, Círculo do cálice: {}"
+Players: {},Jogadores: {}
+Prizes: {},Prêmios: {}
+Loot: {},Espólio: {}
+Moogle: {},Moogle: {}
+Chalice's circle: {},Círculo do cálice: {}
+"Mog stamps: {} of {}, {}","Selos de Mog: {} de {}, {}"
+"Loot from {}, in its third cycle or later","Tesouro: {}, a partir do terceiro ciclo"
+Memory crystal: {}. A moogle in its nest lets you mimic them.,Cristal da memória: {}. Um Moogle no ninho ensina a imitar.
+Memory crystals: {},Cristais da memória: {}
+{} leads the way,{} vai na frente
+{} is the host now.,Agora {} lidera a caravana.
+{} leads the caravan and stores its progress. Your characters are saved.,{} lidera a caravana e guarda o progresso. Seus personagens estão salvos.
+{} leads this conversation.,{} conduz esta conversa.
+Connection problem: no answer for {} seconds,Problema de conexão: sem resposta há {} segundos
+You have caught up with {}.,Você alcançou {}.
+{} was quicker.,{} foi mais rápido.
+"{} is ready. {}: You are, too",{} já se aprontou. {}: Você também
+"{} are ready. {}: You are, too",{} já se aprontaram. {}: Você também
+Waiting for {}...,Esperando {}...
+Waiting for {},Esperando {}
+{} is choosing,{} está escolhendo
+"{}, choose your prize!","{}, escolha seu prêmio!"
+{} takes nothing.,{} não quer nada.
+{} has chosen.,{} já escolheu.
+{} takes {}.,{} fica com {}.
+{} players here,{} jogadores aqui
+This caravan is full: it is for {} players.,Esta caravana está cheia: ela é para {} jogadores.
+This caravan is for {} players and has room for {} more.,Esta caravana é para {} jogadores e ainda tem lugar para {}.
+"This caravan is for {} players, and there are more now.","Esta caravana é para {} jogadores, e agora há mais do que isso."
+{} is the host and sets out first.,{} lidera a caravana e parte primeiro.
+"Only the host, {}, can change the caravan's options.","Só {}, que lidera a caravana, pode mudar as opções."
+There are {} players in the caravan now.,Há {} jogadores na caravana agora.
+{} must be {} to {} plain characters.,{}: use de {} a {} letras simples.
+{} is missing.,Está faltando: {}.
+{} is not valid.,Valor inválido: {}.
+P1  {},J1  {}
+P2  {},J2  {}
+P3  {},J3  {}
+P4  {},J4  {}
+{} players,{} jogadores

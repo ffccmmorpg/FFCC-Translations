@@ -1,0 +1,4 @@
+# The languages the game offers under F10 > Language. It reads this file, so a new or changed line reaches every player.
+# code | name | language of the disc it stands in for (en de fr es it) | format | version | translated | SHA-256 of its pack.txt
+# Do not edit the last columns by hand: tools/translate.py publish <code>
+pt-BR | Português (Brasil) | es | 1 | 1 | 100% | aec7d58846e1e4e6bdb542a9a09aca6593edfe1cd94a20dc60e0d76054131ef7
