@@ -2,7 +2,7 @@
 
 Languages for [Crystal Chronicles Online](https://github.com/ffccmmorpg/FFCCOnline) that are not on the original disc. The game
 reads [languages.txt](languages.txt) from here, lists them under **F10 > Language**, downloads the one you pick and keeps it up to
-date. It is used from the next start of the game. You need the European version of the game
+date. It is used from the next start of the game. You need the European or American version of the game
 and a release of Crystal Chronicles Online newer than 0.4.1; older ones do not know these languages yet.
 
 | Language | State |

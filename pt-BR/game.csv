@@ -1728,10 +1728,10 @@ c_system:0.1956,BC269C16,leite
 c_system:0.1957,00000000,umas
 c_system:0.1958,188B8A1B,garrafas de leite
 c_system:0.1959,1C143328,Leite
-c_system:0.1960,68893386,um pote de
+c_system:0.1960,68893386,um vidro de
 c_system:0.1961,500422C5,líquido estranho
 c_system:0.1962,00000000,uns
-c_system:0.1963,F88C97AE,potes de líquido estranho
+c_system:0.1963,F88C97AE,vidros de líquido estranho
 c_system:0.1964,9ACC5F2B,Líquido Estranho
 c_system:0.1965,E8B7BE43,um
 c_system:0.1966,98CA1541,fragmento de fogo
@@ -2434,15 +2434,15 @@ c_system:0.2724,B9FF91C0,Vida
 c_system:0.2726,DCFECEE0,Sagrado
 c_system:0.2728,AEDBCE4E,Sagrado
 c_system:0.2729,DCFECEE0,Sagrado
-c_system:0.2731,44C798E0,Golpe Sagrado
-c_system:0.2733,BB40EAEB,Golpe Sagrado
-c_system:0.2734,44C798E0,Golpe Sagrado
-c_system:0.2736,F5D8E544,Golpe Sagrado(2)
-c_system:0.2738,F5D8E544,Golpe Sagrado(2)
-c_system:0.2739,F5D8E544,Golpe Sagrado(2)
-c_system:0.2741,6CD1B4FE,Golpe Sagrado(3)
-c_system:0.2743,6CD1B4FE,Golpe Sagrado(3)
-c_system:0.2744,6CD1B4FE,Golpe Sagrado(3)
+c_system:0.2731,44C798E0,Sagrado+
+c_system:0.2733,BB40EAEB,Sagrado+
+c_system:0.2734,44C798E0,Sagrado+
+c_system:0.2736,F5D8E544,Sagrado+(2)
+c_system:0.2738,F5D8E544,Sagrado+(2)
+c_system:0.2739,F5D8E544,Sagrado+(2)
+c_system:0.2741,6CD1B4FE,Sagrado+(3)
+c_system:0.2743,6CD1B4FE,Sagrado+(3)
+c_system:0.2744,6CD1B4FE,Sagrado+(3)
 c_system:0.2746,3DFBBD0E,Vida+
 c_system:0.2748,FC8B19B1,Vida+
 c_system:0.2749,3DFBBD0E,Vida+
@@ -3602,7 +3602,7 @@ c_system:4.22,DCFECEE0,Sagrado
 c_system:4.23,D49A0B60,Pegar
 c_system:4.24,95A01C3B,Gravidade
 c_system:4.25,9B5A85AB,Bio
-c_system:4.26,B01F4F95,Feito
+c_system:4.26,B01F4F95,Pronto
 c_system:4.27,7A3602B7,Acenar
 c_system:4.28,8090587E,Examinar
 c_system:4.29,9918F923,Pronto
@@ -3613,7 +3613,7 @@ c_system:4.33,79F08A4F,Lavar
 c_system:4.34,B56236DC,Tosar
 c_system:5.0,C67BFE13,Teste.
 c_system:5.1,27F88E24,Preocupações de mãe.
-c_system:5.2,08254112,Gostos e desgostos.
+c_system:5.2,08254112,Gosto e não gosto.
 c_system:5.3,9D10B070,Minha nossa!
 c_system:5.4,C6F4033D,Amor?
 c_system:5.5,E7520B83,cOmu cê tÁ?
@@ -4018,7 +4018,7 @@ c_system:5.412,C187FD8F,Opa!
 c_system:5.413,D25152EA,Humpf!
 c_system:5.414,4464B4AD,"Nós, os Lilties..."
 c_system:5.415,0199B105,Sim.
-c_system:5.416,BC67BB7A,Pobrezinha.
+c_system:5.416,BC67BB7A,Que dó.
 c_system:5.417,77C4CE37,Só conversa.
 c_system:5.418,DEB42A31,O que você disse!
 c_system:5.419,81434CEB,Você esqueceu?
@@ -4031,7 +4031,7 @@ c_system:5.425,AA8E8F56,Que mentira!
 c_system:5.426,3B3B509B,Está tudo bem.
 c_system:5.427,61C7A698,Como é difícil!
 c_system:5.428,10B8B956,"Ah, entendi."
-c_system:5.429,733E91C6,Fugiram.
+c_system:5.429,733E91C6,Escapou.
 c_system:5.430,180CC444,Viu?
 c_system:5.431,94862BCD,Que barriga cheia.
 c_system:5.432,67DD6FB5,Terrível.
@@ -5231,7 +5231,7 @@ c_system:m.19,E0895A7C,Preciso de mais comida.|Preciso de mais dinheiro.|Preciso
 c_system:m.20,D9575A29,"  Precisa de mais comida? Não|está escolhendo demais, está?|  Aqui vai|{DB 0001}, que você|adora.|  Mas tente provar coisas|diferentes de vez em quando!{A1}"
 c_system:m.21,5429095F,"Obrigad{E4}o{E6}a{E7}!|Eu sei, eu sei.{A1}"
 c_system:m.22,EEF84BE0,  Ficou sem dinheiro?|Quantas vezes eu já falei para|você controlar os gastos?|Aqui em casa já é difícil|fechar as contas!{A1}
-c_system:m.23,A3092568,Desculpe.|Que pão-dura...{A1}
+c_system:m.23,A3092568,Desculpe.|Que avareza...{A1}
 c_system:m.24,E7B67779,"  Está sentindo falta do|nosso amor? Ai, tadinh{E4}o{E6}a{E7} de|você, meu bem!{A1}"
 c_system:m.25,918EDB39,Era brincadeira.|Eu sobrevivo.{A1}
 c_system:m.26,2179F914,hatu sedi|qRu lavo zek|{CB 0000}!{A1}
@@ -5295,7 +5295,7 @@ c_system:m.83,8CEE10B4,"É tudo igual.|Para mim, cheira bem.{A1}"
 c_system:m.84,05A9ECFE,"  Hoje à noite havia tantas|estrelas no céu que a mamãe e|eu resolvemos rezar.|  O miasma nos prende aqui,|mas estamos sob o mesmo céu,|não é?{A1}"
 c_system:m.85,513F3600,"Claro que sim.|Não sei, não.{A1}"
 c_system:m.86,5B616411,"  Quando olhei para o céu,|consegui até ver umas estrelas.|Será que você também está|olhando para elas?|  Por favor, não se canse demais|e volte logo para casa.{A1}"
-c_system:m.87,3DBE26D8,Logo estarei em casa.|Estou muito longe.|Acabei de estar aí.{A1}
+c_system:m.87,3DBE26D8,Logo estarei em casa.|Estou muito longe.|Acabei de sair daí.{A1}
 c_system:m.88,6527DF0A,"  O miasma está tão denso que|não vejo as estrelas. Entendo|que você faz isso pela aldeia,|mas eu devia ter tentado|impedir a sua partida. Só|espero que esteja tudo bem|com você.{A1}"
 c_system:m.89,6F0BD529,Não se preocupe.|Está bem difícil.{A1}
 c_system:m.90,C1668937,"  E então, como vai todo|mundo? Os tempos devem|ser duros e dá vontade de|desanimar, mas lembre que os|seus amigos estão sempre|com você.{A1}"
@@ -5347,7 +5347,7 @@ c_system:m.135,A73B30B7,Não é verdade.|Então prove.{A1}
 c_system:m.136,A8783CAD,"  Infelizmente, trago más|notícias. Sua mãe está doente|e precisamos de dinheiro para|o médico! Desculpe, mas você|pode nos mandar {D0 01} gil|agora mesmo?{A1}"
 c_system:m.137,F79DF957,Sem problema.|Agora não posso.{A1}
 c_system:m.138,CE72233F,"  Acabou de nascer um|bezerro, e não paro de pensar|em como ele se parece com o|seu pai.|  Deve ser verdade que a|gente vai ficando parecido|com os nossos bichos.{A1}"
-c_system:m.139,A4B41223,Pobre vaca.|Você parece mais vaca.{A1}
+c_system:m.139,A4B41223,Coitado do bezerro.|Você parece mais vaca que ele.{A1}
 c_system:m.140,F18239C7,"  Sua mãe me contou que|você disse que a minha cara|lembra a de uma vaca!|  Se eu sou uma vaca, você|também é!{A1}"
 c_system:m.141,02BC8A7E,"Eu não disse isso.|Por mim, tudo bem.{A1}"
 c_system:m.142,2B0023CC,"  Você disse que eu pareço uma|vaca? Que grosseria! Esqueceu|o rosto da própria mãe? Volte|já para casa, para que a minha|beleza fique gravada na sua|mente para sempre.{A1}"
@@ -5356,7 +5356,7 @@ c_system:m.144,50B08476,"  Ei, você não trouxe|nada para mim, trouxe?|  Estou 
 c_system:m.145,0D10C385,Que mania de mandar.|Vá buscar você.{A1}
 c_system:m.146,21D56867,"  Ei, valeu pelas uvas|arco-íris. Eram muito mais|bonitas do que eu|imaginava.|  Não é muito, mas aceite|isto como prova da minha|gratidão.{A1}"
 c_system:m.147,E54D065D,Obrigad{E4}o{E6}a{E7}.|Eu mereço.{A1}
-c_system:m.148,F4A97AD0,"  Olha, estou com um|probleminha. Saí para|brincar com|{DB 0003} que a|mamãe adora, mas depois vi|que a pedra tinha caído! O|que é que eu vou fazer?{A1}"
+c_system:m.148,F4A97AD0,"  Olha, estou com um|probleminha. Saí para|brincar usando|{DB 0003} que a|mamãe adora, mas depois vi|que a pedra tinha caído! O|que é que eu vou fazer?{A1}"
 c_system:m.149,98EF2CE2,Finja que não sabe.|Conte a verdade.{A1}
 c_system:m.150,6974AAB2,"  Valeu mesmo! Graças a você,|não levei bronca. Mas agora|você ficou sem|{D7 0003}, né? Em|troca, fique com isto:|{D7 0002}.{A1}"
 c_system:m.151,0A1E2FA6,Obrigad{E4}o{E6}a{E7}.|Não precisava.{A1}
@@ -5418,7 +5418,7 @@ c_system:m.206,B14D1BD2,"  Resolvi treinar magia, além da|lança! Afinal, os ho
 c_system:m.207,85640A8D,Muito bem!|Você devia atacar também.{A1}
 c_system:m.208,E8DC9D3E,"  Ei, sou eu! Faz tempo que|não vejo você. Como tem|passado? Desde a primeira vez|que vi você, não consigo|pensar em outra coisa. Que tal|a gente se encontrar um dia?{A1}"
 c_system:m.209,81573825,"Está bem.|Hã, não.{A1}"
-c_system:m.210,6E79B0CA,"  O Selkie que fazia pesquisas|nos arredores da cidade foi|embora. Já zombei um pouco|das ideias dele, mas, se eu|fosse mais jovem, teria ido|junto.{A1}"
+c_system:m.210,6E79B0CA,"  O Selkie que fazia pesquisas|nos arredores da cidade foi|embora. Já duvidei muito|das ideias dele, mas, se eu|fosse mais jovem, teria ido|junto.{A1}"
 c_system:m.211,71D1F23E,Você ainda é jovem.|Ninguém vence a idade.{A1}
 c_system:m.212,ED545689,  {CB 0001} não ouve mais|uma palavra do que eu digo!|Não entendo as meninas|dessa idade.{A1}
 c_system:m.213,08D6A8A6,"É só com você, pai.|Não sei.|É só uma fase.{A1}"
@@ -5428,7 +5428,7 @@ c_system:m.216,B087BF0C,"  Como vai? Outro dia|colhemos uns cachos de|cerejas fr
 c_system:m.217,5FCD3FF7,Faremos o possível.|Não me interessa.{A1}
 c_system:m.218,5732759C,"  De tanto entregar cartas, deu|vontade de escrever também,|kupo! Mas não sei o que dizer,|kupo.|  Então, como vai você, kupo? Eu|vou bem, kupo!{A1}"
 c_system:m.219,71B60ADC,Também vou bem.|Mais ou menos.|Péssimo.{A1}
-c_system:m.220,66F86F2F,"  Acabei de ver aquela|caravana de três Lilties! Do|jeito que eles equilibram o|cálice na cabeça, achei que|tinham o crânio bem duro. Mas|eram só os elmos!{A1}"
+c_system:m.220,66F86F2F,"  Acabei de ver aquela|caravana de três Lilties! Do|jeito que o cálice quica na|cabeça deles, achei que|tinham o crânio bem duro. Mas|eram só os elmos!{A1}"
 c_system:m.221,D248D0B1,"É, esses Lilties...|Acho que não.{A1}"
 c_system:m.222,459CC276,"  Ontem, ao passar pela caravana|dos Yukes, esbarrei sem querer|num deles. Ele só ficou me|olhando, sem dizer uma palavra!|Será que ficou bravo comigo?{A1}"
 c_system:m.223,6C6B4663,"Muito bravo.|Não ficou, não.{A1}"
@@ -5493,13 +5493,13 @@ c_system:m.281,AF93489E,Dã!|Que bom.{A1}
 c_system:m.282,01DA0B4B,"  Ei, você é Selkie! Não deixe|aquele Clavat dizer o que|você tem que fazer!{A1}"
 c_system:m.283,CE43F611,Não deixo.|Mas eu deixo.{A1}
 c_system:m.284,8F87FC20,"  Como você está? Sabe, acho|que conversamos mais desde|que você partiu, mesmo que só|por carta. Não acha?{A1}"
-c_system:m.285,B331B84F,Tem razão.|Falo mais com o pai.{A1}
+c_system:m.285,B331B84F,Tem razão.|Falo mais com o papai.{A1}
 c_system:m.286,D35C7963,  Isso mostra que certas coisas|se dizem melhor de longe. Eu|também sentia isso quando|estava na caravana.{A1}
 c_system:m.287,4ABECC97,Entendo.|E daí?{A1}
 c_system:m.288,37962275,"  Ah, é mesmo? Eu não sabia que|o seu pai escrevia tanto. Mas|estou aqui, se precisar conversar|com uma mulher.{A1}"
 c_system:m.289,4DD70E1D,Para quê?|Obrigad{E4}o{E6}a{E7}.{A1}
-c_system:m.290,64B284F3,"  Escute só! Peguei o papai|trabalhando numas joias no|meio da noite! Não é mentira,|não. O que será que era?{A1}"
-c_system:m.291,DA57FAB0,Não pode ser.|O pai é incrível.{A1}
+c_system:m.290,64B284F3,"  Escute só! Peguei o papai|trabalhando numas joias no|meio da noite! Não é mentira,|não. O que será que eram?{A1}"
+c_system:m.291,DA57FAB0,Não pode ser.|O papai é incrível.{A1}
 c_system:m.292,2D716BBA,"  Não, não há engano nenhum.|Se não quiser acreditar, não|acredite. Eu ia mandar algumas|para você, mas agora não|mando mais!{A1}"
 c_system:m.293,3543604E,"Desculpe.|Por mim, tudo bem!{A1}"
 c_system:m.294,C9445316,"  Peguei escondido, quando ele|não estava olhando. Aqui a|gente não precisa disso. Além|do mais, ele já está fazendo|outra coisa, então vai para|você. Espero que seja útil.{A1}"
@@ -5508,10 +5508,10 @@ c_system:m.296,9B7FEFF9,"  Outro dia, arrumando o seu|quarto, achei uma coisa|es
 c_system:m.297,E9F939AA,Pode mandar.|Não preciso.{A1}
 c_system:m.298,9EC51EA8,"  Não sei o que você|pretende fazer com isso, mas|vou mandar mesmo assim.|Espero que seja útil.{A1}"
 c_system:m.299,A935014E,Obrigad{E4}o{E6}a{E7}.|Não preciso mais.{A1}
-c_system:m.300,CCA764EF,  O seu pai não aguentou ver|uma arma ser desperdiçada e|resolveu temperá-la. Ficou tão|esplêndida que tivemos que|mandar para você. Você tem|mesmo um bom olho para|armas!{A1}
-c_system:m.301,021BF00F,"Sou demais, hein?|O pai é incrível.{A1}"
+c_system:m.300,CCA764EF,  O seu pai não aguentou ver|uma arma ser desperdiçada e|resolveu reforjá-la. Ficou tão|esplêndida que tivemos que|mandar para você. Você tem|mesmo um bom olho para|armas!{A1}
+c_system:m.301,021BF00F,"Sou demais, hein?|O papai é incrível.{A1}"
 c_system:m.302,EA276E42,carne           3 fatias||leite           1 garrafa||pão             1 unidade||milho redondo   2 espigas{A1}
-c_system:m.303,6E7FEC11,Cadê a carta?|Não compro isso.{A1}
+c_system:m.303,6E7FEC11,Cadê a carta?|Essa eu não compro.{A1}
 c_system:m.304,5C614ED0,  Você é {E4}filho{E6}filha{E7} de ferreiro;|vamos ver do que é capaz.|Mande para mim|{DB 0000} de alta|qualidade.{A1}
 c_system:m.305,176407F3,Vou mandar.|Que trabalheira.{A1}
 c_system:m.306,53EA9593,  Coisa fina o que você|mandou: {D7 0000}.|  Agora vamos ver|{DB 0001}.{A1}
@@ -5555,7 +5555,7 @@ c_system:m.343,7B4E903F,Obrigad{E4}o{E6}a{E7}.|Me deixe em paz.{A1}
 c_system:m.344,00201999,"  Isso é coisa que se diga?|Olhe, eu entendo se você|decidir não assumir o negócio|da família, mas não pode|pensar nisso uma vez que|seja?{A1}"
 c_system:m.345,6593A302,Desculpe.|Nunca.{A1}
 c_system:m.346,F3D2EB46,  Agradeço a semente. Eu|nunca tinha visto deste|tipo. Vou plantá-la agora|mesmo. Mal posso esperar|para ver o que nasce!{A1}
-c_system:m.347,83A9A855,Eu também não.|Vai sair algo estranho.{A1}
+c_system:m.347,83A9A855,Também quero ver.|Vai sair algo estranho.{A1}
 c_system:m.348,AE74F6F1,"  Obrigada por mandar a|semente. Mas depois conversei|com o seu pai, e decidimos que|era melhor cuidar de uma|plantação só. Você não acha?{A1}"
 c_system:m.349,E7AD24D0,"Tem razão.|Não, tentem.{A1}"
 c_system:m.350,521A872E,"  Bem, o seu pai e eu|conversamos de novo e|decidimos que é melhor|continuar cuidando de uma|plantação só. Você não acha?{A1}"
@@ -5575,7 +5575,7 @@ c_system:m.363,016DDB2E,Que alívio.|Eu me preocupei à toa?{A1}
 c_system:m.364,A71D1D5C,"  Você sempre deixa tudo|para eu fazer. Já que é mais|velh{E4}o{E6}a{E7}, também devia cuidar de|algumas coisas. Eu não|consigo fazer tudo sem ajuda!{A1}"
 c_system:m.365,3B8AD507,Detesto tarefas.|Boa sorte.{A1}
 c_system:m.366,8C322B36,"  Contei ao seu pai que tinha|mandado uma carta para você,|e ele ficou uma fera! Aí, de|repente, as costas dele|melhoraram. Ah, os homens...{A1}"
-c_system:m.367,91520BC5,O pai é assim mesmo.|O quê?{A1}
+c_system:m.367,91520BC5,O papai é assim mesmo.|O quê?{A1}
 c_system:m.368,9D5920F4,"  Excelente! Vou sempre a|Alfitaria, então venha dizer|oi quando estiver na cidade!{A1}"
 c_system:m.369,8F70201A,É claro.|Não prometo nada.{A1}
 c_system:m.370,D9EA5654,"  Acho atraente esse seu|lado frio, mas você insiste|um pouco demais para o meu|gosto.|  Desculpe, mas quero|terminar tudo.{A1}"
@@ -5644,7 +5644,7 @@ c_system:m.432,E5A211DD,"  A mamãe me contou que os|Moogles dormem nas árvores
 c_system:m.433,FBE11F04,"Sim, é verdade.|Pergunte a um Moogle.{A1}"
 c_system:m.434,9CC75E43,  Que sem graça! Eles dormem|como todo mundo! Não acha|que seria muito mais divertido|se dormissem debaixo d'água|ou dentro de uma chama?{A1}
 c_system:m.435,FC8E5392,Eles iam morrer.|Acho que sim.{A1}
-c_system:m.436,5701B638,"  Perguntei ao Moogle que|entrega as nossas cartas, e|ele disse que dorme no ar!|Mas eu nunca vi um Moogle|voar. Será que é verdade?{A1}"
+c_system:m.436,5701B638,"  Perguntei ao Moogle que|entrega as nossas cartas, e|ele disse que eles dormem|no ar! Mas eu nunca vi um|Moogle voar. Será verdade?{A1}"
 c_system:m.437,1F0CE301,Ele está mentindo.|É a pura verdade.{A1}
 c_system:m.438,6B68C37A,"  Olha, {A8 0000}... Está|chegando a época das maçãs|listradas. Lembra quando a|gente era criança e tentou|roubar maçãs do pomar? Ah,|que bronca a gente levou!{A1}"
 c_system:m.439,4D33D405,Que bronca!|A minha tinha bicho.|Não me lembro.{A1}
@@ -5655,7 +5655,7 @@ c_system:m.443,349460FC,Prefiro não lembrar.|Tem razão.{A1}
 c_system:m.444,E4B49A11,"  Espere, não foi isso?|Talvez eu tenha me|enganado. Ah, paciência.|Desculpe o incômodo. Boa|sorte por aí!{A1}"
 c_system:m.445,128DCED3,Desculpe.|Obrigad{E4}o{E6}a{E7}!{A1}
 c_system:m.446,CD3E6490,"  Outro dia peguei o papai|lendo escondido as suas|cartas antigas. Sei que ele|pode ser difícil, mas se|preocupa com você. Por que|não tenta fazer as pazes?{A1}"
-c_system:m.447,46FB3725,Está bem.|Eu odeio o pai.{A1}
+c_system:m.447,46FB3725,Está bem.|Eu odeio ele.{A1}
 c_system:m.448,8EC43C14,"{E4}Caro{E6}Cara{E7} {A8 0000},|  O que está fazendo,|escrevendo cartas? Devia|passar mais tempo|treinando! Não se esqueça de|como a sua jornada é|importante.{A1}"
 c_system:m.449,9A576FD8,Eu sei.|Quanta teimosia.{A1}
 c_system:m.450,6B5B7765,  Vocês dois são teimosos|demais! Não quero saber|dessa história!{A1}
@@ -5683,7 +5683,7 @@ c_system:m.471,533DF0B5,"Pode deixar!|Não sei, não...{A1}"
 c_system:m.472,E183578E,"  Acho que as minhas|palavras não convencem|muito, com tantos erros que|já cometi, né? Eu me|preocupo, mas nunca me|arrependo. Reflito sobre eles,|e esta é a minha prova.{A1}"
 c_system:m.473,063CAF78,Incrível.|Impressionante.|Não acredito.{A1}
 c_system:m.474,F8547664,  Você precisa voltar para|{CF} o mais rápido|possível! O seu pai caiu do|telhado e se machucou muito!{A1}
-c_system:m.475,8CC34E0F,Logo estarei em casa.|Ele está bem.{A1}
+c_system:m.475,8CC34E0F,Logo estarei em casa.|Ele vai ficar bem.{A1}
 c_system:m.476,D7FDE632,"  Acho que a sua mãe se|apavorou e mandou uma carta,|mas não há motivo para|preocupação. Foi só um|arranhão, então não volte|para casa no meio da jornada!{A1}"
 c_system:m.477,EDAF7EEE,Que bom.|Ela exagera.{A1}
 c_system:m.478,FC5EA0F2,"  Viu? {E4}Esse é meu filho{E6}Essa é|minha filha{E7}! Falou como gente|grande! Não largue a jornada|só porque eu caí do telhado.|  Ainda assim, seria bom se|você se importasse um|pouquinho.{A1}"
@@ -5698,7 +5698,7 @@ c_system:m.486,81360396,"  Valeu pelas uvas arco-íris. Fiz|o que pude, mas a to
 c_system:m.487,2B0F9DCC,Fica para a próxima.|Acho que sim.{A1}
 c_system:m.488,54A85E6D,  Eu nunca tinha pensado|em usar carne! A torta ficou|uma delícia. Faço outra para|você quando voltar para|casa.{A1}
 c_system:m.489,D84224ED,Mal posso esperar.|Parece horrível.{A1}
-c_system:m.490,9E47DA0A,"  Bom, já que vou para o|forno, que seja para fazer|algo gostoso! Está bem, vou|caprichar!{A1}"
+c_system:m.490,9E47DA0A,"  Bom, já que vou assar|alguma coisa, que seja|algo gostoso! Está bem, vou|caprichar!{A1}"
 c_system:m.491,AF367F37,Você consegue!|Não precisa.{A1}
 c_system:m.492,C5FC5581,"  Você acha? Para falar a|verdade, a mamãe e o papai|também querem me impedir.|Você não acha que eu vou|explodir o forno, acha?{A1}"
 c_system:m.493,96419299,"Ai, que horror!|Vá em frente.{A1}"
@@ -5713,7 +5713,7 @@ c_system:m.501,FAE59350,Você conserta tudo!|Por que demorou tanto?{A1}
 c_system:m.502,0C751ADF, Você parece bem tranquil{E4}o{E6}a{E7}.|Mas acho que tem razão. Nem|toda a preocupação do|mundo resolve o problema.|Decidi tentar consertar a|roda-d'água por conta|própria.{A1}
 c_system:m.503,B79D6E4A,Você consegue!|Dê um chute nela.{A1}
 c_system:m.504,7FF34BBA,"  Olhe, {A8 0000}.|Ultimamente a forja não|mantém uma boa chama. Tem|ideia do que eu posso fazer?|Ouvi dizer que|{D9 0001} funcionam|bem...{A1}"
-c_system:m.505,02E513F6,Ponha mais coisa nele.|Deixe como está.{A1}
+c_system:m.505,02E513F6,Ponha mais no fogo.|Deixe como está.{A1}
 c_system:m.506,3613578A,  Aquilo que você mandou foi|uma maravilha! Queria que|você visse as chamas agora!|De volta ao trabalho!{A1}
 c_system:m.507,C804B2C5,Que bom saber.|O que foi que eu fiz?{A1}
 c_system:m.508,52E8C476,  Por que você me mandou|uma coisa tão inútil? A casa|inteira ficou cheia de fumaça|e cinzas! A sua mãe ficou uma|fera quando viu a sujeira!{A1}
@@ -5782,7 +5782,7 @@ c_system:m.570,C748590A,"   O Código dos Selkies||Primeiro, pegue a comida.|Seg
 c_system:m.571,2369DE36,"Sim, senhora!|Não sei, não...{A1}"
 c_system:m.572,762E4E39,"  Você não está lutando na|linha de frente, está? É para|isso que servem os|companheiros. Nós, Selkies, só|pegamos o tesouro. É puro|bom senso.{A1}"
 c_system:m.573,CF34C5D1,Sábias palavras.|Adoro ir na frente!{A1}
-c_system:m.574,E570F9D3,"  Me dói deixar você ir,|porque você sempre foi tão|frágil. Mas sei que esta|jornada vai trazer força.|Por favor, tome cuidado.{A1}"
+c_system:m.574,E570F9D3,"  Me dói deixar você ir,|porque você sempre foi tão|frágil. Mas sei que esta|jornada vai fortalecer você.|Por favor, tome cuidado.{A1}"
 c_system:m.575,62F1AD58,Vou fazer o possível.|Logo estarei em casa.{A1}
 c_system:m.576,4F676335,"{E4}Caro{E6}Cara{E7} {A8 0000},|  Você faz parte do|orgulhoso povo Lilty. Mesmo|no calor da batalha, reserve|um momento para exibir o seu|golpe final aos companheiros|de caravana!{A1}"
 c_system:m.577,3AA48C74,Eu sei.|Falar é fácil.{A1}
@@ -5835,9 +5835,9 @@ c_system:m.623,057CE8B1,Estou bem.|As pessoas mudam.{A1}
 c_system:m.624,02655BF6,"  Mandei um monte de cartas|até agora, mas não era porque|eu tinha algo a dizer. Na|verdade, queria que você me|mandasse algo. Ou seja, mande|todo o gil que puder!{A1}"
 c_system:m.625,CB39BD48,Não.|O que houve?{A1}
 c_system:m.626,1673C065,"  Você já deve ter notado. A|nossa família está em apuros. A|mamãe e o papai tentaram|esconder, então eu escrevi!|Agora posso comprar o|remédio da mamãe. Valeu!{A1}"
-c_system:m.627,D2B62FEB,Diga antes!|Ela está bem?{A1}
+c_system:m.627,D2B62FEB,Devia ter dito antes!|Ela está bem?{A1}
 c_system:m.628,037CB7B9,"  Já pensou como é estranho a|farinha que colhemos virar pães|fofinhos? Não tem nada a ver,|nem no gosto nem na|aparência! Você não acha|esquisito?{A1}"
-c_system:m.629,14BF7CC5,É estranho.|É assim que é.{A1}
+c_system:m.629,14BF7CC5,É estranho.|As coisas são assim.{A1}
 c_system:m.630,69C9774F,  O seu irmão declarou que os|segredos do mundo estão no|óbvio e se trancou no quarto.|Agora vive lendo livros e|fazendo experiências. Será que|quer ser alquimista?{A1}
 c_system:m.631,A599FCEF,Provavelmente.|Deixe ele pra lá.{A1}
 c_system:m.632,94783302,  Então você não questiona?|O que parece óbvio para você|pode esconder algum segredo|terrível.{A1}
@@ -5858,13 +5858,13 @@ c_system:m.646,0BA94FBC,"  Tem razão. Não tenho jeito,|mas com calma dá certo
 c_system:m.647,2E329580,É mesmo?|Rapidez também conta.{A1}
 c_system:m.648,11A29E25,"  A mamãe enfim me mandou|ajudar a cuidar das vacas.|Acho que ela esqueceu que uma|vaca quase me pisoteou|quando eu era criança. Desde|então, tenho medo delas!{A1}"
 c_system:m.649,EE9DCAEC,Você consegue!|Fuja!{A1}
-c_system:m.650,20F0ADE8,"  Tem razão, já cresci! Por que|ter medo de vaca? Vai dar tudo|certo, não vai?|  Muito bem, é hora de arregaçar|as mangas e tentar a vida de|pecuarista!{A1}"
+c_system:m.650,20F0ADE8,"  Tem razão, já cresci! Por que|ter medo de vaca? Vai dar tudo|certo, não vai?|  Muito bem, é hora de arregaçar|as mangas e tentar a vida de|fazendeiro!{A1}"
 c_system:m.651,A0B5B202,É assim que se fala!|Vai acontecer de novo.{A1}
 c_system:m.652,A93E797A,"  Mas fugir para onde? Sem o|cálice, não saio daqui! Prefiro|ficar com as vacas a correr de|cabeça para o miasma.|  Não, eu sei que não há saída.{A1}"
 c_system:m.653,DDE89C53,Viu? Você sabe.|Boa sorte.{A1}
 c_system:m.654,C3C0A462,"  Não suporto cenoura|estrela. Como é que você|come isso? É horrível! Não|quero herdar a fazenda.|Volte logo, {A8 0000}. Por|favor!{A1}"
 c_system:m.655,C75267EE,Não.|Está bem.{A1}
-c_system:m.656,20D4C522,"  Você contou para a mamãe, não foi?|Agora ela faz torta de cenoura todo|dia! Até que são boas. Talvez eu assuma|a fazenda. Acho que você e a mamãe|me enrolaram.{A1}"
+c_system:m.656,20D4C522,"  Você contou para a mamãe,|não foi? Agora ela faz torta|de cenoura todo dia! Até que|são boas. Talvez eu assuma a|fazenda. Acho que você e a|mamãe me enrolaram.{A1}"
 c_system:m.657,EF8A15CE,Não fomos nós.|Isso mesmo.{A1}
 c_system:m.658,FF951012,"  {A8 0000}, cadê você? Você|disse que voltaria logo! Desse|jeito, vou ter que comer tanta|torta de cenoura que sou capaz|de acabar gostando de cenoura|estrela!{A1}"
 c_system:m.659,A56A6BFA,Isso é bom.|Desculpe.{A1}
@@ -5917,7 +5917,7 @@ c_system:m.705,68BD6097,"Cuidado com o peso.|Ah, sei!{A1}"
 c_system:m.706,DA6510EF,  A mamãe disse que eu gasto|tanto que devia anotar tudo o|que compro. Mas isso não é um|desperdício maior? Ontem|tentei anotar tudo e acabei|com o papel!{A1}
 c_system:m.707,50467124,Bem pensado.|Então gaste menos.{A1}
 c_system:m.708,4E89E423,"  O papai cortou a minha|mesada, dizendo que eu|desperdiço! Você não acha que|eu desperdiço, acha? Só calhou|de eu ter um monte de coisas|iguais no quarto!{A1}"
-c_system:m.709,EB5EE9AA,É por isso.|Compre coisas úteis.{A1}
+c_system:m.709,EB5EE9AA,É por isso.|Compre outras coisas.{A1}
 c_system:m.710,9F594766,  Você vem para o aniversário|do papai? Estou pensando em|comprar algo bonito para ele.|Pode ajudar? Preciso de uns|200 gil.{A1}
 c_system:m.711,3EF24766,Sem problema.|Por que tanto?{A1}
 c_system:m.712,CBC0E3DE,"  Nem acredito que você me|deu algo tão bonito. Mesmo em|plena jornada, você fez o seu|pai feliz. Obrigado. Aqui vai um|dos seus lanches favoritos.|Cuide-se.{A1}"
@@ -5944,7 +5944,7 @@ c_system:m.732,CDB0FDB8,"  Você caiu fácil demais.|Continua acreditando em tud
 c_system:m.733,1A5BC8E7,Você me enganou!|Obrigad{E4}o{E6}a{E7}.{A1}
 c_system:m.734,7B8CD025,"  Desculpe, era mentira. Mas|valeu por mandar o dinheiro!|Só que veio um pouco menos.|Você está sem dinheiro? Vou|devolver uma parte. Use bem.{A1}"
 c_system:m.735,4CC472E0,"Obrigad{E4}o{E6}a{E7}.|Não, tenho de sobra.{A1}"
-c_system:m.736,28EA2269,  A mamãe disse que a próxima|vez é minha. Mas eu não quero|ir. Os monstros não dão muito|medo?{A1}
+c_system:m.736,28EA2269,  A mamãe disse que depois|é a minha vez. Mas eu não|quero ir. Os monstros não|dão muito medo?{A1}
 c_system:m.737,0B59C03A,"Dão medo, sim.|Nem tanto assim.|Como vou saber?{A1}"
 c_system:m.738,F7B93F1B,"  Então dão medo? Será|que você aguenta mais um|pouco por mim? Que tal mais|uns cem anos? Dá para|fazer isso, né?{A1}"
 c_system:m.739,5C676D3D,Até parece.|Vou tentar.{A1}
@@ -5961,10 +5961,10 @@ c_system:m.749,749B9220,Que desperdício.|Claro.{A1}
 c_system:m.750,3547583C,"  Ei, isto é meu! Como foi parar|com você? Espere, você não|derrotou aquele caranguejo,|derrotou?|  Sabe, nós fugimos... quer dizer,|nos retiramos de lá.{A1}"
 c_system:m.751,789C42E0,Ele é temível.|Vocês são medrosos.{A1}
 c_system:m.752,1F9BF7B3,"  Como você descobriu que eu|estava mentindo?||  Sabe, peguei a mais barata|porque estava sem dinheiro.|Ah! Vai ver foi por isso que|perdi!{A1}"
-c_system:m.753,D4356E09,Você era fraco demais.|Não economize.{A1}
+c_system:m.753,D4356E09,"Faltou força, isso sim.|Não economize.{A1}"
 c_system:m.754,43D4686E,"  Ah, que desperdício! Acho|que nunca mais vou achar|outra igual!|  Pobre de mim!{A1}"
 c_system:m.755,12E1E9A0,Eu pego para você.|Fazer o quê.{A1}
-c_system:m.756,B31D754C,"  Você não acredita em mim, não é? Imagino que|ainda não tenha topado com ele. Você vai tremer|quando vir aquela casca!{A1}"
+c_system:m.756,B31D754C,"  Você não acredita em mim,|não é? Imagino que ainda|não tenha topado com ele.|Você vai tremer quando vir|aquela carapaça!{A1}"
 c_system:m.757,0E38A51B,Eu já vi.|Como você mente.{A1}
 c_system:m.758,BE18AAC1,"  Há momentos em que os|seus companheiros não|acompanham você na|batalha? Você precisa|incentivá-los! Diga, com qual|tribo está tendo dificuldade?{A1}"
 c_system:m.760,BE18AAC1,"  Há momentos em que os|seus companheiros não|acompanham você na|batalha? Você precisa|incentivá-los! Diga, com qual|tribo está tendo dificuldade?{A1}"
@@ -5996,7 +5996,7 @@ c_system:m.788,21033252,"  Como falhei de novo|no ano passado, minha|meta este a
 c_system:m.789,2554C5F1,Você consegue!|Esqueça isso de vez.{A1}
 c_system:m.790,DC07D22E,"  Dei duro para cumprir|minha meta de derrotar um|goblin sem ajuda e, enfim,|consegui! {A8 0000},|valeu por acreditar em mim!|(Segue uma prova){A1}"
 c_system:m.791,89F3617D,Parabéns.|Duvido.{A1}
-c_system:m.792,D5A7D74B,  Obrigado pelo conselho.|Decidi mudar de meta e|entrar no concurso de quem|come mais batata-cabaça!|  E ganhei o primeiro lugar!|Quero que você aceite uma|parte do meu prêmio.{A1}
+c_system:m.792,D5A7D74B,  Valeu pelo conselho.|Decidi mudar de meta e|entrar no concurso de quem|come mais batata-cabaça!|  E ganhei o primeiro lugar!|Quero que você aceite uma|parte do meu prêmio.{A1}
 c_system:m.793,F038C922,Muito bem.|Você muda demais.{A1}
 c_system:m.794,238003AC,"  Olha, eu faço o que posso.|Luto bem e salvo vidas. Mas|outro dia deixei cair o|cálice e todo mundo ficou|furioso. Acho que foi um|exagero.{A1}"
 c_system:m.795,14FC3EB0,Nunca o deixe cair.|Não esquente com isso.{A1}
@@ -6010,21 +6010,21 @@ c_system:m.802,B70D0F4E,"  No meu aniversário, outro|dia, meu marido me deu um|
 c_system:m.803,7D80C7BD,Que amor.|Agradeça a mim.{A1}
 c_system:m.804,6D1726F7,"  No meu aniversário, outro|dia, meu marido me deu um|enfeite de cabelo que ele|mesmo fez. Ele não leva|jeito, mas fez na forma da|minha flor favorita. Fiquei|encantada!{A1}"
 c_system:m.805,7D80C7BD,Que amor.|Agradeça a mim.{A1}
-c_system:m.806,DF8CB135,"  Sabe quem está falando?|Sua viagem vai bem? Quando|entrar de novo no meu barco,|quero ouvir algumas das suas|histórias.{A1}"
+c_system:m.806,DF8CB135,"  Sabe quem está escrevendo?|Sua viagem vai bem? Quando|entrar de novo no meu barco,|quero ouvir algumas das suas|histórias.{A1}"
 c_system:m.807,76CF8DC6,É claro.|Que chatice.{A1}
 c_system:m.808,6283A481,"  Sou agricultor de Fum.|Você não anda desperdiçando|a comida de que não gosta,|anda? Se pensar em jogar|fora, pode me avisar? Eu|troco para você.{A1}"
 c_system:m.809,12609395,Por favor!|Não precisa.{A1}
 c_system:m.810,CB0B5B21,"  Não fique escolhendo|muito o que come. Mas o|que se come à força não|tem gosto bom. Troco um|item por pessoa para que|nada se perca. Por favor,|dê valor à comida.{A1}"
 c_system:m.811,D4F58CA1,"Obrigad{E4}o{E6}a{E7}.|Não, obrigad{E4}o{E6}a{E7}.{A1}"
-c_system:m.812,A8C6D5C9,"  Como vai todo mundo na|caravana? Eu estou ótimo! Na|verdade, tenho um favor a|pedir. Meu irmãozinho quer|uma estrela. Você tem|alguma?{A1}"
+c_system:m.812,A8C6D5C9,"  Como vai todo mundo na|caravana? Eu estou muito|bem! Na verdade, tenho um|favor a pedir. Meu irmãozinho|quer uma estrela. Você tem|alguma?{A1}"
 c_system:m.813,6B8375FF,Seriam {D9 0001}?|Que bobagem.{A1}
 c_system:m.814,E8E6C73B,"Car{E4}o{E6}a{E7} {A8 0000},|  Obrigada por realizar o|desejo do meu filho. A doença|o deixou fraco, mas ele se|animou muito quando segurou a|estrela na mão. Não sei como|agradecer.{A1}"
 c_system:m.815,AF7F8FF5,De nada.|Deu um trabalhão.{A1}
-c_system:m.816,6CBB6093,"  Trabalho na pousada de|Alfitaria. Obrigado por ficar|conosco. Por acaso você levou|a lamparina do seu quarto?|Não, não estou desconfiando|só por você ser Selkie.{A1}"
+c_system:m.816,6CBB6093,"  Trabalho na pousada de|Alfitaria. Agradecemos a sua|estadia. Por acaso você levou|a lamparina do seu quarto?|Não, não estou desconfiando|só por você ser Selkie.{A1}"
 c_system:m.817,2A2D6985,"Não fui eu.|Droga, me pegou.{A1}"
 c_system:m.818,8E1ACB19,"  Mil desculpas! Olhamos o|quarto de novo e achamos a|lamparina. Sinto muito por|ter duvidado de você. Por|favor, aceite isto pelo nosso|engano.{A1}"
 c_system:m.819,9F4957DE,Que atrevimento!|Tudo bem.{A1}
-c_system:m.820,237A58DD,"  Muito obrigado por roubar|a lamparina! Ela é|amaldiçoada, e perdemos|muitos clientes por causa|dela! Aliás, estou mandando|umas coisas que você|esqueceu aqui.{A1}"
+c_system:m.820,237A58DD,"  Agradecemos muito por ter|roubado a lamparina! Ela é|amaldiçoada, e perdemos|muitos clientes por causa|dela! Aliás, estou mandando|umas coisas que você|esqueceu aqui.{A1}"
 c_system:m.821,6657149C,Que maluquice.|Amaldiçoada? Bah!{A1}
 c_system:m.822,3029E60C,"  Ver você nos lembra a|nossa juventude. Ainda me|lembro das nossas aventuras|na caravana, como aquela vez|em que... Ah, nós, velhos,|não devíamos nos gabar|dessas histórias.{A1}"
 c_system:m.823,F38718A6,Você esqueceu!|Incrível!{A1}
@@ -6076,13 +6076,13 @@ c_system:m.868,6F3DF09D,"  Quando dei comida aos|passarinhos hoje cedo, vi|tamb�
 c_system:m.869,BD266AEC,Que alívio.|Tanto faz.{A1}
 c_system:m.870,20674576,"  Obrigado por mandar aquilo,|mas não serviu.|  Acho que vou tentar|de novo com algo menos|esquisito. Mas obrigado|assim mesmo.{A1}"
 c_system:m.871,AC790E43,Boa sorte.|Então devolva.{A1}
-c_system:m.872,BAA6C8BA,"  Eu não podia ficar de|braços cruzados com a roda|d'água quebrada, então|comecei a mexer nela. Ficou|boa num instante!|  Desculpe se deixei você|com preocupação.{A1}"
+c_system:m.872,BAA6C8BA,"  Eu não podia ficar de|braços cruzados com a roda|d'água quebrada, então|comecei a mexer nela. Ficou|boa num instante!|  Desculpe se preocupei|você.{A1}"
 c_system:m.873,E7E72FED,Que bom.|Não demore tanto!{A1}
 c_system:m.874,7567A0E0,"  Tentei pescar usando o que|você mandou como isca. Mas,|em vez de atrair os peixes,|aquilo espantou todos!|  Acho que essas coisas|acontecem, mas vou pescar do|meu jeito.{A1}"
 c_system:m.875,A51C5B4B,Divirta-se.|Acontece.{A1}
 c_system:m.876,A5E11DC7,"  Viu? Eu disse. Sou sua mãe,|afinal de contas.|  Acho que isso é algo que|você não consegue fazer.{A1}"
 c_system:m.877,D7ADBE6F,"Consigo, sim.|A idade traz sabedoria.{A1}"
-c_system:m.878,003144E5,  Obrigado por mandar aquela|comida. Todos provaram um|pouco. Estava tão boa que|acabou logo! Quero mais!{A1}
+c_system:m.878,003144E5,  Valeu por mandar aquela|comida. Todos provaram um|pouco. Estava tão boa que|acabou logo! Quero mais!{A1}
 c_system:m.879,0A10AF5C,"Um dia, quem sabe.|Vai sonhando.{A1}"
 c_system:m.880,F318FE18,"  Papai disse que reclamar|não mata a fome, e agora ele|está trabalhando no campo.|Eu também estou ajudando. Ano|que vem vamos ter muito o que|colher!{A1}"
 c_system:m.881,2144A463,Talvez não.|Tem razão.{A1}
@@ -6110,11 +6110,11 @@ c_system:m.902,712B6026,  Papai descobriu que me|machuquei feio no ano|passado. 
 c_system:m.903,CA19A614,Faça isso.|Dá até pena.{A1}
 c_system:m.904,258E7873,"  Eu já tinha esquecido|aquele vexame até ler a sua|carta, e agora me lembrei de|tudinho. Desculpem, pessoal!{A1}"
 c_system:m.905,D4052E11,Desculpe.|Era melhor nem contar.{A1}
-c_system:m.906,841E44F1,"  Isso, {DB 0001}!|Mas não preciso mais. Meu|irmão estava doente, e eu|queria animá-lo com uma.|Ele já está melhor, mas|obrigado assim mesmo.{A1}"
+c_system:m.906,841E44F1,"  Isso, {DB 0001}!|Mas não preciso mais. Meu|irmão estava doente, e eu|queria animá-lo com uma.|Ele já está melhor, mas|valeu assim mesmo.{A1}"
 c_system:m.907,83587305,Que bom.|Tanto faz.{A1}
 c_system:m.908,BF5B0DED,  Não é bobagem! Meu|irmãozinho está doente. Eu|queria muito uma para|animá-lo... Agora nunca mais|vou confiar em caravaneiros!{A1}
 c_system:m.909,DCC936CA,Problema seu.|Falei sem pensar.{A1}
-c_system:m.910,E7A2AAFC,"  Mamãe cortou uma cenoura|estrela e pôs na sopa. Depois|de comer, meu irmão melhorou|muito.|  Obrigado por me ensinar a|pegar uma estrela.{A1}"
+c_system:m.910,E7A2AAFC,"  Mamãe cortou uma cenoura|estrela e pôs na sopa. Depois|de comer, meu irmão melhorou|muito.|  Valeu por me ensinar a|pegar uma estrela.{A1}"
 c_system:m.911,76C0EF8E,Que horror.|Que bom.{A1}
 c_system:m.912,91E4C291,"  Ah, é? Bom, se nem você|sabe, como é que eu ia saber?|  Agora estou bem melhor.{A1}"
 c_system:m.913,57A285F0,Isso não é bom.|Que bom.{A1}
@@ -6136,9 +6136,9 @@ c_system:m.928,12F397B7,"  Ei, irmão, na sua caravana|só tem homem, né? Sem|n
 c_system:m.929,05449A51,"Quem precisa delas?|É, não aguento mais.{A1}"
 c_system:m.930,3F65E515,"  Não tem nenhum homem na|sua caravana, né? Quando as|meninas se juntam, só sabem|tagarelar. Como seu irmão,|eu me preocupo com você.{A1}"
 c_system:m.931,439A95F3,Estamos bem.|Olha essa boca!{A1}
-c_system:m.932,BE42C6FD,"  Mentira! A cartomante disse|que você gosta de|{CB 0001}!|  Espere, essa é a mamãe! Ah,|você ainda é criança.{A1}"
+c_system:m.932,BE42C6FD,"  Mentira! A vidente disse|que você gosta de|{CB 0001}!|  Espere, essa é a mamãe! Ah,|você ainda é criança.{A1}"
 c_system:m.933,4F673907,Que grosseria.|E daí?{A1}
-c_system:m.934,DDD33148,"  Mentira! A cartomante disse|que você gosta de|{CB 0001}!|  Espere, você gosta de mim?|Ora, por que não disse logo?|Tome aqui um dinheirinho!{A1}"
+c_system:m.934,DDD33148,"  Mentira! A vidente disse|que você gosta de|{CB 0001}!|  Espere, você gosta de mim?|Ora, por que não disse logo?|Tome aqui um dinheirinho!{A1}"
 c_system:m.935,57C57054,Você cai em tudo.|Obrigad{E4}o{E6}a{E7}.{A1}
 c_system:m.936,80BD6BF5,"  Não acredito! Você está de|olho em outra pessoa, né? Eu|ainda nem achei o meu amor.|  Quando voltar a {CF},|me conte quem é! Eu dou um|jeito de juntar vocês!{A1}"
 c_system:m.937,BBC1B411,Pergunte às estrelas.|Eu agradeceria.{A1}
@@ -6153,7 +6153,7 @@ c_system:m.945,FE6F9553,Tem razão.|Que sem graça.{A1}
 c_system:m.946,E2762FF7,"  A bezerra parou de tomar|leite assim que você partiu.|Ela sente muita, muita falta|de você.|  Volte logo, por favor.{A1}"
 c_system:m.947,8894191B,Vou voltar.|Também sinto saudade.{A1}
 c_system:m.948,D34E8EEF,  As vacas andam dando pouco|leite ultimamente.|  Pegue a nossa mirra e volte|direto para casa! Contamos|com você.{A1}
-c_system:m.949,AD99AE73,Pode deixar.|Não consigo.{A1}
+c_system:m.949,AD99AE73,Pode deixar.|Não posso.{A1}
 c_system:m.950,0549EB4B,"  Outro dia, uma das nossas|vacas caiu e se machucou. Todo|mundo ajudou a carregar, mas|ela era tão pesada!|  Nessas horas penso como|tudo seria mais fácil com|você aqui.{A1}"
 c_system:m.951,BE45522C,Queria poder ajudar.|Ainda bem que escapei.{A1}
 c_system:m.952,6C161B1B,"  Eu estava me divertindo|tanto em cima da vaca, mas|levei bronca por brincar com|o animal que nos dá leite.|Mas eles têm razão: eu devia|cuidar melhor dela.{A1}"
@@ -6208,7 +6208,7 @@ c_system:m.1000,E340F704,"  A fome pode derrubar o|ânimo. Tome, coma isto e|man
 c_system:m.1001,CB04925C,Obrigad{E4}o{E6}a{E7}.|Eca.{A1}
 c_system:m.1002,C6C381B9,  Aqui está chovendo|desde cedinho. Aí está|fazendo sol? Você está|tão longe que até o tempo|é diferente? Volte logo|para casa.{A1}
 c_system:m.1003,F0E5FF9D,Aqui tem sol.|Aqui está chovendo.{A1}
-c_system:m.1004,4EC725ED,"  Nem acredito que você está|tão longe de casa. No meu|tempo de caravaneiro, a gente|ficava sempre perto da|aldeia. Volte para casa antes|que esqueça o caminho!{A1}"
+c_system:m.1004,4EC725ED,"  Nem acredito que você está|tão longe de casa. No meu|tempo de caravana, a gente|ficava sempre perto da|aldeia. Volte para casa antes|que esqueça o caminho!{A1}"
 c_system:m.1005,E2D5E52F,Não sou mais criança.|Já estou indo.{A1}
 c_system:m.1006,4177C8ED,  Lembra que a gente brigou|antes de você partir? Eu não|liguei nem um pouco até a|mamãe contar como a viagem é|perigosa. Me desculpe. Volte|para casa em segurança.{A1}
 c_system:m.1007,48A9E12D,Eu estou bem.|Agora é tarde!{A1}
@@ -6220,7 +6220,7 @@ c_system:m.1012,6B208264,"  Queria escrever e mandar|mais cartas, mas o Moogle|q
 c_system:m.1013,75CAD440,Tem razão.|Não são preciosas.{A1}
 c_system:m.1014,2B0CC8C3,"  Cartas são tão úteis. Ao|reler, a gente revive o que|sentia na época em que foram|escritas.{A1}"
 c_system:m.1015,6BBA97A8,É verdade.|Não concordo.{A1}
-c_system:m.1016,CCB6C134,"  Cem anos se passaram desde|que você partiu em viagem.|Bom trabalho, e obrigado.{A1}"
+c_system:m.1016,CCB6C134,  Cem anos se passaram desde|que você partiu em viagem.|Bom trabalho. Eu agradeço.{A1}
 c_system:m.1017,993FDBF0,Não há de quê.|Cadê a recompensa?{A1}
 c_system:m.1018,3EE86068,"  Você nunca mais vai voltar?|Vai voltar, não vai? Eu sei|que vai. Então deixo esta|carta para você, com amor.|Que você a encontre à sombra|desta árvore.{A1}"
 c_system:m.1020,9BF1D2EF,"  Depois de todo esse|tempo, finalmente|podemos ficar juntos.|Ninguém nunca mais vai|nos separar!{A1}"
@@ -6282,7 +6282,6 @@ c_system:m.1076,2F437A7D,"Aquele barqueiro é incrível!|A mãe dele está à be
 c_system:m.1077,AD376E3C,"Ei, soube da mãe do|barqueiro? Ela se|recuperou! Que alegria!{C4}Dizem que uma caravana|andou pagando os olhos da|cara pela travessia!{A1}"
 c_system:m.1078,F68047B6,Mensagem de teste{C9}
 c_system:m.1079,488F103E,Nova Anotação no Diário{A1}
-c_system:m.1080,B15AC771,{B6}{C5 08}{C6 1E}{C7 0F}Fim{A1}
 c_system:m.1081,E33CA828,<Glup>{A3 1E}{C9}
 c_system:m.1082,33E37F5E,Fantástico!{A3 1E}{C9}
 c_system:m.1083,F829561F,Nada mau!{A3 1E}{C9}
@@ -6413,7 +6412,7 @@ castle:m.98,5E6D5B96,Em guarda!{A3 0F} Tome!|{A3 0F}Estou{A3 0F} treinando.|{A3 
 castle:m.99,26AA4713,"Meu pai era um grande|guerreiro! Mas um dia|partiu e nunca voltou.{C4}Algum vilão deve ter|pegado ele, mas um dia|vou me vingar!{A1}"
 castle:m.100,EA213F44,"Já ouviu falar|do {CB 0201}? Dizem|que é um canalha!{C4}Vai ver foi ele que|matou meu pai!{C4}Também ouvi falar de um|bando de bandidos. Vou|acabar com todos, para|a gente viver em paz!{A1}"
 castle:m.101,F28927C2,"Hum... Então os bandidos|não matam ninguém, né?{C4}Aposto que foi o|{CB 0201} que matou|meu pai. Só pode ser!{A1}"
-castle:m.102,B852D391,Eu derrotei o|{CB 0201}! Levei a|armadura dele para casa|como troféu!{C4}Mas às vezes minha mãe|olha para ela e chora.|Deve se lembrar do pai.{C4}Então tenho que treinar|muito e ficar forte.|Assim ela nunca vai ter|que chorar por mim!{A1}
+castle:m.102,B852D391,Eu derrotei o|{CB 0201}! Levei a|armadura dele para casa|como troféu!{C4}Mas às vezes minha mãe|olha para ela e chora.|Deve lembrar do papai.{C4}Então tenho que treinar|muito e ficar forte.|Assim ela nunca vai ter|que chorar por mim!{A1}
 castle:m.103,80FEABF5,"Meu dever é com o rei e|a princesa, mas eu|preferia que outro|vigiasse estas ruas.{A1}"
 castle:m.104,23E98758,"Os guardas de antes|eram valentes, mas|hoje as tropas estão|cheias de covardes!{A1}"
 castle:m.105,99B4B31E,"Essa não, a princesa|sumiu!{A1}"
@@ -6642,7 +6641,7 @@ farewell:m.73,F2EE8CE3,Que alegria me despedir|{E3}de você{E6}de vocês{E7} nes
 farewell:m.74,2CE67760,"No ano passado, falei do jovem|que fugiu na esperança de varrer|o miasma do mundo.{A1}"
 farewell:m.75,8903D330,"Era um rapaz estudioso.|Desde criança, sempre|adorou as suas pesquisas.{A1}"
 farewell:m.76,FCBBA69C,"Ele se dedicava ao estudo de um|elemento que governa os outros|quatro: terra, água, vento e fogo.{C4}Talvez tenha achado pistas na|{D2}corrente de miasma{B3}, pois dizia|que esse elemento era a chave|para salvar o mundo!{A1}"
-farewell:m.77,D974A89E,"Não, essa história fica para outro|dia. {E3}Perdoe{E6}Perdoem{E7} a minha conversa. Há|coisas mais importantes agora.{C4}{E3}Lembre-se{E6}Lembrem-se{E7}: {E3}volte{E6}voltem{E7} a salvo|para {B0}{CF}{B3}!{A1}"
+farewell:m.77,D974A89E,"Não, essa história fica para outro|dia. {E3}Perdoe{E6}Perdoem{E7} o meu falatório. Há|coisas mais importantes agora.{C4}{E3}Lembre-se{E6}Lembrem-se{E7}: {E3}volte{E6}voltem{E7} a salvo|para {B0}{CF}{B3}!{A1}"
 farewell:m.78,C82D1C92,"Então começa a sua quarta jornada.|Já se {E3}despediu{E6}despediram{E7} da família?{C4}{E3}Volte{E6}Voltem{E7} quando quiser{E3}{E6}em{E7}, para mostrar|que {E3}está{E6}estão{E7} bem.{A1}"
 farewell:m.79,309F5987,"Por falar nisso, faz tempo que|não recebemos cartas daquele|jovem estudioso.{A1}"
 farewell:m.80,8F16E54C,"Ele viu que salvar o mundo era um|fardo grande demais para um só, e|aceitou a ajuda de um cavaleiro famoso.{C4}Foi o que disse na última carta.{A1}"
@@ -6651,7 +6650,7 @@ farewell:m.82,C537B21C,"A cada ano que passa,|{E3}você ganha{E6}vocês ganham{E
 farewell:m.83,CD160A58,"{E3}Quer{E6}Querem{E7} que eu conte mais sobre o|nosso estudioso fujão?{C4}Pelo que soubemos, ele e seu aliado|guerreiro cruzaram o mar até o|{B0}Deserto de Lynari{B3}. Isso já faz|tempo, é claro.{A1}"
 farewell:m.84,7593F4C1,{D5 006E}{B5}{C6 1E}{C7 28}O raio faz o cacto sofrer|E tudo volta a acontecer{AB 02}{D6 03} {C8} {C9}
 farewell:m.85,9459DCA3,"{D5 006E}{B5}{C6 1E}{C7 28}Da pousada caída, quem vai lembrar?|Suas vigas tortas ninguém vai chorar{AB 02}{D6 03} {C8} {C9}"
-farewell:m.86,4E6154BD,"""Todas as pistas apontam o|{B0}Deserto de Lynari{B3} como o lar do|elemento que governa.""{C4}A carta dele trazia versos|misteriosos como estes.{C4}O que será que ele buscava nas|terras além do mar?{A1}"
+farewell:m.86,4E6154BD,"""Todas as pistas apontam o|{B0}Deserto de Lynari{B3} como o lar do|elemento que governa os outros.""{C4}A carta dele trazia versos|misteriosos como estes.{C4}O que será que ele buscava nas|terras além do mar?{A1}"
 farewell:m.87,D3B30136,"Se a sua busca um dia levar {E3}você{E6}vocês{E7} até|lá, que as lembranças de {B0}{CF}{B3} jamais|fiquem enterradas na areia!{A1}"
 farewell:m.88,B359A3EF,Está cada vez mais difícil dizer|adeus. Talvez seja só a velhice.{A1}
 farewell:m.89,4549CA94,"Ele nunca voltou, sabe?{C4}A última carta veio de um lugar|chamado {B0}Mag Mell{B3}. Desde então,|não tivemos mais notícias.{A1}"
@@ -6660,12 +6659,12 @@ farewell:m.91,57CB6889,"Afinal, ele nunca se contentaria com|feitos tão simples
 farewell:m.92,8187615A,"Ter objetivos é importante, mas não|{E3}se esqueça{E6}se esqueçam{E7} de voltar para nós.{C4}Não é tanto a mirra que esperamos,|e sim a volta da nossa caravana!{A1}"
 farewell:m.93,6B821930,"Mas que curioso, esse tal {B0}Mag Mell{B3}.|É um lugar saído das lendas.{C4}É como se o nosso estudioso|tivesse ido parar em uma terra|de fábulas.{A1}"
 farewell:m.94,0F94CABC,É hora de partir de novo. Talvez eu|tenha me preocupado demais.{C4}Não direi nada. {E3}Você não é mais|criança. Busque{E6}Vocês não são|mais crianças. Busquem{E7} os seus|próprios horizontes!{A1}
-farewell:m.95,5508A7FC,"Ah, o estudioso fujão? {E3}Esqueça{E6}Esqueçam{E7}. Em|breve a princesa levará também as|minhas lembranças e as transformará|no brilho do cristal.{A1}"
+farewell:m.95,5508A7FC,"Ah, o estudioso fujão? {E3}Esqueça{E6}Esqueçam{E7}. Em|breve a princesa levará também as|minhas memórias e as transformará|no brilho do cristal.{A1}"
 farewell:m.96,7C4C21D9,"Agora, pé na estrada. Nossos|pensamentos vão estar com|{E3}você{E6}vocês{E7} pelo caminho.{A1}"
 farewell:m.97,DD026BD0,"Agora, adeus!{A1}"
 farm:m.0,B57CA97A,Fictício.{A1}
 farm:m.1,8269168B,Você encontra uma casa|de Moogle.|{A7 0001}Fazer uma visita.|Deixar para lá.{A1}
-farm:m.2,73826BF1,"Boas-vindas aos|{AA 010013}{CC 0201}! É|pouco, mas aproveite. Não|que haja muito para isso...{A1}"
+farm:m.2,73826BF1,"Boas-vindas aos|{AA 010013}{CC 0201}! Temos|pouco, mas aproveite. Não|que haja o que aproveitar...{A1}"
 farm:m.3,AFB62958,"Só um momento,|por favor.{A1}"
 farm:m.4,3E5A3722,"Hã, o que era mesmo?{A1}"
 farm:m.5,AC00305E,"Ah, que céu lindo! Até|onde será que ele vai?{C4}Quem dera vê-lo sem|miasma.{A1}"
@@ -6835,7 +6834,7 @@ festa:m.25,17C74E29,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Os Campos de Fum.{A3 0
 festa:m.26,52FFA58A,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Esta é a aldeia dos Selkies.{A3 04} No começo,|{E3}senti{E6}sentimos{E7} um pouco de medo.{A3 04}||Ainda hoje {E3}me arrepio{E6}nos arrepiamos{E7} ao lembrar|o velho cais e o vento cortante.{A3 04}||Também me arrepiei ao ver que alguém|tinha levado a minha carteira.{A3 04} Nunca|mais quero voltar aqui.{A3 04}{A3 46}{C8} {C9}"
 festa:m.27,4543C3AC,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Mag Mell, aldeia lendária.{A3 04}||Ou melhor, uma aldeia que tenta|sumir das lendas.{A3 04}||Será que o tempo parou aqui?||O ar é sufocante.{A3 04}||Sopra um vento estranho.{A3 04}{A3 46}{C8} {C9}"
 festa:m.28,B5705888,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Visitei{E6}Visitamos{E7} um ninho de Moogle pela|primeira vez.{A3 04}||O Moogle {E3}me{E6}nos{E7} recebeu em casa com alegria.{A3 04}|Na hora de partir, achei que ele parecia|meio triste.{A3 04} {E3}Fiz{E6}Fizemos{E7} um carinho no|pompom da cabeça dele e {E3}dei{E6}demos{E7} adeus.{A3 04}||Será que todo Moogle vive com tanto|conforto?{A3 04}{A3 46}{C8} {C9}"
-festa:m.29,42345D4E,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Serpenteei{E6}Serpenteamos{E7} pelas colinas bem verdes e|{E3}segui{E6}seguimos{E7} a trilha até o rio Belle.{A3 04}||A tensão parecia ir embora com a correnteza|serena do rio.{A3 04} Seguindo em frente, {E3}derrotei{E6}derrotamos{E7}|muitos goblins.{A3 04} Logo {E3}vi{E6}vimos{E7} um arco-íris|sobre uma grande cachoeira.{A3 04}||Quem diria que {E3}eu lutaria{E6}lutaríamos{E7} contra|{DC 0001} no meio de tanta beleza!{A3 46}{C8} {C9}"
+festa:m.29,42345D4E,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Fui{E6}Fomos{E7} contornando as colinas bem verdes e|{E3}segui{E6}seguimos{E7} a trilha até o rio Belle.{A3 04}||A tensão parecia ir embora com a correnteza|serena do rio.{A3 04} Seguindo em frente, {E3}derrotei{E6}derrotamos{E7}|muitos goblins.{A3 04} Logo {E3}vi{E6}vimos{E7} um arco-íris|sobre uma grande cachoeira.{A3 04}||Quem diria que {E3}eu lutaria{E6}lutaríamos{E7} contra|{DC 0001} no meio de tanta beleza!{A3 46}{C8} {C9}"
 festa:m.30,3BE1491E,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}A {CC 0002} é uma relíquia do tempo em|que os Lilties reinavam.{A3 04} Hoje, os orcs mandam|ali.{A3 04}||Mina adentro, {E3}levei{E6}levamos{E7} sustos com a própria|sombra, lançada nas paredes pelas lamparinas|trêmulas.{A3 04}||No fundo, {DC 0001} {E3}me{E6}nos{E7} esperava.{A3 04}|Vencida a luta, {E3}recolhi{E6}recolhemos{E7} uma gota de mirra.{A3 04}{A3 46}{C8}{C9}"
 festa:m.31,C36F987A,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}visitei{E6}visitamos{E7} {CC 0002}.{A3 04} Andando por|tábuas sem fim, {E3}comecei{E6}começamos{E7} a entender o|que os Selkies devem ter sentido.{A3 04}||{E1 02}{DC 0001} {E3}me{E6}nos{E7} esperava no fim.{A3 04} Os|Selkies devem ter lutado com essa criatura|ao buscar um novo lar.{A3 04}||A árvore de mirra pendia tristonha, como se|marcasse onde jazem os sonhos dos Selkies.{A3 04}{A3 46}{C8} {C9}"
 festa:m.32,A91B39D1,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Aqui {E3}estou{E6}estamos{E7}, no {CC 0002}.{A3 04} Um mar de|areia se estende por todos os lados.{A3 04}|Tesouro enterrado? {E3}Temi{E6}Tememos{E7} não achar|nem uma árvore de mirra nesta desolação.{A3 04}||O tesouro lendário teve que|esperar.{A3 04} {E3}Lutei{E6}Lutamos{E7} contra {DC 0001} e|{E3}recolhi{E6}recolhemos{E7} uma gota de mirra.{A3 04}||Nossa, como {E3}estou{E6}estamos{E7} longe de casa!{A3 46}{C8} {C9}"
@@ -6883,7 +6882,7 @@ festa:m.73,3C7DC693,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Cruzei{E6}Cruzamos
 festa:m.74,7C472EDE,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Alfitaria.{A3 04}||Havia uma pessoa a menos no grupo.{A3 04}|{E3}Temi{E6}Tememos{E7} que um monstro tivesse|pegado alguém, mas disseram que Sol|tinha se aposentado!||Parece que ele virou pai.{A3 04} {E3}Eu quis{E6}Nós quisemos{E7}|mandar um dinheiro para ele, mas a bolsa|andava meio vazia.{A3 04}{A3 46}{C8} {C9}"
 festa:m.75,41C8AAEE,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Alfitaria.{A3 04}||Havia uma pessoa a menos no grupo.{A3 04}|{E3}Temi{E6}Tememos{E7} que um monstro tivesse|pegado alguém, mas disseram que Sol|tinha se aposentado!||Parece que ele virou pai.{A3 04} Pensando bem,|me lembro de ouvir que o meu pai também|deixou a caravana quando eu nasci.{A3 04}{A3 46}{C8} {C9}"
 festa:m.76,35DECB4C,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}resolvi{E6}resolvemos{E7} pegar uma estrada|lateral para variar.{A3 04}||Para {E3}minha{E6}nossa{E7} surpresa, alguém chamou|pela caravana.{A3 04}||Era um grupo de Clavats de cara|bondosa.{A3 04} Pelas roupas, deviam ser dos|Campos de Fum.{A3 04}{A3 46}{C8} {C9}"
-festa:m.77,198DD35F,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Dividi{E6}Dividimos{E7} uma refeição com a caravana|de Fum.{A3 04}||Eles {E3}me{E6}nos{E7} ofereceram pão e carne fresquinhos|da fazenda.{A3 04} O pão era macio demais, e a|carne, tenra e deliciosa.{A3 04}||Mas o pão duro que a mamãe faz ainda é|um dos meus favoritos.{A3 04}{A3 46}{C8} {C9}"
+festa:m.77,198DD35F,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Dividi{E6}Dividimos{E7} uma refeição com a caravana|de Fum.{A3 04}||Eles {E3}me{E6}nos{E7} ofereceram pão e carne fresquinhos|da fazenda.{A3 04} O pão era incrivelmente macio, e|a carne, tenra e deliciosa.{A3 04}||Mas o pão duro que a mamãe faz ainda é|um dos meus favoritos.{A3 04}{A3 46}{C8} {C9}"
 festa:m.78,C9973E5A,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Jake, da caravana de Fum, disse algo|interessante hoje: toda planta guarda em|si o poder da mirra.{A3 04}||Eu nunca tinha pensado nisso, mas ele pode ter|razão.{A3 04} Nenhuma planta sofre com o miasma.{A3 04}||Pensando bem, os monstros também não.{A3 04}|Será que o poder da mirra existe dentro|dos monstros também?{A3 46}{C8} {C9}"
 festa:m.79,C3DD612A,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Acampei{E6}Acampamos{E7} com a caravana de Fum e {E3}andei{E6}andamos{E7}|um pouco com eles hoje de manhã.{A3 04}||O jeito gentil deles me lembrou a minha família.{A3 04}|Quando falei do ofício dos meus pais, me|deram uns conselhos sobre plantio.{A3 04}||Talvez eu mande umas sementes para casa.{A3 04}{A3 46}{C8} {C9}"
 festa:m.80,BFB44609,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Ao amanhecer, {E3}encontrei{E6}encontramos{E7} a caravana|de Fum.{A3 04}||Sempre que a gente se vê, a conversa vai|parar na natureza ou na lavoura.{A3 04}||Eles têm os pés no chão em tudo.{A3 04} Ouvindo|as suas histórias, não há como não sentir|que essa vida é um bom jeito de sobreviver|neste mundo cheio de miasma.{A3 04}{A3 46}{C8} {C9}"
@@ -6891,7 +6890,7 @@ festa:m.81,DA2A3689,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Foi uma surpresa ver a
 festa:m.82,6E53AD89,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Foi uma surpresa ver a caravana de Fum|perto da estrada principal.{A3 04}||É raro eles virem tão longe, mas hoje|estavam ali vendendo o que tinham de sobra.{A3 04}||Quando {E3}resolvi{E6}resolvemos{E7} comprar, eles deram|mais um item de brinde.{A3 04}||Os Clavats são mesmo generosos!{A3 46}{C8} {C9}"
 festa:m.83,34D99AE8,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Encontrei{E6}Encontramos{E7} a caravana de Fum perto|da estrada principal, e eles tentaram {E3}me{E6}nos{E7}|empurrar suas mercadorias.{A3 04}||Sheula disse que tinham coisa demais para|levar de volta, mas o brilho nos olhos|de Jake entregava que só queriam o|{E3}meu{E6}nosso{E7} dinheiro.{A3 04} Nunca pensei que Clavats|fossem tão espertalhões.{A3 04} É claro que não|{E3}comprei{E6}compramos{E7} nada.{A3 04}{A3 46}{C8} {C9}"
 festa:m.84,2182956D,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Foi uma surpresa ver a caravana de Fum|perto da estrada principal.{A3 04}||É raro eles virem tão longe, mas hoje|estavam ali vendendo o que tinham de sobra.{A3 04}||{E3}Eu quis{E6}Nós quisemos{E7} comprar algo, mas faltava|dinheiro, e eles não aceitaram pechinchar.{A3 04}|O mundo aqui fora é duro.{A3 04}{A3 46}{C8} {C9}"
-festa:m.85,5F8E29DF,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Leuda.{A3 04}||Aqueles dois Selkies são umas figuras.{A3 04}|Pareciam mais ocupados em curtir a viagem|do que em cumprir o dever.{A3 04} Era um jeito|leve de ver as coisas, mas me preocupou.{A3 04}||Comecei a entender o que Sol, de Alfitaria,|deve ter sentido {E3}por mim{E6}por nós{E7}.{A3 04}{A3 46}{C8} {C9}"
+festa:m.85,5F8E29DF,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Leuda.{A3 04}||Aqueles dois Selkies são umas figuras.{A3 04}|Pareciam mais ocupados em curtir a viagem|do que em cumprir o dever.{A3 04} Era um jeito|leve de ver as coisas, mas me preocupou.{A3 04}||Comecei a entender o que Sol, de Alfitaria,|deve ter sentido ao {E3}me{E6}nos{E7} ver.{A3 04}{A3 46}{C8} {C9}"
 festa:m.86,7541EC3B,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Vi{E6}Vimos{E7} o casal de Leuda.{A3 04} Os dois|Selkies são a caravana daquela|aldeia distante.{A3 04}||Perguntaram como ia a {E3}minha{E6}nossa{E7}|busca por mirra, mas pareciam|despreocupados demais com a deles.{A3 04}{A3 46}{C8} {C9}"
 festa:m.87,4658F031,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Encontrei{E6}Encontramos{E7} o casal de Leuda.{A3 04}||Perguntaram como iam as coisas, como|quem não quer nada, mas, assim que|viram quanta mirra {E3}eu tinha{E6}nós tínhamos{E7}|juntado, ficaram furiosos.{A3 04}||{E3}Eu não queria{E6}Não queríamos{E7} confusão, então {E3}tratei{E6}tratamos{E7}|de seguir caminho.{A3 04}{A3 46}{C8} {C9}"
 festa:m.88,AB0B9AE1,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Num longo caminho reto, {E3}avistei{E6}avistamos{E7} mais|adiante um casal discutindo feio.{A3 04}||Não era outra senão a caravana de Leuda.{A3 04}|Embora parecessem aflitos de verdade, {E3}fui{E6}fomos{E7}|firme{E3}{E6}s{E7} e {E3}passei{E6}passamos{E7} direto.{A3 04}||Afinal, caravaneiro nenhum sobrevive contando|com a bondade dos outros.{A3 04}{A3 46}{C8} {C9}"
@@ -6930,7 +6929,7 @@ festa:m.120,D6141608,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Não acredito! Eu sab
 festa:m.121,A56B181B,{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Será que sonhei? Ou vi mesmo alguma coisa nas|costas de Gurdy?||Ele disse algo bem estranho.{A3 04} Contou que tem|um irmão que nunca conheceu.{A3 04} O que será|que ele quis dizer?||   Três rochas esperam o beijo do inverno|   Uma a uma encontram o sossego eterno{A3 46}{C8} {C9}
 festa:m.122,1D8087AF,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Um bando de ladrões e um vigarista!||   O raio faz o cacto sofrer|   Da pousada caída, quem vai lembrar?|   Explode em chamas o cogumelo sozinho|   Três rochas esperam o beijo do inverno|   No fim uma flor há de desabrochar|   A luz sagrada seu poder vai mostrar||Talvez {E3}eu ache{E6}a gente ache{E7} um tesouro enterrado lá.{A3 04}{A3 46}{C8} {C9}"
 festa:m.123,FEE892A2,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Os Bandidos Listrados {E3}me{E6}nos{E7} cercaram e levaram|tudo o que havia de valor.{A3 04}||Na verdade, foi mais como se {E3}eu tivesse{E6}nós tivéssemos{E7}|dado tudo a eles.{A3 04} Por que {E3}fiz{E6}fizemos{E7} isso?||É melhor eu dormir um pouco.{A3 04}{A3 46}{C8} {C9}"
-festa:m.124,F718CCAE,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Por que alguém iria querer viajar pelo miasma?{A3 04}|Gurdy, o homem que quase {E3}dei{E6}demos{E7} por morto,|era um sujeito esquisito.{A3 04}||    O raio faz o cacto sofrer|    E tudo volta a acontecer||Não sei bem o que isso quer dizer, mas|{E3}aceitei{E6}aceitamos{E7} como pagamento pela carona até|a próxima aldeia.{A3 04}{A3 46}{C8} {C9}"
+festa:m.124,F718CCAE,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Por que alguém iria querer viajar pelo miasma?{A3 04}|Gurdy, o homem que quase {E3}deixei{E6}deixamos{E7} para|morrer, era um sujeito esquisito.{A3 04}||    O raio faz o cacto sofrer|    E tudo volta a acontecer||Não sei bem o que isso quer dizer, mas|{E3}aceitei{E6}aceitamos{E7} como pagamento pela carona até|a próxima aldeia.{A3 04}{A3 46}{C8} {C9}"
 festa:m.125,AC771F92,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Gurdy de novo.{A3 04} Hoje ele discutia com uma moça|de Fum.{A3 04} Por que brigar com caravaneiros se não|dá para viajar sem eles?||    Da pousada caída, quem vai lembrar?|    Suas vigas tortas ninguém vai chorar||Ele leu o verso como se fosse famoso, mas|{E3}eu nunca tinha{E6}nunca tínhamos{E7} ouvido aquilo.{A3 04}{A3 46}{C8} {C9}"
 festa:m.126,1D8087AF,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Um bando de ladrões e um vigarista!||   O raio faz o cacto sofrer|   Da pousada caída, quem vai lembrar?|   Explode em chamas o cogumelo sozinho|   Três rochas esperam o beijo do inverno|   No fim uma flor há de desabrochar|   A luz sagrada seu poder vai mostrar||Talvez {E3}eu ache{E6}a gente ache{E7} um tesouro enterrado lá.{A3 04}{A3 46}{C8} {C9}"
 festa:m.127,104FD44B,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Não muito longe da aldeia, alguém {E3}me{E6}nos{E7} chamou.{A3 04}||O homem se apresentou como Sol Racht, líder da|caravana de Alfitaria.{A3 04} Pelo jeito, a notícia da|{E3}minha{E6}nossa{E7} caravana já tinha chegado até eles.{A3 04} Foram|muito gentis, e um Moogle chamado Stiltzkin {E3}me{E6}nos{E7}|deu uma aula de combate.{A3 04}{A3 46}{C8} {C9}"
@@ -6967,7 +6966,7 @@ festa:m.166,A505392E,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Segundo o antigo sabe
 festa:m.167,A1B27D38,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Mu, é? Deixa eu ver.{A3 04}.{A3 04}.{A3 04} O que eles têm? Acho|que não cacei muitos.{A3 04} Alguns parecem de|fogo, outros de gelo, mas nenhum tem gel|gelado nem rochas de magma.{A3 04}""{A3 46}{C8} {C9}"
 festa:m.168,70C92850,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os ouriços.{A3 04}||Os espinhos das costas são sua principal|arma em batalha.{A3 04}||Apesar do corpo pequeno, lançam inimigos|pelos ares com as ondas de choque que criam|ao se jogar no chão.{A3 04}||Ouriços sombrios sabem lançar maldições.{A3 04}{A3 46}{C8} {C9}"
 festa:m.169,EA5A8E7F,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Segundo o antigo saber yuke, todos os ouriços|resistem ao fogo.{A3 04}||Os comuns não têm outra resistência.{A3 04} Já os|ouriços de pedra só sentem a magia Gravidade,|e Sagrado é a única magia que os ouriços|sombrios temem.{A3 04}{A3 46}{C8} {C9}"
-festa:m.170,4CB8D1ED,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Ouriços costumam ter ouro, prata e bolas de|cristal.{A3 04} Os de pedra preferem ferro e mitril.{A3 04}|Mas os ouriços sombrios têm rubis, jade e até|kits de fada! Cace esses sempre que puder!""{A3 46}{C8} {C9}"
+festa:m.170,4CB8D1ED,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Ouriços costumam ter ouro, prata e bolas de|cristal.{A3 04} Os de pedra preferem ferro e mitril.{A3 04}|Mas os ouriços sombrios têm rubis, jade e até|kits de fera! Cace esses sempre que puder!""{A3 46}{C8} {C9}"
 festa:m.171,EDA7FAB5,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os esqueletos.{A3 04}||Por serem ossos que se movem, muitos acham|que são mortos-vivos.{A3 04} Na verdade, não passam|de matéria movida por magia.{A3 04}||Usam vários tipos de arma e, de vez em|quando, dão um golpe poderoso.{A3 04} Alguns|concentram seu poder para lançar|magias ou maldições.{A3 04}{A3 46}{C8} {C9}"
 festa:m.172,F4C2F0A2,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Segundo o antigo saber yuke, esqueletos|odeiam fogo.{A3 04}||Se quiser tentar a fusão de magias, use gelo|para congelar as juntas deles e raio para|perturbar as forças mágicas que os animam.{A3 04}{A3 46}{C8} {C9}"
 festa:m.173,E71FE8A2,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Não sei por quê, mas quase todo esqueleto|carrega uma engrenagem.{A3 04} Será que é um osso?|Pensando bem, prefiro nem saber.{A3 04}""{A3 46}{C8} {C9}"
@@ -6994,7 +6993,7 @@ festa:m.193,B57AE535,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Segundo o antigo sabe
 festa:m.194,8AC08F84,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""As águas-vivas elétricas são lindas, né?|Adoro como elas brilham.{A3 04} Elas têm bolas de|trovão, lascas brilhantes, bolas de cristal, rubis|e jade.{A3 04} Viu só? Estão cheias de coisas bonitas|e brilhantes.{A3 04}""{A3 46}{C8} {C9}"
 festa:m.195,382EADC0,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os espectros.{A3 04}||Seu núcleo é uma alma viva, presa a uma|maldade ainda maior que a dos fantasmas.{A3 04}||Eles tentam reforçar esses laços sugando a|vitalidade dos vivos.{A3 04}{A3 46}{C8} {C9}"
 festa:m.196,E122B469,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Segundo o antigo saber yuke, os espectros|foram criados para algum fim sombrio.{A3 04}||Ao que parece, a maldade não se une a uma|alma viva de forma natural.{A3 04}||Venham de onde vierem, são mortos-vivos,|então é preciso lançar Sagrado antes que|sofram algum dano.{A3 04}{A3 46}{C8} {C9}"
-festa:m.197,C938FB99,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Acredite se quiser, espectros deixam pó|celestial.{A3 04} Eles também carregam água benta.{A3 04} Dá|até para imaginar o que eles eram em vida.{A3 04} E|deixam outras coisas também.{A3 04}""{A3 46}{C8} {C9}"
+festa:m.197,C938FB99,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Acredite se quiser, espectros deixam pó|celestial.{A3 04} Eles também carregam água benta.{A3 04} Fico|pensando no que eles eram em vida.{A3 04} E|deixam outras coisas também.{A3 04}""{A3 46}{C8} {C9}"
 festa:m.198,9048051D,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os goblins.{A3 04}||São criaturinhas inquietas, mas têm a força de|um homem e inteligência para usar magia e|armas.{A3 04} Só que não têm nem um pingo de|sensibilidade ou de razão.{A3 04}||São espertos em batalha: muitas vezes atiram|pedras de longe, bem fora de alcance.{A3 04}{A3 46}{C8} {C9}"
 festa:m.199,00E9C056,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Segundo o antigo saber yuke, os goblins|vieram da Trilha River Belle e hoje infestam|todos os cantos do mundo.{A3 04}||Resistem um pouco ao frio, mas não há|muito mais que dizer.{A3 04}{A3 46}{C8} {C9}"
 festa:m.200,4CD9A949,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Os goblins são uns danadinhos atrevidos e|fogem num piscar de olhos.{A3 04} Nunca têm|nada de especial, nem os maiores.{A3 04} Se bem|que uma vez eu tive sorte e achei liga|metálica e mitril.{A3 04}""{A3 46}{C8} {C9}"
@@ -7010,7 +7009,7 @@ festa:m.209,BEA75107,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Ma
 festa:m.210,C8290C5B,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}aprendi{E6}aprendemos{E7} sobre o gigas.{A3 04}||O enorme gigas vive na Caverna Selepation.{A3 04}|Dizem que ele devora suas pobres vítimas.{A3 04}||Seus golpes são mortais.{A3 04} Muito cuidado com o|gancho de direita, que deixa qualquer um|desacordado.{A3 04} Ele sempre respira fundo antes|de soltar seu gigassopro gelado.{A3 04}{A3 46}{C8} {C9}"
 festa:m.211,8B00D781,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Segundo o antigo saber yuke, o gigas|detesta fogo.{A3 04}||Ele resiste muito a tudo o que é frio.{A3 04} Nem|magias de gelo fundidas podem feri-lo.{A3 04}{A3 46}{C8} {C9}"
 festa:m.212,408B7FCE,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, comentou:||""Será que o gigas come gente mesmo?{A3 04} Vai ver|aquelas presas afiadas são para mastigar as|pessoas bem devagar. Deve doer! Ai, só de|pensar! Mas eu quero garras de gigas, então|vou arriscar e lutar com ele.{A3 04}""{A3 46}{C8} {C9}"
-festa:m.213,43F0F7DE,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os coeurls.{A3 04}||Têm o corpo esguio e a barba comprida.{A3 04} Como|sugere esse ar de sábio, também lançam magias.{A3 04}||A barba é resistente e bate com força para|lançar um homem pelos ares, e seu repertório|de magias é mesmo de dar medo.{A3 04}{A3 46}{C8} {C9}"
+festa:m.213,43F0F7DE,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os coeurls.{A3 04}||Têm o corpo esguio e a barba comprida.{A3 04} Como|sugere esse ar de sábio, também lançam magias.{A3 04}||A barba é resistente e bate tão forte que|lança um homem pelos ares, e seu repertório|de magias é mesmo de dar medo.{A3 04}{A3 46}{C8} {C9}"
 festa:m.214,CFB02751,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Segundo o antigo saber yuke, coeurls resistem|muito à magia do tempo e do espaço.{A3 04}||Dizem que Lentidão, Parar e Gravidade não os|atingem, nem os efeitos de ataques encantados.{A3 04}||Eles ficam vulneráveis enquanto preparam|magias, então aproveite esse momento para|atacar com armas.{A3 04}{A3 46}{C8} {C9}"
 festa:m.215,3226117F,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Eu queria um coeurl de estimação.{A3 04} Eles são|tão elegantes! Costumam ter prata, rubis e,|às vezes, água benta.{A3 04} Mas eu caçaria um só|pelos bigodes!""{A3 46}{C8} {C9}"
 festa:m.216,D8BA46DD,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje {E3}aprendi{E6}aprendemos{E7} sobre o zu.{A3 04}||É chamado de rei dos céus e pode ficar do|tamanho de uma casa.{A3 04} Já atacou caravanas e|levou carroças inteiras!||Suas garras cruéis são do tamanho de um|homem.{A3 04} Batendo as asas, solta rajadas de|vento, e também ataca com projéteis mágicos.{A3 04}{A3 46}{C8} {C9}"
@@ -7092,28 +7091,28 @@ festa:m.291,B0C07A8A,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Ouvi{E6}Ouvimos{E
 festa:m.292,299526BD,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Ouvi{E6}Ouvimos{E7} a história da sombra, que só existe nos|antigos escritos dos Yukes.{A3 04}||Sinos fúnebres anunciam sua chegada.{A3 04} Não tocam|para agradar a essa morta-viva, mas para|chorar por sua presa condenada.{A3 04} Por causa dela,|os pais dizem: ""Seja bonzinho, senão a sombra|vem pegar você!""{A3 46}{C8} {C9}"
 festa:m.293,6EBE8CE3,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Ouvi{E6}Ouvimos{E7} a história do cavaleiro da morte, que só|existe nos antigos escritos dos Yukes.{A3 04}||Eles descrevem esse missionário da morte como|um gigante de armadura feita de ossos.{A3 04} Em cada|mão, ele leva uma arma enorme.{A3 04}||Dizem que chamas rubras tremulam pelas|frestas da armadura.{A3 04}{A3 46}{C8} {C9}"
 festa:m.294,A9FD4C71,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Ouvi{E6}Ouvimos{E7} a história da esfera, que só existe nos|antigos escritos dos Yukes.{A3 04}||Esse ser redondo flutua pelo ar.{A3 04} Quando|concentra seus poderes mágicos, transforma a|superfície do corpo num espelho.{A3 04} Quem vê nele o|próprio reflexo encontra a morte.{A3 04}{A3 46}{C8} {C9}"
-festa:m.309,27B9BD3F,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Com a primeira viagem para trás, {E3}minha{E6}nossa{E7}|caravana enfim voltou para casa.{A3 04}||Antes de partir, {E3}eu só conhecia{E6}só conhecíamos{E7} histórias do|mundo lá fora.{A3 04} Nele, {E3}encontrei{E6}encontramos{E7} emoção,|surpresa e alguns apertos.{A3 04} Sempre que|fecho os olhos, lembro bem das aventuras|em busca da mirra.{A3 04}||Hoje à noite é o festival.{A3 04} É hora de festejar!{A1}"
+festa:m.309,27B9BD3F,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Terminada a primeira viagem, {E3}minha{E6}nossa{E7}|caravana enfim voltou para casa.{A3 04}||Antes de partir, {E3}eu só conhecia{E6}só conhecíamos{E7} histórias do|mundo lá fora.{A3 04} Nele, {E3}encontrei{E6}encontramos{E7} emoção,|surpresa e alguns apertos.{A3 04} Sempre que|fecho os olhos, lembro bem das aventuras|em busca da mirra.{A3 04}||Hoje à noite é o festival.{A3 04} É hora de festejar!{A1}"
 festa:m.310,BFEDE79F,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Assim termina o segundo ano da {E3}minha{E6}nossa{E7} caravana.{A3 04}||O miasma atrasou {E3}meus{E6}nossos{E7} passos, e monstros|atacaram pelas costas.{A3 04} Mesmo assim, sempre|{E3}lembrarei{E6}lembraremos{E7} com carinho dos sorrisos que|{E3}recebi{E6}recebemos{E7} nas aldeias, e era uma alegria encontrar|outras caravanas na longa e solitária estrada.{A3 04}||Tomara que {E3}eu veja{E6}a gente veja{E7} todos no ano que vem.{A3 04}{A1}"
-festa:m.311,20BFB7FA,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Meu{E6}Nosso{E7} terceiro ano na caravana chega ao fim.{A3 04}||Enquanto novas lembranças nasciam, as do ano|passado começaram a sumir.{A3 04} Num conto de fadas,|um terrível demônio come as lembranças que se|apagam.{A3 04} O que será que acontece com elas quando|são esquecidas de vez.{A3 04}.{A3 04}.{A3 04}||Acho que guardar o passado com carinho pode|trazer tristeza na hora de encarar o futuro.{A3 04}{A1}"
-festa:m.312,2D147373,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Meu{E6}Nosso{E7} quarto ano na caravana acabou.{A3 04}||Tantas lembranças já se apagaram, da alegria dos|encontros ao suspense das primeiras batalhas.{A3 04}|Seria uma pena se juntar mirra fosse a única coisa|a {E3}me{E6}nos{E7} mover.{A3 04}||Mas não {E3}posso{E6}podemos{E7} olhar só para o passado.{A3 04}|Buscar mirra é ter esperança no futuro.{A3 04}{A1}"
+festa:m.311,20BFB7FA,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Meu{E6}Nosso{E7} terceiro ano na caravana chega ao fim.{A3 04}||Enquanto novas memórias nasciam, as do ano|passado começaram a sumir.{A3 04} Num conto de fadas,|um terrível demônio come as memórias que se|apagam.{A3 04} O que será que acontece com elas quando|são esquecidas de vez.{A3 04}.{A3 04}.{A3 04}||Acho que guardar o passado com carinho pode|trazer tristeza na hora de encarar o futuro.{A3 04}{A1}"
+festa:m.312,2D147373,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Meu{E6}Nosso{E7} quarto ano na caravana acabou.{A3 04}||Tantas memórias já se apagaram, da alegria dos|encontros ao suspense das primeiras batalhas.{A3 04}|Seria uma pena se juntar mirra fosse a única coisa|a {E3}me{E6}nos{E7} mover.{A3 04}||Mas não {E3}posso{E6}podemos{E7} olhar só para o passado.{A3 04}|Buscar mirra é ter esperança no futuro.{A3 04}{A1}"
 festa:m.313,CA52D9BD,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Já se passaram cinco anos desde a {E3}minha{E6}nossa{E7} partida.{A3 04}||Houve um homem que perdeu a memória e passava|os dias atrás de uma luz.{A3 04} Como alguém consegue|viver sem lembrança alguma? Talvez ele cace a luz|porque, sem memória, não lhe resta mais nada.{A3 04}||Se ainda se lembrasse, com certeza teria escolhido|outro caminho.{A3 04}{A1}"
 festa:m.314,92E47512,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Hoje acabou o {E3}meu{E6}nosso{E7} sexto ano.{A3 04}||Depois, {E3}ouvi{E6}ouvimos{E7} mais sobre o menino que matou|o Cavaleiro Negro.{A3 04} Parece que o pai partiu|antes de ele nascer.{A3 04}||Será que o menino só queria algum laço com o|pai?{A3 04} Ao vingar sua morte, criaria um vínculo|inquebrável com um homem que nunca teve a|chance de conhecer.{A3 04}{A1}"
-festa:m.315,B15BF684,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Esta noite {E3}festejo{E6}festejamos{E7} o fim do {E3}meu{E6}nosso{E7} sétimo ano.{A3 04}||""Em eras passadas não havia miasma, e o mundo|todo era um paraíso.{A3 04} Uma princesa tirava luz das|lembranças e, com elas, fazia o cristal brilhar.{A3 04}""||Nosso mundo já foi esse paraíso.{A3 04} Como fomos|esquecer de sonhar com um mundo sem miasma?{A1}"
-festa:m.316,2CC5E07B,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Meu{E6}Nosso{E7} oitavo ano chega ao fim.{A3 04}||""Um dia, uma estrela caiu dos céus.{A3 04} As lembranças|perderam o brilho, e o cristal se apagou.{A3 04} Da|escuridão, logo surgiu um grande mal.{A3 04}""||O resto se pode ouvir em Shella, mas isto não é|história para crianças.{A3 04} O meteoro foi tão real|quanto os monstros e o miasma.{A3 04}{A1}"
-festa:m.317,C606463C,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Cai o pano sobre o {E3}meu{E6}nosso{E7} nono ano.{A3 04}||""O demônio acordou faminto e pôs-se a engolir as|sombras.{A3 04} Por onde passava, brotavam monstros.{A3 04}""||A história é cheia de opostos: a estrela e a|escuridão, a princesa e o demônio, o brilho do|cristal e os monstros.{A3 04} E por trás de tudo|estão as lembranças.{A3 04} Acho que ela tenta dizer|algo importante.{A3 04}{A1}"
-festa:m.318,BA801328,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Meu{E6}Nosso{E7} décimo ano na caravana acabou.{A3 04}||""Depois que os monstros enegreceram nossas|lembranças, o demônio as devorou.{A3 04} Da escuridão,|nasceram novos monstros.{A3 04}""||Como era o resto da história? Tinha alguma coisa|sobre uma princesa, mas não {E3}consigo{E6}conseguimos{E7} lembrar|como termina.{A3 04}{A1}"
+festa:m.315,B15BF684,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Esta noite {E3}festejo{E6}festejamos{E7} o fim do {E3}meu{E6}nosso{E7} sétimo ano.{A3 04}||""Em eras passadas não havia miasma, e o mundo|todo era um paraíso.{A3 04} Uma princesa tirava luz das|memórias e, com elas, fazia o cristal brilhar.{A3 04}""||Nosso mundo já foi esse paraíso.{A3 04} Como fomos|esquecer de sonhar com um mundo sem miasma?{A1}"
+festa:m.316,2CC5E07B,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Meu{E6}Nosso{E7} oitavo ano chega ao fim.{A3 04}||""Um dia, uma estrela caiu dos céus.{A3 04} As memórias|perderam o brilho, e o cristal se apagou.{A3 04} Da|escuridão, logo surgiu um grande mal.{A3 04}""||O resto se pode ouvir em Shella, mas isto não é|historinha de criança.{A3 04} O meteoro foi tão real|quanto os monstros e o miasma.{A3 04}{A1}"
+festa:m.317,C606463C,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Cai o pano sobre o {E3}meu{E6}nosso{E7} nono ano.{A3 04}||""O demônio acordou faminto e pôs-se a engolir as|sombras.{A3 04} Por onde passava, brotavam monstros.{A3 04}""||A história é cheia de opostos: a estrela e a|escuridão, a princesa e o demônio, o brilho do|cristal e os monstros.{A3 04} E por trás de tudo|estão as memórias.{A3 04} {E3}Acho{E6}Achamos{E7} que ela tenta|dizer algo importante.{A3 04}{A1}"
+festa:m.318,BA801328,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}{E3}Meu{E6}Nosso{E7} décimo ano na caravana acabou.{A3 04}||""Depois que os monstros enegreceram nossas|memórias, o demônio as devorou.{A3 04} Da escuridão,|nasceram novos monstros.{A3 04}""||Como era o resto da história? Tinha alguma coisa|sobre uma princesa, mas não {E3}consigo{E6}conseguimos{E7} lembrar|como termina.{A3 04}{A1}"
 festa:m.319,F6C1F02D,"{C6 14}{C7 3C}{C5 04}{D5 006E}{D3 FF}Mais um ano com a caravana chega ao fim.{A3 04}||Em todo festival da mirra, o ancião conta a|história da {E3}minha{E6}nossa{E7} primeira partida.{A3 04} Nem|{E3}eu lembro{E6}nós lembramos{E7} de tudo sem espiar o diário.{A3 04} Mas a|alegria de ver a caravana partir e a tristeza de|ter que {E3}me{E6}nos{E7} mandar de volta ao perigo são|emoções que ele não consegue esquecer.{A3 04}{A1}"
 ff44:m.0,0171165D,{D4 02}{A6}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Produção|{D5 0064}{D3 FB}Akitoshi Kawazu{A3 64}{C9}
 ff44:m.1,4E85F75E,{D4 02}{A6}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Direção|{D5 0064}{D3 FB}Kazuhiko Aoki{A3 64}{C9}
 ff44:m.2,ADED3C4C,{D4 02}{A5}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Criação de Eventos|{D5 0064}{D3 F9}Masahiro Kataoka{A3 64}{C9}
 ff44:m.3,B2BCC99F,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Criação de Batalhas|{D5 0064}{D3 F9}Yuichi Tsuchiya{A3 64}{C9}
-ff44:m.4,A0D9BBDD,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Criação de Campo|{D5 0064}{D3 F9}Yasushi Matsumura{A3 64}{C9}
+ff44:m.4,A0D9BBDD,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Criação de Cenários|{D5 0064}{D3 F9}Yasushi Matsumura{A3 64}{C9}
 ff44:m.5,5CEC8756,{D4 02}{A5}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Programação Principal|{D5 0064}{D3 F9}Mitsuru Kamiyama{A3 64}{C9}
 ff44:m.6,7CB3FE2A,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Arte|{D5 0064}{D3 F9}Toshiyuki Itahana{A3 64}{C9}
 ff44:m.7,3CCC6B27,{D4 02}{A5}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Modelos de Personagens|{D5 0064}{D3 F9}Takanari Tajima{A3 64}{C9}
 ff44:m.8,9158E592,{D4 02}{A5}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Animação de Personagens|{D5 0064}{D3 F9}Go Kikuchi{A3 64}{C9}
 ff44:m.9,C35D9930,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Texturas de Personagens|{D5 0064}{D3 F9}Takuji Sasaki{A3 64}{C9}
-ff44:m.10,227C7D52,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Design de Campo|{D5 0064}{D3 F9}Kenzo Kanzaki{A3 64}{C9}
+ff44:m.10,227C7D52,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Design de Cenários|{D5 0064}{D3 F9}Kenzo Kanzaki{A3 64}{C9}
 ff44:m.11,CDFB7A96,{D4 02}{A5}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Efeitos Visuais|{D5 0064}{D3 F9}Shigeyuki Ohno{A3 64}{C9}
 ff44:m.12,9C787EE4,{D4 02}{A5}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Design de Menus|{D5 0064}{D3 F9}Kazuko Shibuya{A3 64}{C9}
 ff44:m.13,278C2FB7,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Composição|{D5 0064}{D3 F9}Kumi Tanioka{A3 64}{C9}
@@ -7121,7 +7120,7 @@ ff44:m.14,15158C7D,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Programa�
 ff44:m.15,644B56AC,{D4 02}{A5}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Programação de Som|{D5 0064}{D3 F9}Minoru Akao{A3 64}{C9}
 ff44:m.16,821DC9CB,{D4 02}{A4}{B6}{D3 FE}{C5 00}{C6 4B}{C7 32}{D5 003C}Efeitos Sonoros|{D5 0064}{D3 F9}Makoto Ise{A3 64}{C9}
 ff44:m.17,6824B7BB,teste{A1}
-ff44:m.18,059C446B,"{D4 02}{A6}{B6}{D3 FD}{C5 00}{C6 19}{C7 19}{D5 0046}{D1 0000FFD8}FINAL FANTASY CRYSTAL CHRONICLES|{A3 3A}{C8}{A3 15}{A3 15}{D5 0046}{D1 0000FFC4}PRODUÇÃO|{D5 0050}{D1 0000FFEC}Akitoshi Kawazu|{A3 3A}{C8}{A3 15}{D5 0050}|EQUIPE DE DESENVOLVIMENTO|{A3 3A}{C8}{D5 0046}DIREÇÃO|{D5 0050}Kazuhiko Aoki|{A3 3A}{C8}{D5 003C}CRIAÇÃO|{A3 3A}{C8}{D5 003C}CRIAÇÃO DE EVENTOS|{D5 0046}Masahiro Kataoka, Atsuko Ishikura|Akihiko Maeda, Masato Yagi|Kazuhiro Yamauchi|{A3 3A}{C8}{D5 003C}CRIAÇÃO DE BATALHAS|{D5 0046}Yuichi Tsuchiya||{D5 003C}CRIAÇÃO DE CAMPO|{D5 0046}Yasushi Matsumura, Kiminori Ono|{A3 3A}{C8}{D5 003C}ASSISTENTES|{D5 0046}Eri Ogawa, Tatsuhiko Enari|Ryoko Kato, Ginpei Tomoe|Shinya Hiratake|{A3 3A}{C8}{D5 003C}PROGRAMAÇÃO|{A3 3A}{C8}{D5 003C}PROGRAMAÇÃO PRINCIPAL|{D5 0046}Mitsuru Kamiyama||{D5 003C}PROGRAMAÇÃO DE CAMPO|{D5 0046}Eiichi Hasegawa|{A3 3A}{C8}{D5 003C}PROGRAMAÇÃO DE EFEITOS|{D5 0046}Yoshikazu Miyake||{D5 003C}PROGRAMAÇÃO DE MENUS|{D5 0046}Kazutoshi Tozawa|{A3 3A}{C8}{D5 003C}DESIGN|{A3 3A}{C8}{D5 003C}ARTE|{D5 0046}Toshiyuki Itahana, Yasuhisa Izumisawa|Yuichiro Kojima, Kaname Shindo|{A3 3A}{C8}{D5 003C}MODELOS DE PERSONAGENS|{D5 0046}Takanari Tajima, Koichi Ebe|Keiichiro Takahashi, Ryotaro Takahashi|Tasuku Tsuchiya, Yoshio Yamakawa|{A3 3A}{C8}{D5 003C}ANIMAÇÃO DE PERSONAGENS|{D5 0046}Go Kikuchi, Atsushi Inuzuka|Tsuyoshi Kanda, Tomoyuki Sato|Kayoe Takagi, Yoichi Tanaka|{A3 3A}{C8}{D5 003C}ANIMAÇÃO DE PERSONAGENS|{D5 0046}Hiroyuki Hamada, Haruo Furukawa|Yoichiro Hori, Shinichi Matsuda|Mari Miyamoto|{A3 3A}{C8}{D5 003C}TEXTURAS DE PERSONAGENS|{D5 0046}Takuji Sasaki|Takuo Ueda|Junichi Fujita (TNS Co., Ltd.)|{A3 3A}{C8}{D5 003C}DESIGN DE CAMPO|{D5 0046}Kenzo Kanzaki, Mitsuhiro Asami|Kunio Ikeda, Takashi Kamitakahara|Takahiro Kumagai, Kazuhiko Takahashi|{A3 3A}{C8}{D5 003C}DESIGN DE CAMPO|{D5 0046}Toshiya Tange, Minori Hisamatsu|Azumi Naganuma (Sukarabe Studio, Inc.)|Yuzo Yamada (TNS Co., Ltd.)|{A3 3A}{C8}{D5 003C}EFEITOS VISUAIS|{D5 0046}Shigeyuki Ohno|Naoki Kurita|Makoto Tanaka|Hiroki Morikawa (Digital Media Lab., Inc.)|{A3 3A}{C8}{D5 003C}DESIGN DE MENUS|{D5 0046}Kazuko Shibuya|{A3 3A}{C8}{D5 003C}SOM|{A3 3A}{C8}{D5 003C}COMPOSIÇÃO|{D5 0046}Kumi Tanioka||{D5 003C}PROGRAMAÇÃO MUSICAL E ARRANJOS|{D5 0046}Hidenori Iwasaki|{A3 3A}{C8}{D5 003C}PROGRAMAÇÃO DE SOM|{D5 0046}Minoru Akao||{D5 003C}PROGRAMAÇÃO DE FERRAMENTAS DE SOM|{D5 0046}Satoshi Akamatsu|{A3 3A}{C8}{D5 003C}EFEITOS SONOROS|{D5 0046}Makoto Ise|Tomohiro Kamiya|Makoto Yamaguchi|{A3 3A}{C8}{D5 003C}INSTRUMENTOS TRADICIONAIS|{D5 0046}Garyu Matsumoto (ROBA HOUSE)|Tessey Ueno (ROBA HOUSE)|{A3 3A}{C8}{D5 003C}CENAS EM CG|{A3 3A}{C8}{D5 003C}ENGENHARIA DE CG|{D5 0046}Masashi Nakata, Keisuke Miyazaki||{D5 003C}EDIÇÃO DE CG|{D5 0046}Keiichi Kojima|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Hitoshi Isosu|{D5 003C}(Coordenação, THE GAME DESIGNERS STUDIO, INC.)|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Takayuki Komine|Kazuhiko Matsuyama|Hideyo Yoshida|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Alexander O. Smith|Aziz Hinoshita|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Seiji Kuniyoshi (CANYON MUSIC, INC.)|Yasuhiro Takamatsu|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Yusuke Naora|{A3 3A}{C8}{D5 003C}ILUSTRAÇÃO|{D5 0046}Toshiyuki Itahana|{A3 3A}{C8}{D5 0046}TEMA DE ABERTURA|{D5 0046}""Morning Sky""|{D5 003C}©2003 SQUARE ENIX CO., LTD. All Rights Reserved.|{A3 3A}{C8}{D5 003C}LETRA|{D5 0046}Masahiro Kataoka||{D5 003C}MÚSICA E ARRANJOS|{D5 0046}Kumi Tanioka|{A3 3A}{C8}{D5 003C}LETRA EM INGLÊS E VOZ|{D5 0046}Donna Burke|{A3 3A}{C8}{D5 003C}CORDAS|{D5 0046}Masatsugu Shinozaki's Group||{D5 003C}PERCUSSÃO|{D5 0046}Ikuo Kakehashi|{A3 3A}{C8}{D5 003C}INSTRUMENTOS TRADICIONAIS|{D5 0046}Garyu Matsumoto (ROBA HOUSE)|Tessey Ueno (ROBA HOUSE)|{A3 3A}{C8}{D5 003C}ENGENHARIA DE GRAVAÇÃO|{D5 0046}Shinichi Akagawa||{D5 003C}ESTÚDIO DE GRAVAÇÃO|{D5 0046}CRESCENT STUDIO/STRIP, INC.|{A3 3A}{C8}{D5 0046}TEMA DE ENCERRAMENTO|{D5 0046}""Moonless Starry Night""|{D5 003C}©2003 SQUARE ENIX CO., LTD. All Rights Reserved.|{A3 3A}{C8}{D5 003C}LETRA|{D5 0046}Masahiro Kataoka||{D5 003C}MÚSICA E ARRANJOS|{D5 0046}Kumi Tanioka|{A3 3A}{C8}{D5 003C}LETRA EM INGLÊS E VOZ|{D5 0046}Donna Burke|{A3 3A}{C8}{D5 003C}VIOLONCELO|{D5 0046}Hiroyasu Yamamoto||{D5 003C}CONTRABAIXO|{D5 0046}Shinji Tanaka|{A3 3A}{C8}{D5 003C}PERCUSSÃO|{D5 0046}Ikuo Kakehashi|{A3 3A}{C8}{D5 003C}INSTRUMENTOS TRADICIONAIS|{D5 0046}Garyu Matsumoto (ROBA HOUSE)|Tessey Ueno (ROBA HOUSE)|{A3 3A}{C8}{D5 003C}ENGENHARIA DE GRAVAÇÃO|{D5 0046}Shinichi Akagawa||{D5 003C}ESTÚDIO DE GRAVAÇÃO|{D5 0046}CRESCENT STUDIO/STRIP, INC.|{A3 3A}{C8}{D5 0046}NARRAÇÃO|{D5 003C}VOZ DA NARRAÇÃO|{D5 0046}Donna Burke|{A3 3A}{C8}{D5 003C}LOCALIZAÇÃO|{A3 3A}{C8}{D5 003C}ESPECIALISTA EM LOCALIZAÇÃO|{D5 0046}Brody Phillips||{D5 003C}ESPECIALISTA EDITORIAL|{D5 0046}Jennifer L. Mukai|{A3 3A}{C8}{D5 003C}ASSISTENTES DE LOCALIZAÇÃO|{D5 0046}Miki Hamasaki, Noriko Iwahara||{D5 003C}COORDENAÇÃO DE LOCALIZAÇÃO|{D5 0046}Mayumi Kawakami|{A3 3A}{C8}{D5 003C}DIREÇÃO DE LOCALIZAÇÃO|{D5 0046}Richard Mark Honeywood||{D5 003C}GERÊNCIA GERAL DE LOCALIZAÇÃO|{D5 0046}Akira Kashiwagi|{A3 3A}{C8}{D5 003C}SQUARE ENIX EUROPE LTD.|{A3 3A}{C8}{D5 003C}VICE-DIREÇÃO GERAL|{D5 0046}Tomohiro Yoshikai||{D5 003C}GERÊNCIA DO DEPTO. DE PRODUÇÃO|{D5 0046}Katrin Darolle|{A3 3A}{C8}{D5 003C}GERÊNCIA ASSISTENTE DE TI E SUPORTE TÉCNICO|{D5 0046}Alex Moresby||{D5 003C}ASSISTÊNCIA DE PRODUÇÃO E LOCALIZAÇÃO|{D5 0046}Yuko Tomizawa|{A3 3A}{C8}{D5 003C}COORDENAÇÃO DE LOCALIZAÇÃO - EDIÇÃO|{D5 0046}Seb Ohsan Berthelsen|{A3 3A}{C8}{D5 003C}EQUIPE DE INGLÊS|{D5 0046}Oli Newton-Chance,  Kris Kullengren|Graham Nelson,  Gar Poon|{A3 3A}{C8}{D5 0050}|DESENVOLVIMENTO DO PRODUTO|{A3 3A}{C8}{D5 003C}APOIO À PRODUÇÃO|{D5 0046}Nobuyuki Ueda, Nao Matsuda|Kiyoko Maeda, Rie Saito|Fumie Chiba|{A3 3A}{C8}{D5 003C}CONTROLE DE QUALIDADE|{A3 3A}{C8}{D5 003C}COORDENAÇÃO DE QUALIDADE|{D5 0046}Hiromitsu Sato|{A3 3A}{C8}{D5 003C}ASSISTENTES DE COORDENAÇÃO DE QUALIDADE|{D5 0046}Akira Hasegawa, Masashi Nagai|Kazunori Ohwada, Hisato Iwatsuki|Madoka Asano|{A3 3A}{C8}{D5 003C}EQUIPE DE QUALIDADE|{D5 0046}Shinji Hirokawa|Kenichi Ishikawa||{D5 003C}{F4}e muitos outros|{A3 3A}{C8}{D5 003C}DIREÇÃO DE QUALIDADE|{D5 0046}Yukihiro Shibuya||{D5 003C}GERÊNCIA GERAL|{D5 0046}Akihito Shoji|{A3 3A}{C8}{D5 003C}GESTÃO DE SOM|{A3 3A}{C8}{D5 003C}GERÊNCIA DE PRODUÇÃO|{D5 0046}Masayuki Tanaka||{D5 003C}COORDENAÇÃO DE PRODUÇÃO|{D5 0046}Masako Miyoshi|{A3 3A}{C8}{D5 003C}ASSISTÊNCIA DE PRODUÇÃO|{D5 0046}Masashi Kitagawa|{A3 3A}{C8}{D5 003C}DIVISÃO JURÍDICA E DE PROPRIEDADE INTELECTUAL|{D5 0046}Michihiro Sasaki, Ayako Hino|Takahiro Fujii, Tetsuya Ohtsuji|{A3 3A}{C8}{D5 003C}COLABORAÇÃO E ASSISTÊNCIA|{D5 0046}NINTENDO CO., LTD.|SQUARE ENIX CO., LTD.|{A3 3A}{C8}{D5 003C}COLABORAÇÃO E ASSISTÊNCIA|{D5 0046}Sukarabe Studio, Inc.|TNS Co., Ltd.|Digital Media Lab., Inc.|ROBA HOUSE|{A3 3A}{C8}{A3 64}{A3 64}{A3 64}{D5 0046}{D1 0000FFDD}Distribuído pela Nintendo|{A3 3A}{A3 3A}{C8}{D3 00}{C9}"
+ff44:m.18,059C446B,"{D4 02}{A6}{B6}{D3 FD}{C5 00}{C6 19}{C7 19}{D5 0046}{D1 0000FFD8}FINAL FANTASY CRYSTAL CHRONICLES|{A3 3A}{C8}{A3 15}{A3 15}{D5 0046}{D1 0000FFC4}PRODUÇÃO|{D5 0050}{D1 0000FFEC}Akitoshi Kawazu|{A3 3A}{C8}{A3 15}{D5 0050}|EQUIPE DE DESENVOLVIMENTO|{A3 3A}{C8}{D5 0046}DIREÇÃO|{D5 0050}Kazuhiko Aoki|{A3 3A}{C8}{D5 003C}CRIAÇÃO|{A3 3A}{C8}{D5 003C}CRIAÇÃO DE EVENTOS|{D5 0046}Masahiro Kataoka, Atsuko Ishikura|Akihiko Maeda, Masato Yagi|Kazuhiro Yamauchi|{A3 3A}{C8}{D5 003C}CRIAÇÃO DE BATALHAS|{D5 0046}Yuichi Tsuchiya||{D5 003C}CRIAÇÃO DE CENÁRIOS|{D5 0046}Yasushi Matsumura, Kiminori Ono|{A3 3A}{C8}{D5 003C}ASSISTENTES|{D5 0046}Eri Ogawa, Tatsuhiko Enari|Ryoko Kato, Ginpei Tomoe|Shinya Hiratake|{A3 3A}{C8}{D5 003C}PROGRAMAÇÃO|{A3 3A}{C8}{D5 003C}PROGRAMAÇÃO PRINCIPAL|{D5 0046}Mitsuru Kamiyama||{D5 003C}PROGRAMAÇÃO DE CENÁRIOS|{D5 0046}Eiichi Hasegawa|{A3 3A}{C8}{D5 003C}PROGRAMAÇÃO DE EFEITOS|{D5 0046}Yoshikazu Miyake||{D5 003C}PROGRAMAÇÃO DE MENUS|{D5 0046}Kazutoshi Tozawa|{A3 3A}{C8}{D5 003C}DESIGN|{A3 3A}{C8}{D5 003C}ARTE|{D5 0046}Toshiyuki Itahana, Yasuhisa Izumisawa|Yuichiro Kojima, Kaname Shindo|{A3 3A}{C8}{D5 003C}MODELOS DE PERSONAGENS|{D5 0046}Takanari Tajima, Koichi Ebe|Keiichiro Takahashi, Ryotaro Takahashi|Tasuku Tsuchiya, Yoshio Yamakawa|{A3 3A}{C8}{D5 003C}ANIMAÇÃO DE PERSONAGENS|{D5 0046}Go Kikuchi, Atsushi Inuzuka|Tsuyoshi Kanda, Tomoyuki Sato|Kayoe Takagi, Yoichi Tanaka|{A3 3A}{C8}{D5 003C}ANIMAÇÃO DE PERSONAGENS|{D5 0046}Hiroyuki Hamada, Haruo Furukawa|Yoichiro Hori, Shinichi Matsuda|Mari Miyamoto|{A3 3A}{C8}{D5 003C}TEXTURAS DE PERSONAGENS|{D5 0046}Takuji Sasaki|Takuo Ueda|Junichi Fujita (TNS Co., Ltd.)|{A3 3A}{C8}{D5 003C}DESIGN DE CENÁRIOS|{D5 0046}Kenzo Kanzaki, Mitsuhiro Asami|Kunio Ikeda, Takashi Kamitakahara|Takahiro Kumagai, Kazuhiko Takahashi|{A3 3A}{C8}{D5 003C}DESIGN DE CENÁRIOS|{D5 0046}Toshiya Tange, Minori Hisamatsu|Azumi Naganuma (Sukarabe Studio, Inc.)|Yuzo Yamada (TNS Co., Ltd.)|{A3 3A}{C8}{D5 003C}EFEITOS VISUAIS|{D5 0046}Shigeyuki Ohno|Naoki Kurita|Makoto Tanaka|Hiroki Morikawa (Digital Media Lab., Inc.)|{A3 3A}{C8}{D5 003C}DESIGN DE MENUS|{D5 0046}Kazuko Shibuya|{A3 3A}{C8}{D5 003C}SOM|{A3 3A}{C8}{D5 003C}COMPOSIÇÃO|{D5 0046}Kumi Tanioka||{D5 003C}PROGRAMAÇÃO MUSICAL E ARRANJOS|{D5 0046}Hidenori Iwasaki|{A3 3A}{C8}{D5 003C}PROGRAMAÇÃO DE SOM|{D5 0046}Minoru Akao||{D5 003C}PROGRAMAÇÃO DE FERRAMENTAS DE SOM|{D5 0046}Satoshi Akamatsu|{A3 3A}{C8}{D5 003C}EFEITOS SONOROS|{D5 0046}Makoto Ise|Tomohiro Kamiya|Makoto Yamaguchi|{A3 3A}{C8}{D5 003C}INSTRUMENTOS TRADICIONAIS|{D5 0046}Garyu Matsumoto (ROBA HOUSE)|Tessey Ueno (ROBA HOUSE)|{A3 3A}{C8}{D5 003C}CENAS EM CG|{A3 3A}{C8}{D5 003C}ENGENHARIA DE CG|{D5 0046}Masashi Nakata, Keisuke Miyazaki||{D5 003C}EDIÇÃO DE CG|{D5 0046}Keiichi Kojima|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Hitoshi Isosu|{D5 003C}(Coordenação, THE GAME DESIGNERS STUDIO, INC.)|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Takayuki Komine|Kazuhiko Matsuyama|Hideyo Yoshida|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Alexander O. Smith|Aziz Hinoshita|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Seiji Kuniyoshi (CANYON MUSIC, INC.)|Yasuhiro Takamatsu|{A3 3A}{C8}{D5 003C}AGRADECIMENTOS ESPECIAIS|{D5 0046}Yusuke Naora|{A3 3A}{C8}{D5 003C}ILUSTRAÇÃO|{D5 0046}Toshiyuki Itahana|{A3 3A}{C8}{D5 0046}TEMA DE ABERTURA|{D5 0046}""Morning Sky""|{D5 003C}©2003 SQUARE ENIX CO., LTD. All Rights Reserved.|{A3 3A}{C8}{D5 003C}LETRA|{D5 0046}Masahiro Kataoka||{D5 003C}MÚSICA E ARRANJOS|{D5 0046}Kumi Tanioka|{A3 3A}{C8}{D5 003C}LETRA EM INGLÊS E VOZ|{D5 0046}Donna Burke|{A3 3A}{C8}{D5 003C}CORDAS|{D5 0046}Masatsugu Shinozaki's Group||{D5 003C}PERCUSSÃO|{D5 0046}Ikuo Kakehashi|{A3 3A}{C8}{D5 003C}INSTRUMENTOS TRADICIONAIS|{D5 0046}Garyu Matsumoto (ROBA HOUSE)|Tessey Ueno (ROBA HOUSE)|{A3 3A}{C8}{D5 003C}ENGENHARIA DE GRAVAÇÃO|{D5 0046}Shinichi Akagawa||{D5 003C}ESTÚDIO DE GRAVAÇÃO|{D5 0046}CRESCENT STUDIO/STRIP, INC.|{A3 3A}{C8}{D5 0046}TEMA DE ENCERRAMENTO|{D5 0046}""Moonless Starry Night""|{D5 003C}©2003 SQUARE ENIX CO., LTD. All Rights Reserved.|{A3 3A}{C8}{D5 003C}LETRA|{D5 0046}Masahiro Kataoka||{D5 003C}MÚSICA E ARRANJOS|{D5 0046}Kumi Tanioka|{A3 3A}{C8}{D5 003C}LETRA EM INGLÊS E VOZ|{D5 0046}Donna Burke|{A3 3A}{C8}{D5 003C}VIOLONCELO|{D5 0046}Hiroyasu Yamamoto||{D5 003C}CONTRABAIXO|{D5 0046}Shinji Tanaka|{A3 3A}{C8}{D5 003C}PERCUSSÃO|{D5 0046}Ikuo Kakehashi|{A3 3A}{C8}{D5 003C}INSTRUMENTOS TRADICIONAIS|{D5 0046}Garyu Matsumoto (ROBA HOUSE)|Tessey Ueno (ROBA HOUSE)|{A3 3A}{C8}{D5 003C}ENGENHARIA DE GRAVAÇÃO|{D5 0046}Shinichi Akagawa||{D5 003C}ESTÚDIO DE GRAVAÇÃO|{D5 0046}CRESCENT STUDIO/STRIP, INC.|{A3 3A}{C8}{D5 0046}NARRAÇÃO|{D5 003C}VOZ DA NARRAÇÃO|{D5 0046}Donna Burke|{A3 3A}{C8}{D5 003C}LOCALIZAÇÃO|{A3 3A}{C8}{D5 003C}ESPECIALISTA EM LOCALIZAÇÃO|{D5 0046}Brody Phillips||{D5 003C}ESPECIALISTA EDITORIAL|{D5 0046}Jennifer L. Mukai|{A3 3A}{C8}{D5 003C}ASSISTENTES DE LOCALIZAÇÃO|{D5 0046}Miki Hamasaki, Noriko Iwahara||{D5 003C}COORDENAÇÃO DE LOCALIZAÇÃO|{D5 0046}Mayumi Kawakami|{A3 3A}{C8}{D5 003C}DIREÇÃO DE LOCALIZAÇÃO|{D5 0046}Richard Mark Honeywood||{D5 003C}GERÊNCIA GERAL DE LOCALIZAÇÃO|{D5 0046}Akira Kashiwagi|{A3 3A}{C8}{D5 003C}SQUARE ENIX EUROPE LTD.|{A3 3A}{C8}{D5 003C}VICE-DIREÇÃO GERAL|{D5 0046}Tomohiro Yoshikai||{D5 003C}GERÊNCIA DO DEPTO. DE PRODUÇÃO|{D5 0046}Katrin Darolle|{A3 3A}{C8}{D5 003C}GERÊNCIA ASSISTENTE DE TI E SUPORTE TÉCNICO|{D5 0046}Alex Moresby||{D5 003C}ASSISTÊNCIA DE PRODUÇÃO E LOCALIZAÇÃO|{D5 0046}Yuko Tomizawa|{A3 3A}{C8}{D5 003C}COORDENAÇÃO DE LOCALIZAÇÃO - EDIÇÃO|{D5 0046}Seb Ohsan Berthelsen|{A3 3A}{C8}{D5 003C}EQUIPE DE INGLÊS|{D5 0046}Oli Newton-Chance,  Kris Kullengren|Graham Nelson,  Gar Poon|{A3 3A}{C8}{D5 0050}|DESENVOLVIMENTO DO PRODUTO|{A3 3A}{C8}{D5 003C}APOIO À PRODUÇÃO|{D5 0046}Nobuyuki Ueda, Nao Matsuda|Kiyoko Maeda, Rie Saito|Fumie Chiba|{A3 3A}{C8}{D5 003C}CONTROLE DE QUALIDADE|{A3 3A}{C8}{D5 003C}COORDENAÇÃO DE QUALIDADE|{D5 0046}Hiromitsu Sato|{A3 3A}{C8}{D5 003C}ASSISTENTES DE COORDENAÇÃO DE QUALIDADE|{D5 0046}Akira Hasegawa, Masashi Nagai|Kazunori Ohwada, Hisato Iwatsuki|Madoka Asano|{A3 3A}{C8}{D5 003C}EQUIPE DE QUALIDADE|{D5 0046}Shinji Hirokawa|Kenichi Ishikawa||{D5 003C}{F4}e muitos outros|{A3 3A}{C8}{D5 003C}DIREÇÃO DE QUALIDADE|{D5 0046}Yukihiro Shibuya||{D5 003C}GERÊNCIA GERAL|{D5 0046}Akihito Shoji|{A3 3A}{C8}{D5 003C}GESTÃO DE SOM|{A3 3A}{C8}{D5 003C}GERÊNCIA DE PRODUÇÃO|{D5 0046}Masayuki Tanaka||{D5 003C}COORDENAÇÃO DE PRODUÇÃO|{D5 0046}Masako Miyoshi|{A3 3A}{C8}{D5 003C}ASSISTÊNCIA DE PRODUÇÃO|{D5 0046}Masashi Kitagawa|{A3 3A}{C8}{D5 003C}DIVISÃO JURÍDICA E DE PROPRIEDADE INTELECTUAL|{D5 0046}Michihiro Sasaki, Ayako Hino|Takahiro Fujii, Tetsuya Ohtsuji|{A3 3A}{C8}{D5 003C}COLABORAÇÃO E ASSISTÊNCIA|{D5 0046}NINTENDO CO., LTD.|SQUARE ENIX CO., LTD.|{A3 3A}{C8}{D5 003C}COLABORAÇÃO E ASSISTÊNCIA|{D5 0046}Sukarabe Studio, Inc.|TNS Co., Ltd.|Digital Media Lab., Inc.|ROBA HOUSE|{A3 3A}{C8}{A3 64}{A3 64}{A3 64}{D5 0046}{D1 0000FFDD}Distribuído pela Nintendo|{A3 3A}{A3 3A}{C8}{D3 00}{C9}"
 ffcc:m.0,EB7AF56E,Exibir em modo de|varredura progressiva?||{A7 00FF}Sim|Não{A1}
 ffcc:m.1,E44D895A,Modo de varredura progressiva ativado.{A1}
 ffcc:m.2,F01C9B8B,O modo progressivo|foi desativado.{A1}
@@ -7158,7 +7157,7 @@ ffcc:m.36,11E3CABF,"{C5 03}{C6 1E}{C7 0F}{A8 0000}, |{A8 0001},|{A8 0002} e|{A8 
 ffcc:m.37,8D9CB8A6,"{C5 03}{C6 1E}{C7 0F}A aventura mal havia|começado,{A3 14} mas {CF}|jamais veria sua|caravana {A3 0A}outra vez.{A2}"
 ffcc:m.38,5BC8D209,{A7 0001}Continuar|Voltar à tela de título{A1}
 ffcc:m.39,F856F71C,{C6 0F}{C7 1E}{B6}{AD}Modo 1 jogador{A3 3C}{AB 03} {C8} {C9}
-ffcc:m.40,74B39BF4,{C6 0F}{C7 1E}{B6}{B5}Multijogador{A3 3C}{AB 03} {C8} {C9}
+ffcc:m.40,74B39BF4,{C6 0F}{C7 1E}{B6}{B5}Modo multijogador{A3 3C}{AB 03} {C8} {C9}
 ffcc:m.42,62F7CC45,{C6 0A}{C7 0A}{B6}{B2}Verificando...|{B3}|1P={D0 04}|2P={D0 05}|3P={D0 06}|4P={D0 07}|{A3 28} {C8} {C9}
 ffcc:m.43,C64DAEC7,{A3 3C}{C5 03}{C6 1E}{C7 0F}Chegou o dia em que o miasma engoliu o mundo.{A3 1E}|Esta é a história dos jovens heróis sem nome{A3 1E}|que se aventuraram a enfrentá-lo.{A3 5A}{C9}
 ffcc:m.44,1C77BDC5,{B6}Aperte o Botão A para ir à próxima configuração.|Aperte o Botão B para voltar à anterior.|Aperte o Botão R se o jogador estiver certo.|Aperte o Botão L se a luz estiver certa.|Aperte START para abrir o menu de depuração.{A3 5A}{A1}
@@ -7182,7 +7181,7 @@ fort:m.13,AAE12F7B,"É uma carta de {CB 0203},|de {CC 0201}.{A3 78}{A3 78}{C9}"
 fort:m.14,3C5181DD,É uma carta de {CB 0203}.{A3 78}{A3 78}{C9}
 fort:m.15,9A76C484,voltar ao mundo{A1}
 fort:m.16,9A76C484,voltar ao mundo{A1}
-fort:m.17,DD8F472F,"{C5 7F}{B6}{A6}{C6 0F}{C7 1E}{D5 006E}{A3 5F}{C5 00}""Nunca subestime um monstro.""{A3 63}{A3 0D}{C8}{A3 14}Assim avisou um velho que já tinha|viajado com muitas caravanas.{A3 63}{A3 17}{C8}{A3 2D}Agradeci o conselho|antes mesmo de partir,|mas desde então vi coisas|que superaram meus piores medos.{A3 63}{A3 63}{A3 63}{A3 14}{C8}{A3 25}Só me resta torcer|para que ele falasse deste lugar.{A3 63}{A3 0A}{C8}{A3 21}Se não for isso,|que horror ainda maior|poderia estar à nossa espera?{A3 63}{A3 19}{C9}"
+fort:m.17,DD8F472F,"{C5 7F}{B6}{A6}{C6 0F}{C7 1E}{D5 006E}{A3 5F}{C5 00}""Nunca subestime um monstro.""{A3 63}{A3 0D}{C8}{A3 14}Assim avisou um velho que já tinha|viajado com muitas caravanas.{A3 63}{A3 17}{C8}{A3 2D}Agradeci o conselho|antes mesmo de partir,|mas desde então vi coisas|que superaram meus piores medos.{A3 63}{A3 63}{A3 63}{A3 14}{C8}{A3 25}Só posso esperar|que ele falasse deste lugar.{A3 63}{A3 0A}{C8}{A3 21}Se não for isso,|que horror ainda maior|poderia estar à nossa espera?{A3 63}{A3 19}{C9}"
 fort:m.18,A877BAA5,Há um buraco na parede.|{A7 0001}Entrar.|Ficar fora.{A1}
 gigas:m.1,F7F48DA6,"{B6}Correio Moogle às ordens, kupo!{A3 64}{C9}"
 gigas:m.2,1AD1100F,"{B6}Aqui está, kupo!{A3 50}{C9}"
@@ -7246,7 +7245,7 @@ kai_bla:m.14,406F31C1,{A8 020D} perde {B1}{D0 0F} gil{B3}.{A1}
 kai_bla:m.15,C55D5245,Você obtém {B1}{D0 0F} gil{B3}.{A1}
 kai_bla:m.16,C97CB817,Já ouviu falar do|{CB 0201}?{C4}Dizem que ele viaja para|dominar a arte da espada.{A1}
 kai_bla:m.17,50D1DE92,"{C2 FFEC0000}Olá. Como vão as coisas?|{A3 1E}É que nós encontramos|o {CB 0201}...{C4}Eu sempre quis ver a|força dele como guerreiro,|então o desafiei.{A1}"
-kai_bla:m.18,96387741,{C2 FFEC0000}Ele lutava sem... nada|que lembrasse a|disciplina da espada.{A1}
+kai_bla:m.18,96387741,"{C2 FFEC0000}Ele lutou com... bem, nada|tão disciplinado quanto|a arte da espada.{A1}"
 kai_bla:m.19,2696D687,"{C2 FFD30000}Só se atirou em nós|feito louco, gritando|alguma coisa.{A1}"
 kai_bla:m.20,7FE7D8AD,"Era como uma grande|tempestade, terrível|e cheia de fúria.{A1}"
 kai_bla:m.21,9ADA9B73,"Se um dia avistar o|{CB 0201} na estrada, fique|o mais longe dele que puder!{A1}"
@@ -7341,7 +7340,7 @@ kai_cas:m.40,DCAC1162,{C2 0000000A}Hoje percorro esta|estrada com a caravana.|Te
 kai_cas:m.41,FF537805,"{A8 020D}, o que responde?|{A7 00FF}Com certeza.|Hmm, não sei...{A1}"
 kai_cas:m.42,365E19B8,"{C2 0000FFEC}Sim. Ao andar por esta|estrada, abrimos uma nova|estrada para o futuro.{A1}"
 kai_cas:m.43,32BE4BC6,"{C2 0000000A}Ha! Quanta ousadia. Afiar|as técnicas de combate é|ótimo, mas, por gentileza,|lute só contra monstros.{A1}"
-kai_cas:m.44,782FCD56,Saudações! Já|soube do Sol?{A1}
+kai_cas:m.44,782FCD56,Saudações! Já soube|de Sol Racht?{A1}
 kai_cas:m.45,8DC4FEF8,"{A8 020D}, o que responde?|{A7 00FF}Ele se aposentou?|Será que ele morreu?{A1}"
 kai_cas:m.46,90F99406,"{C2 001EFFF1}Bem, mais ou menos isso.|O filho dele nasceu há|poucos dias, e ele pediu|que assumíssemos aqui.{C4}Agora ele serve como|guarda no castelo.{A1}"
 kai_cas:m.47,0087E335,Ele disse que a cidade não é|lugar para criar filhos e quis|se mudar para o campo. Foi|um custo impedir!{A1}
@@ -7401,7 +7400,7 @@ kai_fam:m.23,108A37F9,{C2 00140000}E olha só essa paisagem! Mesmo no|miasma as 
 kai_fam:m.24,2A4D34C8,"Aliás, {E3}você já comeu{E6}vocês já comeram{E7}?{A1}"
 kai_fam:m.25,931825F1,A gente vai parar|aqui para comer. Que|tal vir com a gente?{A1}
 kai_fam:m.26,FFFAA12F,{C2 FFF60000}Temos|{D9 010B}|direto da nossa roça!{A1}
-kai_fam:m.27,FF329B1D,"{A8 020D}, o que responde?|{A7 00FF}Seria uma honra.|Vou passar.{A1}"
+kai_fam:m.27,FF329B1D,"{A8 020D}, o que responde?|{A7 00FF}Seria uma honra.|Fica para a próxima.{A1}"
 kai_fam:m.28,0AE5525E,"{C2 FFECFFF6}Estou plantando umas|sementes de|{D9 010B} que|sobraram do almoço.{C4}A terra aqui é boa, então|acho que vão crescer bonito.{A1}"
 kai_fam:m.29,C2FB7DA2,"Ah, é mesmo?|Bom, se {E3}cuida{E6}cuidem{E7}!{A1}"
 kai_fam:m.30,8AABF277,"{C2 FFEC0000}Então {E3}você quer{E6}vocês querem{E7}|saber o segredo de|uma boa plantação, é?{A1}"
@@ -7468,7 +7467,7 @@ kai_mag:m.31,78A2C5AB,"{C2 000F0000}Ora, viajante de {B0}{CF}{B3},|você deve es
 kai_mag:m.32,0EA8ABE1,"{C2 FFDDFFFB}Ótimo! Agora, se um dia|encontrar {DC 010A},|lembre-se disto!{A1}"
 kai_mag:m.33,17F100D1,"Olá, {E3}viajante{E6}viajantes{E7}|de {B0}{CF}{B3}!{A1}"
 kai_mag:m.34,0A7AEA2C,"{E3}Escute{E6}Escutem{E7}, {E3}viajante{E6}viajantes{E7} de {B0}{CF}{B3}, a|estrada leva a todo tipo de descoberta.{C4}Aqui, hoje, neste exato momento,|mais uma descoberta está ao alcance.{A1}"
-kai_mag:m.35,1CFE8B1C,"{C2 00140000}Contemple! Compramos há pouco este|modelo do mundo de certa fonte.{C4}Dizem que é indispensável para|prever o destino do mundo.{C4}Vamos, {E3}viajante{E6}viajantes{E7} de {B0}{CF}{B3}!|{E3}Você também deve{E6}Vocês também devem{E7}|aprender sobre o mundo.{C4}É só chegar mais perto para ver.{A1}"
+kai_mag:m.35,1CFE8B1C,"{C2 00140000}{E3}Contemple{E6}Contemplem{E7}! Compramos há pouco este|modelo do mundo de certa fonte.{C4}Dizem que é indispensável para|prever o destino do mundo.{C4}Vamos, {E3}viajante{E6}viajantes{E7} de {B0}{CF}{B3}!|{E3}Você também deve{E6}Vocês também devem{E7}|aprender sobre o mundo.{C4}É só chegar mais perto para ver.{A1}"
 kai_mag:m.36,05B78A8F,"{A8 020D}, o que responde?|{A7 00FF}Assentir com admiração.|Comer o pão.{A1}"
 kai_mag:m.37,09FC839F,"Sim! É assombroso, não|é, {E3}viajante{E6}viajantes{E7} de {B0}{CF}{B3}?{A1}"
 kai_mag:m.38,079C7E88,"Aliás, temos mais.|{E3}Fique com um{E6}Fiquem com alguns{E7}. Que|voltemos a nos encontrar!{A1}"
@@ -7547,7 +7546,7 @@ kai_sma:m.49,1BD75295,Eu disse que|Moogles são...{A1}
 kai_sma:m.50,357A0CCE,AAAAI!!{A1}
 kai_sma:m.51,4C0B2C9E,E assim ele virou|uma estrela.{A1}
 kai_sma:m.52,5385ABC2,Das grandes.{A1}
-kai_sma:m.53,F4B43386,"{A8 020D}, faça sua escolha.|{A7 00FF}Partir para cima.|Pagar.{A1}"
+kai_sma:m.53,F4B43386,"{A8 020D}, faça sua escolha.|{A7 00FF}Furar o bloqueio.|Pagar.{A1}"
 kai_sma:m.54,EEED4F1B,{C2 00050000}Você viaja com juízo.|Quem dera todo mundo|fosse esperto assim.{A1}
 kai_sma:m.55,77DF1BE7,"{C2 FFE20000}Além da terrível tempestade|erguem-se os que creem!{C4}Somos os Bandidos|Listrados! E nós, hã...{A1}"
 kai_sma:m.56,92000136,{C2 FFA6FF79}É...{A1}
@@ -7709,12 +7708,12 @@ kai_xxx:m.14,406F31C1,{A8 020D} perde {B1}{D0 0F} gil{B3}.{A1}
 kai_xxx:m.15,C55D5245,Você obtém {B1}{D0 0F} gil{B3}.{A1}
 kai_xxx:m.16,79B1DBBC,Já chega!{A1}
 kai_xxx:m.17,C6FC3344,"{C2 FFEC0000}Calma, calma. Não fique|com tanta raiva. Faz mal|para essa pele tão bonita.{A1}"
-kai_xxx:m.18,7416989F,"{C2 001E000A}Primeiro você fala de|uma cidade fantasma|num vulcão, protegida|por um grande cristal.{C4}Depois fala de uma|fonte de mirra numa ilha|paradisíaca além-mar!{A1}"
+kai_xxx:m.18,7416989F,"{C2 001E000A}Primeiro você fala de uma|cidade perdida numa caverna|de vulcão, protegida por|um grande cristal.{C4}Depois fala de uma|fonte de mirra numa ilha|paradisíaca além-mar!{A1}"
 kai_xxx:m.19,5EC57686,"{C2 FFE20000}Sim, parece um sonho,|não é mesmo?{A1}"
 kai_xxx:m.20,9A82E988,{C2 001E0000}Vá sonhar em outra hora!{A1}
 kai_xxx:m.21,EAF5222F,Já cansei das suas|histórias!{C4}Nossos caminhos se|separam aqui!{A1}
 kai_xxx:m.22,19A594CC,"Hahaha.{A3 1E} Não! Não me|deixem para trás!{C4}Como vou sobreviver|sozinho por aqui?{C4}Por favor, não se|brinca com uma coisa|dessas!{A1}"
-kai_xxx:m.23,1AD1D627,Quem está brincando? É|melhor achar logo a sua|ilha antes que o miasma|te pegue!{A1}
+kai_xxx:m.23,1AD1D627,Quem está brincando? É|melhor achar logo a sua|ilha antes que o miasma|pegue você!{A1}
 kai_xxx:m.24,B2C150B6,"Ora, vamos. Melhor|mudar de assunto.{C4}Vocês já estão até|parecendo falar sério.{A1}"
 kai_xxx:m.25,048B0CF5,Estamos falando sério!{A1}
 kai_xxx:m.26,F6C68303,"Ah.{A3 50} Bom, então...|Chega de ilha paradisíaca.{C4}Já contei do tesouro|lendário escondido|debaixo do deserto?{A1}"
@@ -7843,7 +7842,7 @@ kai_xxx:m.149,66099E39,"Ah, você não parece contente.|Então...{A3 1E}que tal 
 kai_xxx:m.150,76DF5AAB,"{D5 006E}{B5}{C6 1E}{C7 28}O raio faz o cacto sofrer|Da pousada caída, quem vai lembrar?||Explode em chamas o cogumelo sozinho|Três rochas esperam o beijo do inverno||No fim uma flor há de desabrochar|A luz sagrada seu poder vai mostrar{AB 02}{D6 03} {C8} {C9}"
 kai_xxx:m.151,5269F376,"O quê, nenhum aplauso? Que|decepção. E olha que esse|era o último.{C4}Não me diga que cansou de|ouvir! Estes poemas|não são comuns, sabia?{A1}"
 kai_xxx:m.152,80285256,"{C2 FFECFFD8}Dizem que estes versos revelam|um grande tesouro lendário|escondido nas areias do deserto.{C4}Ah, é mesmo! Você acha que tudo|o que eu digo é mentira, não é?{A1}"
-kai_xxx:m.153,8D6DB759,{C2 0000FFF6}Mas quem acredita que|tudo é falso nunca vai|encontrar a verdade.{C4}Você ficaria surpreso com|o que minhas memórias|esquecidas revelam.{A1}
+kai_xxx:m.153,8D6DB759,{C2 0000FFF6}Mas quem acredita que|tudo é falso nunca vai|encontrar a verdade.{C4}Você nem imagina o|quanto minhas memórias|esquecidas revelam.{A1}
 kai_xxx:m.154,0354B0EE,"{C2 000A0000}O plano era ganhar um resgate|gordo, e vocês se contentam|com {DB 010C}!{A1}"
 kai_xxx:m.155,AB217052,"E daí? Mais felizes|que isso, impossível!{A1}"
 kai_xxx:m.156,3B89FE93,"{C2 FFEC0000}Imagino que não possam|pagar a minha parte. Em|gil, digo.{A1}"
@@ -7866,7 +7865,7 @@ kinoko:m.13,AAE12F7B,"É uma carta de {CB 0203},|de {CC 0201}.{A3 78}{A3 78}{C9}
 kinoko:m.14,3C5181DD,É uma carta de {CB 0203}.{A3 78}{A3 78}{C9}
 kinoko:m.15,9A76C484,voltar ao mundo{A1}
 kinoko:m.16,9A76C484,voltar ao mundo{A1}
-kinoko:m.17,215AD2AC,"{C5 7F}{B6}{A6}{C6 0F}{C7 1E}{D5 006E}{A3 5F}{C5 00}Quando eu era criança,|uma vez perguntei à minha mãe:||""De onde eu vim?""{A3 63}{A3 28}{C8}{A3 0F}Ela respondeu:||""Ora, todos nós brotamos da Floresta|dos Cogumelos, é claro.""{A3 63}{A3 3C}{C8}{A3 12}Logo os pesadelos assombraram meu sono.|Sonhei que estava perdido entre os cogumelos.{A3 63}{A3 41}{C8}{A3 12}Acordei chorando,|mas senti o calor do abraço da minha mãe,|que me consolava.|É algo de que me lembro até hoje.{A3 63}{A3 63}{A3 63}{A3 23}{C9}"
+kinoko:m.17,215AD2AC,"{C5 7F}{B6}{A6}{C6 0F}{C7 1E}{D5 006E}{A3 5F}{C5 00}Quando eu era criança,|uma vez perguntei à minha mãe:||""De onde eu vim?""{A3 63}{A3 28}{C8}{A3 0F}Ela respondeu:||""Ora, todos nós brotamos da Floresta|dos Cogumelos, é claro.""{A3 63}{A3 3C}{C8}{A3 12}Logo os pesadelos assombraram meu sono.|Sonhei que me perdia entre os cogumelos.{A3 63}{A3 41}{C8}{A3 12}Acordei chorando,|mas senti o calor do abraço da minha mãe,|que me consolava.|É algo de que me lembro até hoje.{A3 63}{A3 63}{A3 63}{A3 23}{C9}"
 kinoko:m.18,8B2ECFB4,Há um buraco neste|cogumelo.|{A7 0001}Entrar.|Ficar fora.{A1}
 last:m.1,F7F48DA6,"{B6}Correio Moogle às ordens, kupo!{A3 64}{C9}"
 last:m.2,1AD1100F,"{B6}Aqui está, kupo!{A3 50}{C9}"
@@ -7927,7 +7926,7 @@ last:m.112,5EC321E1,"Quando Amidatty comparou o mofo ao|miasma, como {E3}você r
 last:m.113,5EC321E1,"Quando Amidatty comparou o mofo ao|miasma, como {E3}você reagiu{E6}vocês reagiram{E7}?|{A7 00FF}{E3}Falei{E6}Falamos{E7} que era miasma.|{E3}Falei{E6}Falamos{E7} que era mofo.|{E3}Comi{E6}Comemos{E7} o pão, com mofo e tudo.{A1}"
 last:m.114,5EC321E1,"Quando Amidatty comparou o mofo ao|miasma, como {E3}você reagiu{E6}vocês reagiram{E7}?|{A7 00FF}{E3}Falei{E6}Falamos{E7} que era miasma.|{E3}Falei{E6}Falamos{E7} que era mofo.|{E3}Comi{E6}Comemos{E7} o pão, com mofo e tudo.{A1}"
 last:m.118,36B19BDE,"Na estrada, {E3}você encontrou{E6}vocês encontraram{E7} um estranho em|apuros. Que tipo de apuro era?|{A7 00FF}O papaopamus dele machucou a pata.|Monstros o perseguiam.|Os amigos dele o abandonaram.{A1}"
-last:m.119,1A9EA5E0,"Uma vez, bandidos atacaram {E3}você{E6}vocês{E7}|na estrada. Como {E3}se salvou{E6}se salvaram{E7}?|{A7 00FF}{E3}Derrubei{E6}Derrubamos{E7} o velho da estrada.|{E3}Derrubei{E6}Derrubamos{E7} o Moogle da estrada.|{E3}Lutei{E6}Lutamos{E7} para escapar.{A1}"
+last:m.119,1A9EA5E0,"Uma vez, bandidos atacaram {E3}você{E6}vocês{E7}|na estrada. Como {E3}se salvou{E6}se salvaram{E7}?|{A7 00FF}{E3}Tirei{E6}Tiramos{E7} o velho da estrada à força.|{E3}Tirei{E6}Tiramos{E7} o Moogle da estrada à força.|{E3}Lutei{E6}Lutamos{E7} para escapar.{A1}"
 last:m.121,B3C2AE5D,"Quando o bandido Meh Gaj morreu,|o que {E3}você disse{E6}vocês disseram{E7} a Artemicion?|{A7 00FF}Que pena o que houve com Meh Gaj.|Lá se foi o bando de bandidos.|Quer vir para a {E3}minha{E6}nossa{E7} aldeia?{A1}"
 last:m.122,B3C2AE5D,"Quando o bandido Meh Gaj morreu,|o que {E3}você disse{E6}vocês disseram{E7} a Artemicion?|{A7 00FF}Que pena o que houve com Meh Gaj.|Lá se foi o bando de bandidos.|Quer vir para a {E3}minha{E6}nossa{E7} aldeia?{A1}"
 last:m.123,89FDCCDE,Quem Sol venerava antigamente?|{A7 00FF}O Cavaleiro Azul.|O Cavaleiro Branco.|O Cavaleiro Negro.{A1}
@@ -7950,17 +7949,17 @@ last:m.139,41D968DC,"Qual foi a primeira caravana que|{E3}você encontrou{E6}voc
 last:m.140,AD93CD8F,{C6 0A}{C7 14}{D5 006E}Este lugar não é para {E3}você{E6}vocês{E7}.||{E3}Você não devia{E6}Vocês não deviam{E7} ter vindo.{A1}
 last:m.141,8737DFC7,{C6 0A}{C7 14}{D5 006E}{AA 0800B7}{D8 0008} vai devorar|{E3}você{E6}vocês{E7} sem esforço.{A1}
 last:m.142,F716BA68,"{C6 0A}{C7 14}{D5 006E}Não, {E3}você{E6}vocês{E7} nunca|{E3}devia{E6}deviam{E7} ter vindo.{A1}"
-last:m.143,2700800E,{C6 0A}{C7 14}{D5 006E}Ainda há muito mais|memórias a tecer!{A1}
-last:m.144,1FD9B43F,"{C6 0A}{C7 14}{D5 006E}{E3}Você{E6}Vocês{E7} e eu estaremos sempre|ligados um ao outro.||Onde há luz, há sombra.|Nunca poderemos|nos separar.{A1}"
+last:m.143,2700800E,{C6 0A}{C7 14}{D5 006E}{E3}Você ainda tem{E6}Vocês ainda têm{E7} muitas|memórias a tecer!{A1}
+last:m.144,1FD9B43F,"{C6 0A}{C7 14}{D5 006E}Você e eu estaremos sempre|ligados um ao outro.||Onde há luz, há sombra.|Nunca poderemos|nos separar.{A1}"
 last:m.145,36096A6A,{C6 0A}{C7 14}{D5 006E}Agora...||e sempre.{A1}
 last:m.146,1A9BE400,{C6 0A}{C7 14}{D5 006E}Mas talvez {E3}você não possa{E6}vocês não possam{E7} mais|tecer novas memórias...||Assim como Leon e Hurdy.{A1}
 last:m.147,88E67041,{C6 0A}{C7 14}{D5 006E}{E3}Você já chamou{E6}Vocês já chamaram{E7}|a atenção dele.{A1}
-last:m.148,81D54EE7,"{C6 0A}{C7 14}{D5 006E}Posso enviar {E3}você{E6}vocês{E7} de volta a {B0}{CF}{B3}.|{A7 00FF}Não, obrigado.|Sim, por favor.{A1}"
+last:m.148,81D54EE7,"{C6 0A}{C7 14}{D5 006E}Posso enviar {E3}você{E6}vocês{E7} de volta a {B0}{CF}{B3}.|{A7 00FF}Não, obrigad{E4}o{E6}a{E7}.|Sim, por favor.{A1}"
 last:m.149,3FF1282B,{C6 0A}{C7 14}{D5 006E}{E3}Prepare-se{E6}Preparem-se{E7}.|{E3}Você despertou{E6}Vocês despertaram{E7} Raem|do seu sono.{A1}
 last:m.150,BC5833A4,"{C6 0A}{C7 14}{D5 006E}Não, {E3}você ainda não pode{E6}vocês ainda não podem{E7}|enfrentar {AA 0800B7}{D8 0008}.{A1}"
 last:m.151,9EE00979,{C6 0A}{C7 14}{D5 006E}Mas não {E3}se preocupe{E6}se preocupem{E7}. Vou|tirar {E3}você{E6}vocês{E7} deste lugar.{A1}
 last:m.152,0E138412,{C6 0A}{C7 14}{D5 006E}É uma pena que suas memórias|tenham se apagado tanto.{A1}
-last:m.153,A5351E4D,{C6 0A}{C7 14}{D5 006E}Agora nada pode deter {AA 0800B7}{D8 0008}.|Vou tirar {E3}você{E6}vocês{E7} deste lugar|antes que seja tarde.{A1}
+last:m.153,A5351E4D,{C6 0A}{C7 14}{D5 006E}Agora nada pode deter {AA 0800B7}{D8 0008}.|Vou tirar {E3}você{E6}vocês{E7} deste lugar|antes que ele acabe com {E3}você{E6}vocês{E7}.{A1}
 last:m.154,29943E88,{C6 0A}{C7 14}{D5 006E}Então {E3}você voltou{E6}vocês voltaram{E7}.{A1}
 last:m.155,AFAB3AE4,{C6 0A}{C7 14}{D5 006E}Eu subsisto com um punhado de|memórias que {E3}você esqueceu{E6}vocês esqueceram{E7}.{A1}
 last:m.156,3D6A0FFA,"{C6 0A}{C7 14}{D5 006E}Mas Raem, não...{A1}"
@@ -7977,9 +7976,9 @@ last:m.166,F8EE5344,{C6 0A}{C7 14}{D5 006E}Talvez {E3}você nunca tivesse{E6}voc
 last:m.167,ADFA8819,"{C6 0A}{C7 14}{D5 006E}{E3}Você conheceu{E6}Vocês conheceram{E7} o Cavaleiro|Negro, não é verdade?{C4}Aquilo também foi obra de Raem.||Raem devorou todas as|memórias da família dele...{A1}"
 last:m.168,CF08AEBF,"{C6 0A}{C7 14}{D5 006E}Há muito tempo, um meteoro caiu|e despedaçou o grande cristal.|Ele desviou o curso|natural do mundo.{C4}{AA 0800B7}{D8 0008} nasceu desse cataclismo.{C4}Até hoje ele devora memórias,|sem pensar no que será|do mundo.{A1}"
 last:m.169,DB58CFF6,"{C6 0A}{C7 14}{D5 006E}Se {AA 0800B7}{D8 0008} continuar assim,|toda a mirra ficará vazia|como o Cavaleiro Negro.{C4}{A3 1E}Todas as memórias se perderão.|A vida perderá todo o sentido.{A1}"
-last:m.170,CB82C53E,"{C6 0A}{C7 14}{D5 006E}Seria a morte do mundo.{C4}Por isso, por favor, ajude-me.{C4}Ajude-me a deter {AA 0800B7}{D8 0008}!{A1}"
-last:m.171,FD4B882E,{C6 0A}{C7 14}{D5 006E}{E3}Vai{E6}Vão{E7} ajudá-la?|{A7 00FF}Claro.|Quero voltar a {B0}{CF}{B3}.{A1}
-last:m.172,E14E6E72,"{C6 0A}{C7 14}{D5 006E}Tem certeza de que quer voltar a {B0}{CF}{B3}?|{A7 00FF}Não, {E3}vou{E6}vamos{E7} ficar e ajudar.|Sim, quero voltar.{A1}"
+last:m.170,CB82C53E,"{C6 0A}{C7 14}{D5 006E}Seria a morte do mundo.{C4}Por isso, por favor, {E3}ajude-me{E6}ajudem-me{E7}.{C4}{E3}Ajude-me{E6}Ajudem-me{E7} a deter {AA 0800B7}{D8 0008}!{A1}"
+last:m.171,FD4B882E,{C6 0A}{C7 14}{D5 006E}{E3}Vai{E6}Vão{E7} ajudá-la?|{A7 00FF}Claro.|{E3}Quero{E6}Queremos{E7} voltar a {B0}{CF}{B3}.{A1}
+last:m.172,E14E6E72,"{C6 0A}{C7 14}{D5 006E}{E3}Quer{E6}Querem{E7} mesmo voltar a {B0}{CF}{B3}?|{A7 00FF}Não, {E3}vou{E6}vamos{E7} ficar e ajudar.|Sim, {E3}quero{E6}queremos{E7} voltar.{A1}"
 last:m.173,837D94D5,"{C6 0A}{C7 14}{D5 006E}Entendo. Bem, que|assim seja.{A1}"
 last:m.174,BA1A9FA1,{C6 0A}{C7 14}{D5 006E}Obrigada.{A1}
 last:m.175,9CCA893F,"{C6 0A}{C7 14}{D5 006E}Se pudermos deter {AA 0800B7}{D8 0008}, com|certeza poderemos derrotar o {AA 070088}{D8 0007}.{C4}Essa vitória livraria o mundo do miasma|e o devolveria ao seu curso natural!{A1}"
@@ -7987,12 +7986,12 @@ last:m.176,69AE9AAF,"{C6 0A}{C7 14}{D5 006E}Por favor, {E3}venha{E6}venham{E7} c
 last:m.177,7C87EDA1,"{C6 0A}{C7 14}{D5 006E}Talvez, se suas memórias|mais poderosas atingirem|Raem...{A1}"
 last:m.178,349AD9D8,{C6 0A}{C7 14}{D5 006E}Se {E3}você desejar{E6}vocês desejarem{E7} de todo|o coração voltar para casa...||esse desejo o derrubará!{A1}
 last:m.179,AAC61814,{C6 0A}{C7 14}{D5 006E}{E3}Agarre-se{E6}Agarrem-se{E7} às memórias mais brilhantes e|{E3}atravesse{E6}atravessem{E7} as portas da recordação.|Logo {E3}você enfrentará{E6}vocês enfrentarão{E7} Raem!{A1}
-last:m.180,85036AA7,{C6 0A}{C7 14}{D5 006E}É preciso concentrar os olhos|da mente para abrir as portas.{C4}{A3 1E}Evoque tudo o que já viveu.|Responda certo a cada pergunta|e as portas se abrirão.{A1}
+last:m.180,85036AA7,{C6 0A}{C7 14}{D5 006E}É preciso concentrar os olhos|da mente para abrir as portas.{C4}{A3 1E}{E3}Evoque{E6}Evoquem{E7} tudo o que já {E3}viveu{E6}viveram{E7}.|{E3}Responda{E6}Respondam{E7} certo a cada pergunta|e as portas se abrirão.{A1}
 last:m.181,176CE341,{C6 0A}{C7 14}{D5 006E}As portas e suas fechaduras|normalmente não são visíveis|aos seus olhos.{C4}Mas eu posso mudar isso.{A1}
-last:m.182,B16E316B,{C6 0A}{C7 14}{D5 006E}Avise quando quiser|começar.{A1}
+last:m.182,B16E316B,{C6 0A}{C7 14}{D5 006E}{E3}Avise quando quiser{E6}Avisem quando quiserem{E7}|começar.{A1}
 last:m.183,52DF1406,{C6 0A}{C7 14}{D5 006E}Eis a porta da recordação!{A1}
 last:m.184,EFDA8483,{C6 0A}{C7 14}{D5 006E}Eis a chave da lembrança!{A1}
-last:m.185,417B8FC6,{C6 0A}{C7 14}{D5 006E}Suas memórias mais poderosas|ganharão força ao|atravessar a porta.{A1}
+last:m.185,417B8FC6,{C6 0A}{C7 14}{D5 006E}Suas memórias mais poderosas|ganharão força quando|{E3}você atravessar{E6}vocês atravessarem{E7} a porta.{A1}
 last:m.186,F75FBFDC,{C6 0A}{C7 14}{D5 006E}Mas as memórias apagadas virarão|monstros e atacarão o próprio dono!{A1}
 last:m.187,DF70F8AA,{C6 0A}{C7 14}{D5 006E}{E3}Responda{E6}Respondam{E7} com cuidado!||{E3}Mantenha{E6}Mantenham{E7} a calma e a|concentração.||Basta uma única memória|poderosa para abrir a porta.{A1}
 last:m.188,73776D9D,{C6 0A}{C7 14}{D5 006E}Foi no Ano ??...{C4}(Pergunta){A1}
@@ -8001,10 +8000,10 @@ last:m.190,C33EEC68,"{C6 0A}{C7 14}{D5 006E}Sim, está certo.||{E3}Atravesse{E6}
 last:m.191,4120983C,"{C6 0A}{C7 14}{D5 006E}{E3}Atravesse{E6}Atravessem{E7}, e suas memórias|ficarão ainda mais fortes.{A1}"
 last:m.192,8137A66F,"{C6 0A}{C7 14}{D5 006E}Não, não está certo.{A1}"
 last:m.193,207A0739,{C6 0A}{C7 14}{D5 008C}Cuidado!{A1}
-last:m.194,E26EAEC3,{C6 0A}{C7 14}{D5 006E}Não é possível avançar sem|responder corretamente.{C4}Vamos tentar de novo.|Avise quando quiser começar.{A1}
+last:m.194,E26EAEC3,{C6 0A}{C7 14}{D5 006E}Não é possível avançar sem|responder corretamente.{C4}Vamos tentar de novo.|{E3}Avise quando quiser{E6}Avisem quando quiserem{E7} começar.{A1}
 last:m.195,F4BF59E2,{C6 0A}{C7 14}{D5 006E}Um momento.{A1}
 last:m.196,EB13BD51,{C6 0A}{C7 14}{D5 006E}Quero contar uma coisa antes|que {E3}você enfrente{E6}vocês enfrentem{E7} Raem.{A1}
-last:m.197,D51A4521,{C6 0A}{C7 14}{D5 006E}Eu agradeço de verdade a|{E3}você{E6}vocês{E7}.{C4}Nunca pensei que {E3}chegaria{E6}chegariam{E7}|tão longe.{A1}
+last:m.197,D51A4521,{C6 0A}{C7 14}{D5 006E}Eu agradeço de verdade a|{E3}você{E6}vocês{E7}.{C4}Nunca pensei que {E3}você{E6}vocês{E7}|{E3}chegaria{E6}chegariam{E7} tão longe.{A1}
 last:m.199,8BCFC974,"{C6 0A}{C7 14}{D5 006E}As memórias, sabe...|{A3 14}|São como uma bagagem que|levamos enquanto caminhamos|rumo ao futuro.{A1}"
 last:m.200,F9FB42C1,"{C6 0A}{C7 14}{D5 006E}Esse fardo não pode ser pesado|demais, nem leve demais.{A1}"
 last:m.201,C4406303,"{C6 0A}{C7 14}{D5 006E}Se for pesado demais, vai|esmagar {E3}você{E6}vocês{E7} antes mesmo|de chegar ao destino.{A1}"
@@ -8018,7 +8017,7 @@ last:m.208,464CCE45,{C6 0A}{C7 14}{D5 006E}{E3}Venha{E6}Venham{E7}. Não podemos
 last:m.209,7AB3382B,{C6 04}{C7 08}{D5 006E}Aí vem ele.{A1}
 last:m.211,40F9E00B,{C6 04}{C7 08}{D5 006E}Basta! Nós habitamos um mundo|de memórias.{A1}
 last:m.212,42D93AAA,"{C6 04}{C7 08}{D5 006E}Se você comesse só algumas memórias|e as devolvesse como orvalho, poderíamos|viver em harmonia para sempre!{A1}"
-last:m.213,80F1C780,{C6 04}{C7 08}{D5 006E}Não fala sério.{A1}
+last:m.213,80F1C780,{C6 04}{C7 08}{D5 006E}Você está brincando.{A1}
 last:m.214,691ABE2A,"{C6 04}{C7 08}{D5 006E}Raem, você e eu nascemos|da memória!{A1}"
 last:m.215,2968338E,"{C6 04}{C7 08}{D5 006E}Não precisamos devorar memórias,|nem precisamos do miasma!{A1}"
 last:m.216,72A336E1,{C6 04}{C7 08}{D5 006E}O que está dizendo?!{A1}
@@ -8030,24 +8029,24 @@ last:m.223,1B31D0DD,{C5 04}{C6 0A}{C7 0A}{D5 006E}Finalmente...|{A3 19}O mundo p
 last:m.224,02846596,{C5 04}{C6 0A}{C7 0A}{D5 006E}{AA 0800B7}{D8 0008}{A3 14} e eu...|{A3 19}|dormiremos um tempo.{A1}
 last:m.225,AA43F211,"{C5 04}{C6 0A}{C7 0A}{D5 006E}Mas {A3 14}não {E3}se preocupe{E6}se preocupem{E7}.|{A3 0F}|Enquanto {E3}você tecer{E6}vocês tecerem{E7}|memórias,|{A3 19}|algum dia...|{A3 1E}|nós renasceremos.{A1}"
 last:m.226,5CA1F972,{C5 04}{C6 0A}{C7 0A}{D5 0073}Ó guardiões do cristal...{A3 5A}{C9}
-last:m.227,02BA6B31,{C6 0A}{C7 14}{D5 006E}Parem!{A1}
+last:m.227,02BA6B31,{C6 0A}{C7 14}{D5 006E}Alto lá!{A1}
 last:m.228,4E21E864,{C6 0A}{C7 14}{D5 006E}Não há saída!{A1}
 last:m.229,8647C807,"{C6 04}{C7 08}{D5 006E}{AC}Ora, se não é a Senhora Mio!|O que é tudo isto?{A1}"
-last:m.230,47E3E462,{C6 04}{C7 08}{D5 006E}{AC}Vejo que trouxe {E3}um mortal{E6}mortais{E7}|a este reino. Assim não dá.{A1}
+last:m.230,47E3E462,{C6 04}{C7 08}{D5 006E}{AC}Vejo que trouxe {E3}um mortal{E6}mortais{E7}|a este reino. Isso é inaceitável.{A1}
 last:m.231,14C823E1,"{C6 04}{C7 08}{D5 006E}{AC}Podemos ter começado do mesmo jeito,|Senhora Mio. Mas, como bem sabe,|fui criado no miasma, nutrido por ele.{A1}"
 last:m.232,138C90B2,{C6 04}{C7 08}{D5 006E}{AC}Tanto as memórias quanto o miasma|são essenciais para mim.{A1}
 last:m.233,22F622B1,{C6 04}{C7 08}{D5 006E}{AC}Pois veja: de todas as memórias|nascidas deste mundo de miasma...||as cheias de tristeza são|as mais deliciosas de todas.{A1}
 last:m.234,A499857C,"{C6 04}{C7 08}{D5 006E}{AC}De fato, as últimas memórias do povo|de Tida foram realmente suculentas.{A1}"
 last:m.235,29867630,"{C6 04}{C7 08}{D5 006E}{AC}Um dia desses, minha cara Senhora|Mio, precisa provar algumas!{A1}"
 last:m.236,A3031354,{C6 04}{C7 08}{D5 006E}{AC}Mas isso foi há tanto tempo...||Será que alguma outra iguaria|vai superar as memórias de Tida?{A1}
-last:m.237,F66D413D,{C6 04}{C7 08}{D5 006E}{AC}Que tal começarmos com as memórias|{E3}daquele caravaneiro{E6}daqueles caravaneiros{E7} ali?|Que gosto será que elas têm...?{A1}
+last:m.237,F66D413D,{C6 04}{C7 08}{D5 006E}{AC}Que tal começarmos com as memórias|{E3}dessa pessoa{E6}dessas pessoas{E7} da caravana ali?|Que gosto será que elas têm...?{A1}
 last:m.238,03CE82C0,"{C6 04}{C7 08}{D5 006E}Não, você nunca tocará nelas.||Essas memórias brilham|forte demais para você!{A1}"
 last:m.239,FB66DB3E,"{C6 04}{C7 08}{D5 006E}{AC}Ah, são memórias assim|tão poderosas?||Bem... Isso só aumenta|a minha fome!{A1}"
 last:m.240,244613E0,{C6 01}{C7 01}{D5 006E}{AC}Tola!{A3 05}{C9}
 last:m.241,01FBFAA3,{C6 04}{C7 08}{D5 006E}{AC}Não deixarei ninguém|ficar no meu caminho!{A3 5A}{A3 5A}{C9}
-last:m.242,1DA368FA,{C6 0A}{C7 14}{D5 006E}{AC}Vocês...|{A3 14}Como uns nanicos desses|{A3 14}venceram o grande Raem?{A1}
+last:m.242,1DA368FA,{C6 0A}{C7 14}{D5 006E}{AC}{E3}Você{E6}Vocês{E7}...|{A3 14}Como uma gentinha dessas|{A3 14}venceu o grande Raem?{A1}
 last:m.243,A00BEF66,{C6 0A}{C7 14}{D5 006E}{AC}Mio! Eu não quero desaparecer!{A1}
-last:m.244,13F89FAD,{C6 0A}{C7 14}{D5 006E}{AC}Não vou desaparecer! {A3 14}Nem que|eu tenha de possuir {E3}você{E6}vocês{E7}!{A1}
+last:m.244,13F89FAD,{C6 0A}{C7 14}{D5 006E}{AC}Não vou desaparecer! {A3 14}Nem que|eu tenha de possuir você!{A1}
 last:m.245,EE302DB4,{C5 03}{C6 0F}{C7 0F}{D5 006E}{AC}Eu{A3 1E} nunca{A3 1E} vou desaparecer!{A3 5A}{A3 5A}{C9}
 last:m.246,CA55D0BD,{C5 05}{C6 19}{C7 23}{D5 006E}{AC}Ainda {A3 14}não! {A3 14}Ainda...{A3 5A}{C9}
 last:m.247,A4597E10,É tudo o que tenho.|Desculpe.{A1}
@@ -8106,9 +8105,9 @@ lava:m.14,3C5181DD,É uma carta de {CB 0203}.{A3 78}{A3 78}{C9}
 lava:m.15,9A76C484,voltar ao mundo{A1}
 lava:m.16,9A76C484,voltar ao mundo{A1}
 lava:m.17,C030B8D2,Texto falso para evitar|erro.{A1}
-lava:m.18,99E2D535,"E aí, para onde?|{A7 0002}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|Lugar nenhum, obrigado.{A1}"
-lava:m.19,2A526DC0,"Precisa ir a algum lugar?|{A7 0002}{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigado.{A1}"
-lava:m.20,EA04C4B5,"Aonde posso levar {E3}você{E6}vocês{E7}?|{A7 0004}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigado.{A1}"
+lava:m.18,99E2D535,"E aí, para onde?|{A7 0002}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+lava:m.19,2A526DC0,"Precisa ir a algum lugar?|{A7 0002}{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+lava:m.20,EA04C4B5,"Aonde posso levar {E3}você{E6}vocês{E7}?|{A7 0004}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
 lava:m.21,76293A72,Para onde?|{A7 00FF}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.{A1}
 lava:m.22,1EC7222A,"Então, para onde?|{A7 00FF}{CC 0202}.|{B0}Porto de {CF}{B3}.{A1}"
 lava:m.23,EADD5667,Para onde {E3}você vai{E6}vocês vão{E7}?|{A7 00FF}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{CC 0202}.|{B0}Porto de {CF}{B3}.{A1}
@@ -8118,7 +8117,7 @@ lava:m.26,DB531600,"Bom, até {B0}Porto de {CF}{B3} são|{B1}{D0 02} gil{B3}{E3}
 lava:m.27,1907FD89,"Bom, até {CC 0201} são|{B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}É justo.|Espere aí.{A1}"
 lava:m.28,30BCA708,"Muito bem, vou zarpar.|Todos a bordo!{A1}"
 lava:m.29,0ED8364C,"Ei, estou ocupado.{A1}"
-lava:m.30,CB72BB22,{C5 7F}{B6}{A6}{C6 0F}{C7 1E}{D5 006E}{A3 5F}{C5 00}Um vulcão cuspiu suas chamas|sobre o mar do sul{A3 63}{A3 63}{A3 10}||E suas cinzas mancharam|da história o céu azul{A3 63}{A3 63}{A3 06}||Há quem descubra o que move seu peito|naquele fogo voraz{A3 63}{A3 4E}||Jornadas que anseiam por começar|além do olhar da sombra fugaz.{A3 63}{A3 39}{C9}
+lava:m.30,CB72BB22,{C5 7F}{B6}{A6}{C6 0F}{C7 1E}{D5 006E}{A3 5F}{C5 00}Um vulcão cuspiu suas chamas|sobre o mar do sul{A3 63}{A3 63}{A3 10}||E suas cinzas mancharam|da história o céu azul{A3 63}{A3 63}{A3 06}||Há quem descubra o que move seu peito|naquele fogo voraz{A3 63}{A3 4E}||Jornadas que anseiam começar|além do olhar da sombra fugaz.{A3 63}{A3 39}{C9}
 lava:m.31,4956A8A4,Um buraquinho chama a|atenção.|{A7 0001}Dar uma olhada.|Ficar do lado de fora.{A1}
 lava:m.32,E3CB87A5,"Ei! Falta dinheiro aí!|{E3}Está querendo{E6}Estão querendo{E7} me enrolar, é?{A1}"
 lava:m.33,24E15932,"Se mais alto deseja subir,|deve no fogo a urna cair.{A1}"
@@ -8128,7 +8127,7 @@ lava:m.36,FB21D71E,"{CC 0201}, é?|Muito bem. Quando quiser.|{A7 0001}Vamos lá.
 lava:m.37,A1A34206,"{B0}Porto de {CF}{B3}, é?|Muito bem. Quando quiser.|{A7 0001}Vamos lá.|Espere um momento.{A1}"
 magic:m.0,B57CA97A,Teste.{A1}
 magic:m.1,D7595920,Há um buraco na árvore.|{A7 0001}Entrar engatinhando.|Ficar fora.{A1}
-magic:m.2,59F7BAE7,"Deseja atravessar?|{A7 0001}Sim, por favor.|Não, obrigado.{A1}"
+magic:m.2,59F7BAE7,"Deseja atravessar?|{A7 0001}Sim, por favor.|Não, obrigad{E4}o{E6}a{E7}.{A1}"
 magic:m.3,BBB6FBD1,Agora estou ocupado.{A1}
 magic:m.4,6785CEDD,"O quê? Uma ponte?|Como pode ver,|não há ponte aqui.{A1}"
 magic:m.5,6BC07DD6,"Ah, vejo que|traz consigo|{DB 010B}.{C4}Só um momento. Vou|erguer a ponte.{A1}"
@@ -8260,10 +8259,10 @@ magmell:m.13,934C432C,Vivemos aqui em sossego|há muito tempo. Tanto|tempo que a
 magmell:m.14,F191B6FB,"Não há nada para você|aqui, e nada temos a|contar. Deixe-nos em paz.{A1}"
 magmell:m.15,AE9AA4F5,"O quê, você de novo?|Ou melhor: vejam|só quem voltou!{A1}"
 magmell:m.16,9CB7F3C3,"Já não lembro há|quanto tempo foi, mas|uma grande estrela caiu|do céu.{C4}Pouco depois, o miasma|engoliu o mundo.{A1}"
-magmell:m.17,AC3ED800,"Foi aí que tudo|começou. O mundo|mudou, e os mortais|aprenderam a esquecer.{A1}"
+magmell:m.17,AC3ED800,"Foi aí que começou.|O mundo mudou para|sempre, e os mortais|aprenderam a esquecer.{A1}"
 magmell:m.18,12C36A63,"Não queremos fazer|nada. Fazer algo deixaria|memórias para trás,|entende?{A1}"
 magmell:m.19,20092939,Agora chega.|Deixe-nos em paz!{A1}
-magmell:m.20,7879BB0C,"Ah, você voltou.|Pensei tantos|pensamentos desde a|nossa última conversa.{A1}"
+magmell:m.20,7879BB0C,"Ah, você voltou.|Pensei em tanta|coisa desde a nossa|última conversa.{A1}"
 magmell:m.21,CC755DA5,Você está tentando|fazer algo grandioso.|Então devo lhe contar|o que sei.{A1}
 magmell:m.22,4B81574F,"Há muito tempo, existia|um grande cristal, e seu|brilho abençoava a|todos.{C4}Um dia, uma grande|estrela caiu do céu e|despedaçou o cristal.{C4}O miasma se espalhou pelo|mundo. Foi assim que|tudo começou.{A1}"
 magmell:m.23,9181966D,"As bênçãos do cristal se|apagaram com sua luz. O|mundo escureceu sob o|reino de morte do miasma.{C4}Mas os fragmentos do|cristal ainda afastavam|o miasma.{C4}Logo as pessoas se|reuniram em torno|deles, e ali ergueram seus|povoados.{A1}"
@@ -8281,7 +8280,7 @@ magmell:m.34,606580D0,"Escolhemos uma vida em|que não faríamos nada|e, assim, 
 magmell:m.35,33C08A9A,"Se chegou até aqui,|talvez saiba que todos|os mistérios nascem da|estrela cadente.{C4}Acreditamos que você|consegue. Você pode|devolver a este mundo|sua antiga glória.{A1}"
 magmell:m.38,2B903717,O quê? O que um mortal|faz aqui?{A1}
 magmell:m.39,4C6D585F,"Por que está aqui? Não|estamos fazendo nada.|Afinal, essa é a melhor|coisa a fazer.{A1}"
-magmell:m.40,80134970,"Quando a grande estrela|caiu e o miasma cobriu o|mundo, nós observamos|vocês, mortais.{C4}Ao ver o seu estado,|escolhemos passar a vida|sem fazer nada.{A1}"
+magmell:m.40,80134970,"Quando a grande estrela|caiu e o miasma cobriu o|mundo, nós observamos|vocês, mortais.{C4}Ao ver vocês assim,|escolhemos passar a vida|sem fazer nada.{A1}"
 magmell:m.43,87C92582,Hum? Ainda estou|sonhando?{A1}
 magmell:m.44,B7478B83,"Desde que a estrela caiu,|é raro um mortal vir|nos visitar aqui!{A1}"
 magmell:m.45,620D083D,"Depois que a estrela|caiu, desfez-se o|equilíbrio entre o cristal|e a água da vida.{C4}Nessa história você|deve encontrar o|segredo.{A1}"
@@ -8296,7 +8295,7 @@ magmell:m.59,EC1AC405,"A grande estrela caiu,|e o miasma que veio|depois ameaço
 magmell:m.60,22A96409,"Mas a nossa espécie tem|cristais dentro de si,|então nunca tememos|o miasma, entende?{A1}"
 magmell:m.63,A4AF6520,O que é isto? Mortais não|têm nada a fazer aqui!{A1}
 magmell:m.64,9FF2385E,Dizem que a água da vida|vem das memórias que as|pessoas esqueceram.{C4}Mas qual será|a verdade?{A1}
-magmell:m.65,442B5CFF,Você topa com um|pequeno buraco.|{A7 0001}Espremer-se para dentro.|Ficar fora.{A1}
+magmell:m.65,442B5CFF,Você topa com um|pequeno buraco.|{A7 0001}Entrar se espremendo.|Não entrar.{A1}
 magmell:m.66,153EC731,"Um dia, a água da vida|minguou até virar um fio.{C4}Será que a estrela|cadente teve algo a ver|com isso?{A1}"
 magmell:m.67,F0ED8F42,"O que são essas coisas?|Só sabem dormir!{C4}Bom, espero que estejam|acordadas na próxima|vez que eu passar por|aqui.{A1}"
 magmell:m.68,4B036AEB,"Parece que aquele lá do|fundo vai acordar, então|vou esperar aqui mais um|pouco. Ufa...{A1}"
@@ -8338,7 +8337,7 @@ mine:m.13,AAE12F7B,"É uma carta de {CB 0203},|de {CC 0201}.{A3 78}{A3 78}{C9}"
 mine:m.14,3C5181DD,É uma carta de {CB 0203}.{A3 78}{A3 78}{C9}
 mine:m.15,9A76C484,voltar ao mundo{A1}
 mine:m.16,9A76C484,voltar ao mundo{A1}
-mine:m.17,02F67D94,"{C5 7F}{B6}{A6}{C6 0F}{C7 1E}{D5 006E}{A3 5F}{C5 00}Quando o avô|do avô do meu|avô ainda era criança,|ninguém nesta terra podia desafiar|o poder dos Lilties.{A3 63}{A3 63}{A3 3C}{C8}{A3 19}Eles forjavam armas de ferro|para pôr o mundo sob o seu domínio.{A3 63}{A3 0F}{C8}{A3 14}Mas um dia a mina se esgotou,|e a conquista dos Lilties, até então|imparável, parou de vez.{A3 63}{A3 63}{A3 0F}{C8}{A3 23}A ambição dos Lilties|sumiu junto com o ferro.|Eles abandonaram a mina,|onde hoje prosperam os monstros.{A3 63}{A3 63}{A3 23}{C9}"
+mine:m.17,02F67D94,"{C5 7F}{B6}{A6}{C6 0F}{C7 1E}{D5 006E}{A3 5F}{C5 00}Quando o avô|do avô do meu|avô ainda era criança,|ninguém nesta terra podia desafiar|o poder dos Lilties.{A3 63}{A3 63}{A3 3C}{C8}{A3 19}Eles forjavam armas de ferro|para pôr o mundo sob o seu domínio.{A3 63}{A3 0F}{C8}{A3 14}Mas um dia a mina se esgotou,|e a conquista dos Lilties, que nada|detinha, parou de vez.{A3 63}{A3 63}{A3 0F}{C8}{A3 23}A ambição dos Lilties|sumiu junto com o ferro.|Eles abandonaram a mina,|onde hoje prosperam os monstros.{A3 63}{A3 63}{A3 23}{C9}"
 mine:m.18,64D10A0A,Dá para se aventurar lá|dentro.|{A7 0001}Entrar.|Ficar fora.{A1}
 mine:m.19,284A5D40,{C5 00}{C6 3C}{C7 3C}Rei Orc{A3 64}{A3 64}{C9}
 mog:m.0,B57CA97A,Fictício.{A1}
@@ -8346,7 +8345,7 @@ mog:m.1,34BA0392,"Kupo? Quem é você, kupo?{A1}"
 mog:m.2,E63FFDDD,"Só um segundinho, kupo.{A1}"
 mog:m.3,A047FD73,"Ele está dormindo lá em|cima, kupo.{A1}"
 mog:m.4,517BF5F8,"Ela está dormindo lá em|cima, kupo.{A1}"
-mog:m.5,7853C3D6,"Kupo! Você veio buscar|um {D2}selo de Mog{B3}, não é?|{A7 0003}Isso mesmo.|O que é um {D2}selo de Mog{B3}?|Onde estou?|Não, obrigado.{A1}"
+mog:m.5,7853C3D6,"Kupo! Você veio buscar|um {D2}selo de Mog{B3}, não é?|{A7 0003}Isso mesmo.|O que é um {D2}selo de Mog{B3}?|Onde estou?|Não, obrigad{E4}o{E6}a{E7}.{A1}"
 mog:m.6,DAD8776C,"Você está na minha casa, kupo!|Ouvi dizer que chamam este lugar|de {D2}ninho de Moogle{B3}, kupo.{A1}"
 mog:m.7,DAD8776C,"Você está na minha casa, kupo!|Ouvi dizer que chamam este lugar|de {D2}ninho de Moogle{B3}, kupo.{A1}"
 mog:m.8,80C4641E,"Kupo? Você não tem uma|{D2}cartela de selos{B3}. Vou|explicar os {D2}selos de Mog{B3},|kupo.{A1}"
@@ -8405,23 +8404,23 @@ mog:m.60,11BECF32,{A6}RESULTADO{A4}|{A8 0202}: #{D0 01}|{A8 0204}: Desistiu|{A8 
 mog:m.61,4D721999,{A6}RESULTADO{A4}|{A8 0202}: Desistiu|{A8 0204}: Desistiu|{A8 0206}: Desistiu|{A8 0208}: Desistiu{A2}
 mog:m.62,3DBC1C47,"Incrível, kupo! Você encheu a|cartela de {D2}selos de Mog{B3}, kupo!{C4}Como prêmio especial, agora pode|escolher a pista que quiser, kupo!{A1}"
 mog:m.63,72755A60,"De agora em diante, é só falar com|um Moogle em qualquer {D2}ninho de Moogle{B3}|para jogar o minigame, kupo!{A1}"
-mog:m.64,9A3EF404,"Escolha a pista, kupo.|{A7 0009}Pista da planície 1.|Pista da planície 2.|Pista da planície 3.|Pista do deserto 1.|Pista do deserto 2.|Pista do deserto 3.|Pista da praia 1.|Pista da praia 2.|Pista da praia 3.|Não, obrigado.{A1}"
+mog:m.64,9A3EF404,"Escolha a pista, kupo.|{A7 0009}Pista da planície 1.|Pista da planície 2.|Pista da planície 3.|Pista do deserto 1.|Pista do deserto 2.|Pista do deserto 3.|Pista da praia 1.|Pista da praia 2.|Pista da praia 3.|Não, obrigad{E4}o{E6}a{E7}.{A1}"
 mog:m.65,50BD25D7,Aperte o Botão {F2} para|fechar.{A1}
 mog:m.66,4A8427BB,"Me pinte, kupo!|{A7 0001}Claro!|Talvez depois.{A1}"
-mog:m.67,27E16D0F,"Kupo! Quer que eu dê a|você um {D2}selo de Mog{B3},|kupo?|{A7 0002}Sim, por favor.|Onde estou?|Não, obrigado.{A1}"
-mog:m.68,EC1AF398,"Kupo! Quer que eu dê a|você um {D2}selo de Mog{B3},|kupo?|{A7 0001}Sim, por favor.|Não, obrigado.{A1}"
+mog:m.67,27E16D0F,"Kupo! Quer que eu dê a|você um {D2}selo de Mog{B3},|kupo?|{A7 0002}Sim, por favor.|Onde estou?|Não, obrigad{E4}o{E6}a{E7}.{A1}"
+mog:m.68,EC1AF398,"Kupo! Quer que eu dê a|você um {D2}selo de Mog{B3},|kupo?|{A7 0001}Sim, por favor.|Não, obrigad{E4}o{E6}a{E7}.{A1}"
 mog:m.69,E28A0E26,"O que foi, kupo?|{A7 0003}Ver minha {D2}cartela de selos{B3}.|Jogar o {D2}minigame{B3}.|Onde estou?|Ah, nada.{A1}"
 mog:m.70,EC85A61A,"O que foi, kupo?|{A7 0002}Ver minha {D2}cartela de selos{B3}.|Onde estou?|Ah, nada.{A1}"
 mog:m.71,6FF2507B,"Kupopopo! Você venceu em|todas as pistas, kupo!{C4}Aqui está o seu prêmio,|{A8 0202}: {B1}{D0 01} gil{B3}!{C4}Não se esqueça de dividir|com todo mundo, kupo!{A1}"
 mog:m.72,68E3DA7F,"Só existe um deste {D2}selo de Mog{B3},|então você já pode jogar|o {D2}mini{B3}{D2}game{B3} agora mesmo, kupo!{A1}"
 mog:m.73,25DF4850,"Desculpe, kupo. Não dá para|jogar o {D2}minigame{B3} sem ligar|um {D2}Game Boy Advance{B3}. Kupo.{A1}"
 port:m.0,BE20EE47,Teste!{A1}
-port:m.1,0A172FE7,"E aí, para onde?|{A7 0001}O outro lado.|Lugar nenhum, obrigado.{A1}"
-port:m.2,DE69BE6F,"Então, para onde?|{A7 0002}O outro lado.|{AA 010006}{CC 0201}.|Lugar nenhum, obrigado.{A1}"
-port:m.3,7C53F089,"Aonde gostaria de ir?|{A7 0003}O outro lado.|{AA 010006}{CC 0201}.|{AA 020014}{CC 0202}.|Lugar nenhum, obrigado.{A1}"
-port:m.4,D8195350,"Para onde {E3}você vai{E6}vocês vão{E7}?|{A7 0004}O outro lado.|{AA 010006}{CC 0201}.|{AA 020014}{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigado.{A1}"
-port:m.5,C30D3A34,"Aonde posso levar {E3}você{E6}vocês{E7}?|{A7 0004}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{AA 020006}{CC 0202}.|{AA 030014}{CC 0203}.|Lugar nenhum, obrigado.{A1}"
-port:m.6,4BBB4E62,"E aí, para onde?|{A7 0002}{AA 010006}{CC 0201}.|{AA 030014}{CC 0203}.|Lugar nenhum, obrigado.{A1}"
+port:m.1,0A172FE7,"E aí, para onde?|{A7 0001}O outro lado.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+port:m.2,DE69BE6F,"Então, para onde?|{A7 0002}O outro lado.|{AA 010006}{CC 0201}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+port:m.3,7C53F089,"Aonde gostaria de ir?|{A7 0003}O outro lado.|{AA 010006}{CC 0201}.|{AA 020014}{CC 0202}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+port:m.4,D8195350,"Para onde {E3}você vai{E6}vocês vão{E7}?|{A7 0004}O outro lado.|{AA 010006}{CC 0201}.|{AA 020014}{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+port:m.5,C30D3A34,"Aonde posso levar {E3}você{E6}vocês{E7}?|{A7 0004}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{AA 020006}{CC 0202}.|{AA 030014}{CC 0203}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+port:m.6,4BBB4E62,"E aí, para onde?|{A7 0002}{AA 010006}{CC 0201}.|{AA 030014}{CC 0203}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
 port:m.7,BBEB00A5,"Bom, isso vai custar|{B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}Vamos lá.|Deixe para lá.{A1}"
 port:m.8,F0142496,"Bom, até {CC 0201}|a ida e a volta se pagam|adiantado. São {B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}Vamos lá.|Deixe para lá.{A1}"
 port:m.9,4CE374E5,A passagem até {CC 0201}|custa {B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}Vamos lá.|Deixe para lá.{A1}
@@ -8446,7 +8445,7 @@ port:m.27,90893BAD,Há um buraco bem à vista.|{A7 0001}Pular dentro.|Deixar par
 port:m.28,C1BDB81B,"Bom, eu refiz o casco,|então agora o barco|deve navegar um pouco|mais longe.{A1}"
 port:m.29,2CB1FA2E,"Pois é, quando o rio secou,|perdi meu ganha-pão! Aí|voltei correndo para cá.{C4}Ano passado eu naveguei bem|longe. Agora vamos tentar|ir um pouco além!{A1}"
 port:m.30,75E9F626,"É, ano passado eu naveguei|bem longe. Agora vamos|tentar ir só um pouco além!{A1}"
-port:m.31,443E309C,"Quer que eu lhe ensine|alguma coisa?|{A7 0001}Sim, por favor.|Não, obrigado.{A1}"
+port:m.31,443E309C,"Quer que eu lhe ensine|alguma coisa?|{A7 0001}Sim, por favor.|Não, obrigad{E4}o{E6}a{E7}.{A1}"
 port:m.32,E28CEC17,Espere um minuto.{A1}
 port:m.33,F2BDB9AB,Vamos a outro lugar.{A1}
 river:m.1,F7F48DA6,"{B6}Correio Moogle às ordens, kupo!{A3 64}{C9}"
@@ -8472,7 +8471,7 @@ river:m.20,0D570D37,"Estou ocupado, kupo!{A1}"
 river:m.21,5DC44F03,"Ah, gente de caravana, kupo!|Aqui não tem árvore de mirra, kupo!{A1}"
 river:m.22,FA8B0B10,"Desculpe não oferecer nada, kupo.|Acabamos de nos mudar, então não|temos nada para oferecer, kupo.{A1}"
 river:m.23,50158EC3,{B1}Direita: Rota Longa|Esquerda: Rota Bonita{A1}
-river:m.24,DC4DF8D4,{B1}Direita: Casa dos Moogles|Esquerda: Rua Sem Saída{A1}
+river:m.24,DC4DF8D4,"{B1}Direita: Casa dos Moogles|Esquerda: Estrada Velha, Sem Saída{A1}"
 river:m.25,47F81F30,"{B1}Direita: Casa dos Moogles|Esquerda: Muito perigo, kupo!{A1}"
 river:m.26,0C1E8024,{B1}Direita: Muitos Monstros|Esquerda: Muitos Monstros{A1}
 river:m.27,6D1C2D07,"A árvore de mirra fica|à esquerda, kupo!{A1}"
@@ -8536,10 +8535,10 @@ stream:m.30,65FD8DFD,"Será que existe um limite|para o quanto podemos|lembrar?{
 stream:m.31,AB35B992,"Ei, há um Selkie chamado|{B2}De Nam{B3} na aldeia de|{B0}Shella{B3}.{C4}De algum jeito, ele|consegue sobreviver no|miasma sem um cristal!{C4}Ele disse que procurava|um jeito de viajar sem|precisar carregar um|cristal por aí.{C4}Acho que está perdendo|tempo.{C4}Ele disse ""A propósito...""|e parecia saber tudo|sobre mim.{C4}Ouvi dizer que {B2}De Nam{B3}|vinha para cá por causa|da pesquisa. Hum... Acho|que nos desencontramos.{A1}"
 stream:m.32,58C72AD0,"Acabei de me lembrar de|uma coisa que ouvi num|conto de fadas. O que era|mesmo... Um demônio?{C4}Se não me engano, essa|coisa mastigava memórias|que tinham perdido|o brilho.{C4}E foi assim que surgiram|os monstros, ou era o|que dizia o conto.{C4}Então talvez os monstros|sejam as lágrimas da|memória?{C4}Uau, essa foi bem poética,|não foi? Bom, enfim...{C4}Talvez seja verdade.|Talvez nós, Moogles,|sejamos só mais um tipo|de monstro...{A1}"
 stream:m.33,35CDA8D9,"Conheci um Lilty chamado|{B2}Cavaleiro Negro{B3}. Ele|disse que procurava|um tipo de luz.{C4}Parece que essa luz rouba|a nossa memória. Ou será|que rouba as próprias|memórias?{C4}Não pode ser um|demônio, mas algo anda|roubando memórias.|Igualzinho...{C4}Igualzinho a um conto de|fadas! Hahaha!{C4}Luz... Luz...|Luz cintilante.{C4}Na verdade, isso me|lembra os cristais. Será|que há alguma ligação?{A1}"
-stream:m.34,B61CF4DB,"Nós saímos em jornada.|Criamos novas memórias|na estrada. Com o tempo,|nós as esquecemos.{C4}Então partimos de novo|em busca de memórias. E|criamos outras.{C4}Cada vez que esquecemos,|queremos criar novas|memórias.{C4}Será que esse desejo|nasceu da necessidade?{C4}Pensei em que serventia|teria o esquecimento, mas|não me veio nada.{C4}Aí me ocorreu que o|conto de fadas e a|história do {B2}Cavaleiro|Negro{B3} são a chave!{C4}O demônio devora|memórias apagadas. A luz|rouba a nossa memória.{C4}Um é só uma fábula. A|outra é a história real do|Cavaleiro Negro.{C4}Mas nas duas há um|demônio e uma luz.{C4}E a fábula tem mais uma|personagem: uma princesa.{C4}Ela recolhe o brilho das|memórias das pessoas e o|transforma na luz|do cristal.{C4}É só uma fábula, então|não é para levar ao|pé da letra.{C4}Então a princesa recolhe|memórias e as transforma|em alguma coisa.{C4}Pensei que talvez ela as|transforme em gotas|de mirra.{C4}Hoje em dia, não paro de|me perguntar se alguém|assim existe mesmo em|algum lugar.{A1}"
+stream:m.34,B61CF4DB,"Nós saímos em jornada.|Criamos novas memórias|na estrada. Com o tempo,|nós as esquecemos.{C4}Então partimos de novo|em busca de memórias. E|criamos outras.{C4}Cada vez que esquecemos,|queremos criar novas|memórias.{C4}Será que esse desejo|nasceu da necessidade?{C4}Pensei em que serventia|teria o esquecimento, mas|não me veio nada.{C4}Aí me ocorreu que o|conto de fadas e a|história do {B2}Cavaleiro|Negro{B3} são a chave!{C4}O demônio devora|memórias apagadas. A luz|rouba a nossa memória.{C4}Uma é só uma fábula. A|outra é a história real do|Cavaleiro Negro.{C4}Mas nas duas há um|demônio e uma luz.{C4}E a fábula tem mais uma|personagem: uma princesa.{C4}Ela recolhe o brilho das|memórias das pessoas e o|transforma na luz|do cristal.{C4}É só uma fábula, então|não é para levar ao|pé da letra.{C4}Então a princesa recolhe|memórias e as transforma|em alguma coisa.{C4}Pensei que talvez ela as|transforme em gotas|de mirra.{C4}Hoje em dia, não paro de|me perguntar se alguém|assim existe mesmo em|algum lugar.{A1}"
 stream:m.35,3DBCB2A0,"Já ouviu falar do|meteoro?{C4}Ele caiu do céu há muito|tempo e despedaçou o|grande cristal.{C4}Foi aí que o miasma se|espalhou pelo mundo. Um|século depois, surgiram|os monstros.{C4}Pelo menos foi o que me|contou aquela moça que|vive dando voltas|em Shella.{C4}Então perguntei a ela|quando surgiram os|Moogles.{C4}Ela ficou um tempo calada|e depois disse:{C4}""Vocês, Moogles, me lembram|{B2}carbúnculos{B3}. Por que não|vai a {B0}Mag Mell{B3}|descobrir?""{C4}Está entendendo? O|{B2}carbúnculo{B3} é uma criatura|lendária. Não existe!{C4}E {B0}Mag Mell{B3} é uma|cidade imaginária!{C4}Como é que eu vou saber|chegar lá? Norte? Sul?|Nem sei por onde começar.{C4}Talvez, se eu continuar|viajando, um dia encontre|o caminho...{A1}"
 stream:m.36,9D558610,"Ei, não interrompa.{A1}"
-stream:m.37,4BD9C081,"Quer saber os elementos|das correntes de miasma?|{A7 0001}Sim, conte.|Não, obrigado.{A1}"
+stream:m.37,4BD9C081,"Quer saber os elementos|das correntes de miasma?|{A7 0001}Sim, conte.|Não, obrigad{E4}o{E6}a{E7}.{A1}"
 swamp:m.1,F7F48DA6,"{B6}Correio Moogle às ordens, kupo!{A3 64}{C9}"
 swamp:m.2,1AD1100F,"{B6}Aqui está, kupo!{A3 50}{C9}"
 swamp:m.3,833F88C3,"{B6}Quer responder, kupo?{A3 50}{C9}"
@@ -8574,11 +8573,11 @@ thief:m.0,E30E37CB,Teste!|Isto não aparece.{A1}
 thief:m.1,3938B160,Olá.|Boas-vindas à aldeia dos ladrões.|Esta é uma mensagem de teste.{A1}
 thief:m.2,699E1A5B,Espere aí.{A1}
 thief:m.3,B724CCB8,Posso ajudar?{A1}
-thief:m.4,D7E53AE2,"Aonde posso levar {E3}você{E6}vocês{E7}?|{A7 0003}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{AA 020006}{CC 0202}.|Lugar nenhum, obrigado.{A1}"
-thief:m.5,D38F7910,"Para onde {E3}você vai{E6}vocês vão{E7}?|{A7 0004}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{AA 020006}{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigado.{A1}"
-thief:m.6,C6E3E3A7,"Para onde?|{A7 0002}{AA 020006}{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigado.{A1}"
+thief:m.4,D7E53AE2,"Aonde posso levar {E3}você{E6}vocês{E7}?|{A7 0003}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{AA 020006}{CC 0202}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+thief:m.5,D38F7910,"Para onde {E3}você vai{E6}vocês vão{E7}?|{A7 0004}Margem leste do {B0}Jegon{B3}.|Margem oeste do {B0}Jegon{B3}.|{AA 020006}{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
+thief:m.6,C6E3E3A7,"Para onde?|{A7 0002}{AA 020006}{CC 0202}.|{B0}Porto de {CF}{B3}.|Lugar nenhum, obrigad{E4}o{E6}a{E7}.{A1}"
 thief:m.7,F0142496,"Bom, até {CC 0201}|a ida e a volta se pagam|adiantado. São {B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}Vamos lá.|Deixe para lá.{A1}"
-thief:m.8,ED2D1A0C,A passagem até {B0}Porto de {CF}{B3}|custa {B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}Vamos lá.|Deixe para lá.{A1}
+thief:m.8,ED2D1A0C,A passagem até o {B0}Porto de {CF}{B3}|custa {B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}Vamos lá.|Deixe para lá.{A1}
 thief:m.9,01F4F8C8,A passagem até a margem leste do|{B0}Jegon{B3} custa {B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}Vamos lá.|Deixe para lá.{A1}
 thief:m.10,0C61F599,A passagem até a margem oeste do {B0}Jegon{B3}|custa {B1}{D0 02} gil{B3}{E3}{E6} por cabeça{E7}.|{A7 0001}Vamos lá.|Deixe para lá.{A1}
 thief:m.11,30BCA708,"Muito bem, vou zarpar.|Todos a bordo!{A1}"
@@ -8611,7 +8610,7 @@ thief:m.37,26941628,Cale essa boca!{A1}
 thief:m.38,EA575AF7,Ando tão sem ânimo.|Não consigo fazer nada|direito.{A1}
 thief:m.39,D28D26FB,Por onde será que anda|a nossa anciã...?{A1}
 thief:m.40,1C75D1BC,"Ah, quer comprar|alguma coisa?{A1}"
-thief:m.41,60187CD4,"Não conte para ninguém,|mas eu não sou muito|de pular.{A1}"
+thief:m.41,60187CD4,"Não conte para ninguém,|mas eu não pulo|muito bem.{A1}"
 thief:m.42,570DD044,Ah...{A1}
 thief:m.43,570DD044,Ah...{A1}
 thief:m.44,D7A7FFE1,"Mesmo com o mundo coberto|de miasma, estas crianças|nunca perdem a alegria!{C4}Olhando para elas, acho que|o mundo não é tão|ruim assim.{A1}"
@@ -8623,7 +8622,7 @@ thief:m.49,8B5DA17A,"Ei, Selkie! Quer pular?|{A7 0001}Claro!|Não, sou um desast
 thief:m.50,8B6A9FFD,Beleza!{A1}
 thief:m.51,51C24419,Ah...{A1}
 thief:m.52,0EC278FD,"Aperte os botões que|eu mandar, tá?{A1}"
-thief:m.53,DDC8FC81,Pronto? Já!{A1}
+thief:m.53,DDC8FC81,Preparar? Já!{A1}
 thief:m.54,0AB89159,Incrível! Você deu {D0 00} {E2 00}pulo{E6}pulos{E7}!{A1}
 thief:m.55,B2478F87,"Uau, você pulou {D0 00} {E2 00}vez{E6}vezes{E7}!|Nada mau!{A1}"
 thief:m.56,EEB8CB31,Oba! Valeu!{A1}
@@ -8643,7 +8642,7 @@ thief:m.81,18C36D89,"{C5 06}{C6 0F}{C7 32}|Bom, com a terra envolta em|miasma, e
 thief:m.82,87FF284C,{C5 06}{C6 0F}{C7 32}Havia mesmo um certo brilho neles.|Eu também anseio por brilhar assim.|{A3 78}{AB 03} {C8} {C9}
 thief:m.83,051DC5FF,"{C5 06}{C6 0F}{C7 32}Bom, a luz do dia pode esconder|as estrelas, mas elas surgem|quando a noite cai.||A hora delas chega, e elas|iluminam o nosso caminho.|A sua hora também vai chegar.{A3 78}{AB 03} {C8} {C9}"
 thief:m.84,B4D1FB75,"{C5 06}{C6 0F}{C7 32}Por favor, não diga mais nada.||Agora eu compreendo...||Eu vou brilhar. Eu preciso.|||Assim como aquelas estrelas...{A3 78}{AB 03} {C8} {C9}"
-thief:m.85,D38BCC8E,Você nota uma porta|muito bem escondida.|{A7 0001}Entrar dançando.|Ficar fora.{A1}
+thief:m.85,D38BCC8E,Você nota uma porta|muito bem escondida.|{A7 0001}Entrar na cara dura.|Ficar fora.{A1}
 thief:m.86,C7233BD3,"Ora, mas que carta|antiga você tem aí!{A1}"
 thief:m.87,AF8DD272,Será que você poderia|me mostrar?|{A7 0001}Sem problema.|De jeito nenhum.{A1}
 thief:m.88,443EFBD7,"Ora, será possível?{A1}"
@@ -8656,16 +8655,16 @@ thief:m.94,18009563,"Ei! Falta dinheiro aí!|Está querendo me|enrolar, é?{A1}"
 thief:m.95,C87B1315,"Ouvi uns viajantes falarem|de um {AA 010005}{CB 0201} um tempo|atrás. Na verdade, já faz|um bom tempo.{C4}Duvido que você vença um|homem desses. Vai ter que|treinar muito se não|quiser perder.{C4}Sabe, nós, Selkies, nunca|precisamos vencer. Só temos|que garantir que nunca|vamos perder.{A1}"
 tutorial:m.0,B57CA97A,Fictício.{A1}
 tutorial:m.1,757A695A,"Olhe, se {E3}quiser{E6}quiserem{E7} me|perguntar algo, é só vir|aqui e apertar o Botão {F3},|está bem?{A1}"
-tutorial:m.2,F20CEFAC,"Então, o que {E3}quer{E6}querem{E7} saber?|{A7 0003}Sobre o mundo.|Como usar armas.|Como lançar magias.|Vou indo.|Quero uma batalha real.{A1}"
+tutorial:m.2,F20CEFAC,"Então, o que {E3}quer{E6}querem{E7} saber?|{A7 0003}Sobre o mundo.|Como usar armas.|Como lançar magias.|Vou indo.|Queremos uma batalha real.{A1}"
 tutorial:m.3,D3BDED6D,"Então, o que {E3}quer{E6}querem{E7} saber?|{A7 0003}Sobre o mundo.|Como usar armas.|Como lançar magias.|Vou indo.{A1}"
 tutorial:m.4,78F4227F,"Então, o que {E3}quer{E6}querem{E7} saber?|{A7 0004}Sobre o mundo.|Como usar armas.|Como lançar magias.|Sobre a ajuda de {CB 0000}.|Vou indo.{A1}"
-tutorial:m.5,B13EBBA2,"Então, o que {E3}quer{E6}querem{E7} saber?|{A7 0003}Sobre o mundo.|Como usar armas.|Como lançar magias.|É só isso. Valeu!|Quero uma batalha real.{A1}"
+tutorial:m.5,B13EBBA2,"Então, o que {E3}quer{E6}querem{E7} saber?|{A7 0003}Sobre o mundo.|Como usar armas.|Como lançar magias.|É só isso. Valeu!|Queremos uma batalha real.{A1}"
 tutorial:m.6,CBEFCC5E,"Então, o que {E3}quer{E6}querem{E7} saber?|{A7 0003}Sobre o mundo.|Como usar armas.|Como lançar magias.|É só isso. Valeu!{A1}"
 tutorial:m.7,149949E4,"Então, o que {E3}quer{E6}querem{E7} saber?|{A7 0004}Sobre o mundo.|Como usar armas.|Como lançar magias.|Sobre a ajuda de {CB 0000}.|É só isso. Valeu!{A1}"
 tutorial:m.8,FF9F4067,Vamos ao segundo passo?|{A7 0001}Sim.|Não.|Quero repetir o primeiro passo.{A1}
 tutorial:m.9,18678B82,{AF}Batalha Real{B3}{A1}
 tutorial:m.10,2CD47E08,Acabou o tempo! Empate!{A1}
-tutorial:m.11,AA6445A5,Ele jogou a toalha. Empate!{A1}
+tutorial:m.11,AA6445A5,Alguém jogou a toalha. Empate!{A1}
 tutorial:m.12,DBAD7A2B,Vitória de {A8 0001}!{A1}
 tutorial:m.13,279864A3,A partida termina empatada!{A1}
 tutorial:m.14,377CFD47,{A8 0002} está no chão!|Pode ser o fim!{A1}
@@ -8734,7 +8733,7 @@ tutorial:m.76,3202ABC4,"Vou falar da {D2}fusão de magias{B3}.|Ao fundir duas ma
 tutorial:m.77,952FB61D,"Ponha Fogo e Gelo lado                                  |a lado na {D2}lista de|comandos{B3} e depois|escolha ""{D2}Fundir{B3}"".||||{C4}Feito isso, você|pode lançar a|magia Gravidade.{A1}"
 tutorial:m.78,3048E3FF,"Lance a nova magia como qualquer outra.|Escolha Gravidade com os Botões {EF} e {F0},|depois segure o Botão {F2} e espere|o {D2}anel de mira{B3} aparecer.{C4}Por fim, escolha o alvo com {E8}|e solte o Botão {F2}!{A1}"
 tutorial:m.79,A862F44D,"Até oito pessoas podem viajar juntas|numa {D2}caravana{B3}, mas só quatro|podem entrar nas masmorras|de cada vez.{A1}"
-tutorial:m.80,DABA7384,"Antes de sair, não se esqueça de {D2}salvar{B3}|o jogo. Com o jogo salvo, dá para|voltar ao ponto em que parou|escolhendo ""Carregar Jogo"".{A1}"
+tutorial:m.80,DABA7384,"Antes de sair, não se esqueça de {D2}salvar{B3}|o jogo. Com o jogo salvo, dá para|voltar ao ponto em que parou|escolhendo ""Load Game"".{A1}"
 tutorial:m.81,BCC22B56,As memórias da sua aventura ficam|no seu {D2}diário{B3}. Você pode lê-lo a|qualquer momento. Não deixe de dar|uma olhada de vez em quando.{A1}
 tutorial:m.82,E046807A,"No {D2}modo de um jogador{B3}, aperte o|Botão {ED} para abrir o menu principal.|No {D2}modo multijogador{B3}, aperte {D2}SELECT{B3}|para passar o controle ao|seu Game Boy Advance.{A1}"
 tutorial:m.83,5B7B7407,"Não dá para correr carregando|um objeto, então tente|não ficar para trás.{A1}"
@@ -8807,7 +8806,7 @@ village:m.51,FE6D5163,Não há mais|{D9 0103}.{A1}
 village:m.52,19FA9AA8,Estou criando a bezerra|que você mandou. Mal|posso esperar para|vê-la crescida.{A1}
 village:m.53,93AE5086,A bezerra cresce tão|depressa. Tomara que dê|bastante {D7 0103}!{A1}
 village:m.54,7FA22DDC,"Quer levar {D9 0103}|com você?|{A7 0001}Claro.|Não, tudo bem.{A1}"
-village:m.55,790B9066,"Conseguimos|{DD 010304}|este ano!|{A7 0001}Vou levar.|Obrigado, não precisa.{A1}"
+village:m.55,790B9066,"Conseguimos|{DD 010304}|este ano!|{A7 0001}Vou levar.|Obrigad{E4}o{E6}a{E7}, não precisa.{A1}"
 village:m.56,3AE6F140,"Infelizmente, não|temos mais {D7 0103}.{A1}"
 village:m.57,9650BE54,"Oi, {A8 0201}. Boa|sorte por aí. Tchau!{A1}"
 village:m.58,739027E9,"Ah, é você.{A1}"
@@ -8821,7 +8820,7 @@ village:m.65,8D6B356C,"Ah, {A8 0201}.|Que bom ver|você em casa.{A1}"
 village:m.66,0D7A1EAC,Me deixe em paz.{A1}
 village:m.67,F3D490C4,"Você parece bem. Que|alívio! Cuide-se por aí,|está bem?{A1}"
 village:m.68,20D5B405,"Desculpe, não temos|mais {D7 0103}.{A1}"
-village:m.69,D0DA3379,"Eu assei {D7 0103}.|Quer um pouco?|{A7 0001}Claro.|Não, obrigado.{A1}"
+village:m.69,D0DA3379,"Eu assei {D7 0103}.|Quer um pouco?|{A7 0001}Claro.|Não, obrigad{E4}o{E6}a{E7}.{A1}"
 village:m.70,5F35E739,"Que bom ter você|de volta, {A8 0201}!{A1}"
 village:m.71,6CE596A9,Vá embora.{A1}
 village:m.72,E9147273,Você voltou! Mal posso|esperar para ouvir as|suas aventuras!{A1}
@@ -8844,7 +8843,7 @@ village:m.88,97554DA2,Que bom que voltou!|Está se dando bem com|todo mundo lá 
 village:m.89,97554DA2,Que bom que voltou!|Está se dando bem com|todo mundo lá fora?{A1}
 village:m.90,707502DF,Quer brincar com|magicita?{A1}
 village:m.91,CD0DD977,"Ei, como vão as viagens|com {A8 0202}?{C4}Quer que eu forje uma|arma ou uma armadura|para você?{A1}"
-village:m.92,56D64D55,"Ei, obrigado por ajudar|{A8 0202}. Posso|fazer um acessório para|você ou algo assim?{A1}"
+village:m.92,56D64D55,"Ei, agradeço por ajudar|{A8 0202}. Posso|fazer um acessório para|você ou algo assim?{A1}"
 village:m.93,3CD76FC3,"Ora, você viaja com|{A8 0202}, não é?|Venha dar uma olhada no|nosso estoque!{A1}"
 village:m.94,2005E890,Tomara que {A8 0202}|possa vir logo dar uma|mão na lavoura.{A1}
 village:m.95,B00043FF,Ando me lembrando|da infância de|{A8 0202}.{C4}Você e {A8 0202}|se divertiam tanto|montando nas vacas.{A1}
@@ -8899,7 +8898,7 @@ village:m.143,678878DD,{D5 005A}{D3 FE}Mostrar qual família?|{A7 0008}cv0 {A8 0
 village:m.144,C0A89216,{D5 005A}{D3 FE}Controlar quem?|{A7 0008}cv0 {A8 0201}|cv1 {A8 0202}|cv2 {A8 0203}|cv3 {A8 0204}|cv4 {A8 0205}|cv5 {A8 0206}|cv6 {A8 0207}|cv7 {A8 0208}|Voltar{A1}
 village:m.145,6226B229,{D5 005A}{D3 FE}{B5}N. {D0 01}{B3}: {A8 0201} ({D0 0B})|{CC 0202} {CC 020A} {CC 0203}|Pai: {CB 0204}|Mãe: {CB 0205}|Irmão mais velho: {CB 0206}|Irmã mais velha: {CB 0207}|Irmão mais novo: {CB 0208}|Irmã mais nova: {CB 0209}{A1}
 village:m.146,2231E0B3,{D5 0050}{D3 FE}Árvore:|Pode dar: {D9 0101}|Crescimento: {D0 02}/3|Produção: {D0 03}/{D0 04}|Campo:|Pode dar: {D9 010A}|Crescimento: {D0 0B}/3|Produção: {D0 0C}/{D0 0D}|Gado:|Crescimento: {D0 05}/3|Produção: {D0 06}/{D0 07}|Pão:|Produção: {D0 08}/{D0 09}{A1}
-village:m.147,133EDCC4,"Quer saber os elementos|das correntes de|miasma?|{A7 0001}Sim, conte.|Não, obrigado.{A1}"
+village:m.147,133EDCC4,"Quer saber os elementos|das correntes de|miasma?|{A7 0001}Sim, conte.|Não, obrigad{E4}o{E6}a{E7}.{A1}"
 village:m.148,565AA5D1,"Escute, {A8 0201}! Ouvi|dizer que o marinheiro|{AA 050004}{CB 0205} voltou.{C4}Acho que ele atravessa|você pelo {AA 060015}{CC 0206}...|por um preço.{A1}"
 village:m.149,18BF6616,"Escute, {A8 0201}! Ouvi|dizer que o marinheiro|{AA 050004}{CB 0205} reformou o|barco!{C4}Quem sabe agora ele leve|você a lugares distantes|com que só sonhava.{A1}"
 village:m.150,C8263441,"Ai, ai. Parece que o|{AA 060015}{CC 0206} secou.{C4}Talvez alguém em|{AA 070012}{CC 0207} possa dizer|o que houve com a|nascente do rio.{A1}"
@@ -8914,7 +8913,7 @@ village:m.158,8CD2F45A,"Ai, não! Esqueci de|fazer as compras!{A1}"
 village:m.159,29A6BF8F,"Ah, o que era mesmo?|Não consigo lembrar!{A1}"
 village:m.160,708139B0,"Eu ia assar um pão, e|depois... Hã, o que é|que eu ia fazer com ele?{A1}"
 village:m.161,5D6A1087,Hã? Que estranho...{A1}
-village:m.163,C6393A3D,Sua companhia de viagem|está fazendo compras.|Que tal ir junto?{A1}
+village:m.163,C6393A3D,Alguém do seu grupo|está fazendo compras.|Que tal ir junto?{A1}
 water:m.1,F7F48DA6,"{B6}Correio Moogle às ordens, kupo!{A3 64}{C9}"
 water:m.2,1AD1100F,"{B6}Aqui está, kupo!{A3 50}{C9}"
 water:m.3,833F88C3,"{B6}Quer responder, kupo?{A3 50}{C9}"
@@ -8999,7 +8998,7 @@ weapon:m.61,0531555A,"Espere aí, kupo!{A1}"
 weapon:m.62,2632BB95,Quer me ouvir dizer kupo? Kupo!{A1}
 weapon:m.63,0D570D37,"Agora não posso,|kupo!{A1}"
 weapon:m.64,B23700FC,Ultimamente vejo sempre|uma Selkie estranha por|aqui. Quem será ela?{A1}
-weapon:m.65,D542F1D3,Tenho ouvido falar de|um viajante solitário.|Que tipo de gente viaja|por conta própria?{A1}
+weapon:m.65,D542F1D3,"Tenho ouvido falar de|um viajante solitário.|Que tipo de gente viaja|assim, sem ninguém?{A1}"
 weapon:m.66,E71464E2,Ficou sabendo? Uma|caravana foi atacada na|estrada. Espero que nada|aconteça com você.{A1}
 weapon:m.67,894D161D,Vai ver foi o|{CB 0201} que|atacou a caravana!|Cruzou com ele por aí?{A1}
 weapon:m.68,68003E4D,Ninguém mais fala do|{CB 0201}. Faz|séculos que não ouço|nada sobre ele.{A1}
@@ -9009,14 +9008,14 @@ weapon:m.71,E92BAE60,Um freguês contou|que as pessoas andam|esquecendo tudo|ult
 weapon:m.72,F1C1C68C,Um freguês falou de|um homem que viaja|para ser o maior dos|guerreiros. Incrível!{A1}
 weapon:m.73,CC5782A0,Um freguês disse que|o homem que atacou a|caravana e o guerreiro|viajante são o mesmo!{A1}
 weapon:m.74,9CE918B7,Um freguês me disse que|quem atacou a caravana|foi um Lilty vestido de|armadura!{A1}
-weapon:m.75,E4ECF03D,Meus fregueses|estranham as estradas|tão seguras! Que fim|levou aquele cavaleiro?{A1}
+weapon:m.75,E4ECF03D,Meus fregueses se|admiram das estradas|tão seguras! Que fim|levou aquele cavaleiro?{A1}
 weapon:m.76,A447C768,Um freguês comentou que|o homem de armadura|sumiu. Que fim terá|levado...{A1}
 weapon:m.77,E618467C,"Um freguês meu disse que|aquele homem morreu.|Sabe, aquele homem que,|hã... Bah, esqueci.{A1}"
 weapon:m.78,5CC04D9D,"Vejo que você traz uma|carta antiga aí, hein?|Será que gosta de|estudar?{A1}"
 weapon:m.79,7066A786,"Faria a gentileza de me|mostrar essa carta?|{A7 0101}Claro.|Desculpe, não.{A1}"
 weapon:m.80,6ED163C7,"Ora, eu não acredito!{A1}"
 weapon:m.81,458FC0A3,Bah! Os jovens|de hoje são tão|egoístas!{A1}
-weapon:m.82,38B96B58,"Um dia o vovô saiu|correndo por aí, e|nunca mais o vimos.{A1}"
+weapon:m.82,38B96B58,"Um dia o vovô foi|embora sem avisar, e|nunca mais o vimos.{A1}"
 world:m.0,6FA4B036,{C6 05}Ano {D0 00}|||||||||||                                                               |{D5 005A}{D3 FF}{A6}Página {D0 09}{A1}
 world:m.1,C12F48F4,{C6 05}Ano ???|||||||||||                                                               |{D5 005A}{D3 FF}{A6}Página {D0 09}{A1}
 world:m.2,12CD0E75,"{C6 05}Enfim chegou a manhã da {E3}minha{E6}nossa{E7} partida.|Tentei me preparar para a viagem.||Havia um campo à beira da estrada, e|{E3}resolvi{E6}resolvemos{E7} acampar ali até o nascer do sol.|Amanhã {E3}parto{E6}partimos{E7} em busca de mirra.{A1}"
@@ -9027,8 +9026,8 @@ world:m.6,B197775F,"{C6 05}{E3}Derrotei{E6}Derrotamos{E7} {DC 0001} em|{CC 0002}
 world:m.7,40C24C32,"{C6 05}{E3}Derrotei{E6}Derrotamos{E7} {DC 0001} em|{CC 0002} e enfim {E3}recolhi{E6}recolhemos{E7} uma gota|de mirra.||O ataque foi implacável, e {E3}escapei{E6}escapamos{E7}|por um triz. Foi um duro aviso dos|perigos da {E3}minha{E6}nossa{E7} jornada.||Agora {E3}preciso{E6}precisamos{E7} descansar, pois|amanhã a busca continua.{A1}"
 world:m.8,24CE4D00,"{C6 05}Em {CC 0002}, {E3}derrotei{E6}derrotamos{E7}|{DC 0001} e {E3}recolhi{E6}recolhemos{E7} uma gota|de mirra.||Foi uma luta feroz, até a morte, com um gosto|amargo de sangue. Nunca mais quero isso.||A dor não me deixa dormir. Mesmo|assim, choro de alegria, pois ela prova|que ainda vivo.{A1}"
 world:m.9,2FCD54FC,"{C6 05}Olhando para trás, rio tanto que minhas|costelas doem. Não de rir, mas da surra|absurda que {E3}levei{E6}levamos{E7} em {CC 0002}!||Contra {DC 0001}, tudo deu errado, mas|até isso parece engraçado agora.||Estamos vivos! Ainda estamos aqui! Viva!{A1}"
-world:m.10,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.11,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
+world:m.10,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.11,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
 world:m.12,688DF5D9,"{C6 05}{E3}Naveguei{E6}Navegamos{E7} para longe pela primeira vez.||Quanto mais a viagem {E3}me{E6}nos{E7} afasta de casa,|mais os {E3}meus{E6}nossos{E7} horizontes se abrem.|Eu sinto isso.||Nunca imaginei que navegar fosse tão bom.|Depois de um tempo, {E3}avistei{E6}avistamos{E7} terra.||Será que aquele é o Monte Kilanda?{A1}"
 world:m.13,130B9ECB,"{C6 05}Uma rainha deve guiar o seu povo. Não pode|dar as costas ao seu dever.||Para falar a verdade, às vezes eu quis deixar|a caravana. Sentia que não precisavam|mesmo de mim. Mas concluí que queria ficar.|Não sei bem por quê. Acho que é não saber|que me mantém aqui.{A1}"
 world:m.14,F309ECD0,"{C6 05}Eles se amam, eles brigam. São|dois corações unidos por toda|a eternidade.||Nada pode separá-los.{A1}"
@@ -9040,7 +9039,7 @@ world:m.19,47B331D4,"{C6 05}Os Campos de Fum.||Dizem que os Clavats trabalham se
 world:m.20,B5FF4373,"{C6 05}Esta é a aldeia dos Selkies. No começo,|{E3}senti{E6}sentimos{E7} um pouco de medo.||Ainda hoje {E3}me arrepio{E6}nos arrepiamos{E7} ao lembrar|o velho cais e o vento cortante.||Também me arrepiei ao ver que alguém|tinha levado a minha carteira. Nunca|mais quero voltar aqui.{A1}"
 world:m.21,3F3C44CD,"{C6 05}Mag Mell, aldeia lendária.||Ou melhor, uma aldeia que tenta|sumir das lendas.||Será que o tempo parou aqui?||O ar é sufocante.||Sopra um vento estranho.{A1}"
 world:m.22,28204513,"{C6 05}{E3}Visitei{E6}Visitamos{E7} um ninho de Moogle pela|primeira vez.||O Moogle {E3}me{E6}nos{E7} recebeu em casa com alegria.|Na hora de partir, achei que ele parecia|meio triste. {E3}Fiz{E6}Fizemos{E7} um carinho no|pompom da cabeça dele e {E3}dei{E6}demos{E7} adeus.||Será que todo Moogle vive com tanto|conforto?{A1}"
-world:m.23,4D10CFE0,"{C6 05}{E3}Serpenteei{E6}Serpenteamos{E7} pelas colinas bem verdes e|{E3}segui{E6}seguimos{E7} a trilha até o rio Belle.||A tensão parecia ir embora com a correnteza|serena do rio. Seguindo em frente, {E3}derrotei{E6}derrotamos{E7}|muitos goblins. Logo {E3}vi{E6}vimos{E7} um arco-íris|sobre uma grande cachoeira.||Quem diria que {E3}eu lutaria{E6}lutaríamos{E7} contra|{DC 0001} no meio de tanta beleza!{A1}"
+world:m.23,4D10CFE0,"{C6 05}{E3}Fui{E6}Fomos{E7} contornando as colinas bem verdes e|{E3}segui{E6}seguimos{E7} a trilha até o rio Belle.||A tensão parecia ir embora com a correnteza|serena do rio. Seguindo em frente, {E3}derrotei{E6}derrotamos{E7}|muitos goblins. Logo {E3}vi{E6}vimos{E7} um arco-íris|sobre uma grande cachoeira.||Quem diria que {E3}eu lutaria{E6}lutaríamos{E7} contra|{DC 0001} no meio de tanta beleza!{A1}"
 world:m.24,9354A7B8,"{C6 05}A {CC 0002} é uma relíquia do tempo em|que os Lilties reinavam. Hoje, os orcs mandam|ali.||Mina adentro, {E3}levei{E6}levamos{E7} sustos com a própria|sombra, lançada nas paredes pelas lamparinas|trêmulas.||No fundo, {DC 0001} {E3}me{E6}nos{E7} esperava.|Vencida a luta, {E3}recolhi{E6}recolhemos{E7} uma gota de mirra.{A1}"
 world:m.25,1C1163F9,"{C6 05}Hoje {E3}visitei{E6}visitamos{E7} {CC 0002}. Andando por|tábuas sem fim, {E3}comecei{E6}começamos{E7} a entender o|que os Selkies devem ter sentido.||{E1 02}{DC 0001} {E3}me{E6}nos{E7} esperava no fim. Os|Selkies devem ter lutado com essa criatura|ao buscar um novo lar.||A árvore de mirra pendia tristonha, como se|marcasse onde jazem os sonhos dos Selkies.{A1}"
 world:m.26,CFB4A146,"{C6 05}Aqui {E3}estou{E6}estamos{E7}, no {CC 0002}. Um mar de|areia se estende por todos os lados.|Tesouro enterrado? {E3}Temi{E6}Tememos{E7} não achar|nem uma árvore de mirra nesta desolação.||O tesouro lendário teve que|esperar. {E3}Lutei{E6}Lutamos{E7} contra {DC 0001} e|{E3}recolhi{E6}recolhemos{E7} uma gota de mirra.||Nossa, como {E3}estou{E6}estamos{E7} longe de casa!{A1}"
@@ -9058,17 +9057,17 @@ world:m.37,DCE9BFFE,"{C6 05}{E3}Derrotei{E6}Derrotamos{E7} {DC 0001} em|{CC 0002
 world:m.38,A8FF9654,"{C6 05}{E3}Derrotei{E6}Derrotamos{E7} {DC 0001} em|{CC 0002} e enfim {E3}recolhi{E6}recolhemos{E7} uma gota|de mirra.||Agora já {E3}estou{E6}estamos{E7} a salvo na estrada,|mas, ao chegar à árvore de mirra, eu mal|parava em pé, que dirá andar.||Acho que vou dormir, pois amanhã|é outro dia.{A1}"
 world:m.39,FA1F1CD1,"{C6 05}De algum modo, {E3}derrotei{E6}derrotamos{E7} {DC 0001}|em {CC 0002} e enfim {E3}recolhi{E6}recolhemos{E7} uma|gota de mirra.||Senti a vida se esvair de mim, gota a gota.|A morte chegava cada vez mais perto.||Sobreviver àquela batalha me fez entender|de outro jeito o que significa viver. É claro|que nunca vou me livrar destas cicatrizes.{A1}"
 world:m.40,95EC258F,"{C6 05}Não acredito. {E3}Sobrevivi{E6}Sobrevivemos{E7}!||Foi como um sonho, mas a dor das|feridas me lembra como foi real.|Com certeza nunca {E3}vou{E6}vamos{E7} esquecer|a visita a {CC 0002} e a luta contra um|inimigo terrível: {D8 0001}.{A1}"
-world:m.41,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.42,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.43,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.44,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.45,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.46,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.47,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.48,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.49,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.50,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
-world:m.51,AB49E855,{E3}Presenciei{E6}Presenciamos{E7} o acontecimento.{A1}
+world:m.41,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.42,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.43,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.44,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.45,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.46,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.47,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.48,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.49,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.50,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
+world:m.51,AB49E855,{E3}Testemunhei{E6}Testemunhamos{E7} tudo.{A1}
 world:m.52,70777ABB,"{C6 05}Depois de comer, {E3}eu me preparava{E6}nós nos preparávamos{E7}|para partir quando, de repente, uns Lilties|passaram correndo atrás de um monstro.||Deviam ser do Passo de Marr.||Aquela aldeia é lar de ferreiros há muito|tempo, então deviam estar recolhendo|materiais.{A1}"
 world:m.53,A78AF920,"Não usado. Se aparecer, é|um erro.{A1}"
 world:m.54,AF81FA52,"{C6 05}Hoje de manhã {E3}encontrei{E6}encontramos{E7} a caravana|do Passo de Marr.||Eles vivem caçando monstros e, às vezes,|pegam algum. Hoje dividiram um pouco|da caça {E3}comigo{E6}conosco{E7}.||Sei que não dá para se preocupar com|todas as aldeias, mas como será que vai a|busca deles por mirra?{A1}"
@@ -9088,7 +9087,7 @@ world:m.67,8F21F110,"{C6 05}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Alfitar
 world:m.68,3B1150BB,"{C6 05}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Alfitaria.||Havia uma pessoa a menos no grupo.|{E3}Temi{E6}Tememos{E7} que um monstro tivesse|pegado alguém, mas disseram que Sol|tinha se aposentado!||Parece que ele virou pai. {E3}Eu quis{E6}Nós quisemos{E7}|mandar um dinheiro para ele, mas a bolsa|andava meio vazia.{A1}"
 world:m.69,86B72D22,"{C6 05}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Alfitaria.||Havia uma pessoa a menos no grupo.|{E3}Temi{E6}Tememos{E7} que um monstro tivesse|pegado alguém, mas disseram que Sol|tinha se aposentado!||Parece que ele virou pai. Pensando bem,|me lembro de ouvir que o meu pai também|deixou a caravana quando eu nasci.{A1}"
 world:m.70,1591331B,"{C6 05}Hoje {E3}resolvi{E6}resolvemos{E7} pegar uma estrada|lateral para variar.||Para {E3}minha{E6}nossa{E7} surpresa, alguém chamou|pela caravana.||Era um grupo de Clavats de cara|bondosa. Pelas roupas, deviam ser dos|Campos de Fum.{A1}"
-world:m.71,E4584015,"{C6 05}{E3}Dividi{E6}Dividimos{E7} uma refeição com a caravana|de Fum.||Eles {E3}me{E6}nos{E7} ofereceram pão e carne fresquinhos|da fazenda. O pão era macio demais, e a|carne, tenra e deliciosa.||Mas o pão duro que a mamãe faz ainda é|um dos meus favoritos.{A1}"
+world:m.71,E4584015,"{C6 05}{E3}Dividi{E6}Dividimos{E7} uma refeição com a caravana|de Fum.||Eles {E3}me{E6}nos{E7} ofereceram pão e carne fresquinhos|da fazenda. O pão era incrivelmente macio, e|a carne, tenra e deliciosa.||Mas o pão duro que a mamãe faz ainda é|um dos meus favoritos.{A1}"
 world:m.72,B41908A8,"{C6 05}Jake, da caravana de Fum, disse algo|interessante hoje: toda planta guarda em|si o poder da mirra.||Eu nunca tinha pensado nisso, mas ele pode ter|razão. Nenhuma planta sofre com o miasma.||Pensando bem, os monstros também não.|Será que o poder da mirra existe dentro|dos monstros também?{A1}"
 world:m.73,AEF34310,"{C6 05}{E3}Acampei{E6}Acampamos{E7} com a caravana de Fum e {E3}andei{E6}andamos{E7}|um pouco com eles hoje de manhã.||O jeito gentil deles me lembrou a minha família.|Quando falei do ofício dos meus pais, me|deram uns conselhos sobre plantio.||Talvez eu mande umas sementes para casa.{A1}"
 world:m.74,B053E082,"{C6 05}Ao amanhecer, {E3}encontrei{E6}encontramos{E7} a caravana|de Fum.||Sempre que a gente se vê, a conversa vai|parar na natureza ou na lavoura.||Eles têm os pés no chão em tudo. Ouvindo|as suas histórias, não há como não sentir|que essa vida é um bom jeito de sobreviver|neste mundo cheio de miasma.{A1}"
@@ -9096,7 +9095,7 @@ world:m.75,834BC844,"{C6 05}Foi uma surpresa ver a caravana de Fum|perto da estr
 world:m.76,A649623B,"{C6 05}Foi uma surpresa ver a caravana de Fum|perto da estrada principal.||É raro eles virem tão longe, mas hoje|estavam ali vendendo o que tinham de sobra.||Quando {E3}resolvi{E6}resolvemos{E7} comprar, eles deram|mais um item de brinde.||Os Clavats são mesmo generosos!{A1}"
 world:m.77,92880BC1,"{C6 05}{E3}Encontrei{E6}Encontramos{E7} a caravana de Fum perto|da estrada principal, e eles tentaram {E3}me{E6}nos{E7}|empurrar suas mercadorias.||Sheula disse que tinham coisa demais para|levar de volta, mas o brilho nos olhos|de Jake entregava que só queriam o|{E3}meu{E6}nosso{E7} dinheiro. Nunca pensei que Clavats|fossem tão espertalhões. É claro que não|{E3}comprei{E6}compramos{E7} nada.{A1}"
 world:m.78,CE3B5DB5,"{C6 05}Foi uma surpresa ver a caravana de Fum|perto da estrada principal.||É raro eles virem tão longe, mas hoje|estavam ali vendendo o que tinham de sobra.||{E3}Eu quis{E6}Nós quisemos{E7} comprar algo, mas faltava|dinheiro, e eles não aceitaram pechinchar.|O mundo aqui fora é duro.{A1}"
-world:m.79,A75F327D,"{C6 05}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Leuda.||Aqueles dois Selkies são umas figuras.|Pareciam mais ocupados em curtir a viagem|do que em cumprir o dever. Era um jeito|leve de ver as coisas, mas me preocupou.||Comecei a entender o que Sol, de Alfitaria,|deve ter sentido {E3}por mim{E6}por nós{E7}.{A1}"
+world:m.79,A75F327D,"{C6 05}{E3}Cruzei{E6}Cruzamos{E7} com a caravana de Leuda.||Aqueles dois Selkies são umas figuras.|Pareciam mais ocupados em curtir a viagem|do que em cumprir o dever. Era um jeito|leve de ver as coisas, mas me preocupou.||Comecei a entender o que Sol, de Alfitaria,|deve ter sentido ao {E3}me{E6}nos{E7} ver.{A1}"
 world:m.80,D2D65132,"{C6 05}{E3}Vi{E6}Vimos{E7} o casal de Leuda. Os dois|Selkies são a caravana daquela|aldeia distante.||Perguntaram como ia a {E3}minha{E6}nossa{E7}|busca por mirra, mas pareciam|despreocupados demais com a deles.{A1}"
 world:m.81,976BC0EB,"{C6 05}{E3}Encontrei{E6}Encontramos{E7} o casal de Leuda.||Perguntaram como iam as coisas, como|quem não quer nada, mas, assim que|viram quanta mirra {E3}eu tinha{E6}nós tínhamos{E7}|juntado, ficaram furiosos.||{E3}Eu não queria{E6}Não queríamos{E7} confusão, então {E3}tratei{E6}tratamos{E7}|de seguir caminho.{A1}"
 world:m.82,08834AEC,"{C6 05}Num longo caminho reto, {E3}avistei{E6}avistamos{E7} mais|adiante um casal discutindo feio.||Não era outra senão a caravana de Leuda.|Embora parecessem aflitos de verdade, {E3}fui{E6}fomos{E7}|firme{E3}{E6}s{E7} e {E3}passei{E6}passamos{E7} direto.||Afinal, caravaneiro nenhum sobrevive contando|com a bondade dos outros.{A1}"
@@ -9120,7 +9119,7 @@ world:m.99,A4A9CBCF,"{C6 05}Os Bandidos Listrados {E3}me{E6}nos{E7} roubaram!||N
 world:m.100,497DD839,{C6 05}Os Bandidos Listrados {E3}me{E6}nos{E7} roubaram.||Não dá para negar que são bons|no que fazem. Levaram tudo o que|{E3}eu tinha{E6}nós tínhamos{E7} de valor.||Um dia {E3}vou{E6}vamos{E7} retribuir o favor.{A1}
 world:m.101,6C7F917D,"{C6 05}Foi espantoso conhecer um viajante que|não era de caravana alguma. Estava parado|porque seu papaopamus tinha se ferido.|{E3}Emprestei{E6}Emprestamos{E7} a ele um unguento lá de casa.|Em troca, ele mostrou seu cristal compacto,|algo que {E3}eu{E6}nós{E7} só {E3}conhecia{E6}conhecíamos{E7} de ouvir falar.|Imagine, um cristal portátil! Mas andar com|isso por aí é pedir a visita de um bando|de... Não, será que ele era...?{A1}"
 world:m.102,8BB84CDD,"{C6 05}De repente, os Bandidos Listrados apareceram|e cercaram a caravana.||Exigiram que {E3}eu deixasse{E6}deixássemos{E7} para trás tudo o|que tinha valor. Sem medo, {E3}resolvi{E6}resolvemos{E7} furar|o bloqueio a toda velocidade.||Desculpe o atropelamento, Moogle pequenino.|Algo {E3}me{E6}nos{E7} dizia que você ia sobreviver.{A1}"
-world:m.103,D37193FB,"{C6 05}No meio do caminho, {E3}ouvi{E6}ouvimos{E7} alguma coisa cair|na estrada, lá atrás.||{E3}Saí{E6}Saímos{E7} para dar uma olhada, e lá estavam de|novo os Bandidos Listrados.||Pareciam querer dizer alguma coisa, mas viraram|as costas e fugiram, chorando feito crianças.|Eles {E3}me{E6}nos{E7} pegaram outra vez, mas ficou uma|estranha sensação de vitória.{A1}"
+world:m.103,D37193FB,"{C6 05}No meio do caminho, {E3}ouvi{E6}ouvimos{E7} algo cair na|estrada, lá atrás.||{E3}Desci{E6}Descemos{E7} para dar uma olhada, e lá estavam|de novo os Bandidos Listrados.||Pareciam querer dizer alguma coisa, mas deram|meia-volta e fugiram, chorando feito crianças.|Mesmo com mais esse roubo, {E3}senti{E6}sentimos{E7} um|estranho gosto de vitória.{A1}"
 world:m.104,54B79A5A,"{C6 05}Meh Gaj, dos Bandidos Listrados, faleceu.||Morreu com coragem, sacrificando-se para|salvar Bal Dat de um monstro.||{E3}Convidei{E6}Convidamos{E7} os outros dois para vir conosco|para casa, mas Bal quis seguir em frente. Disse|que levaria consigo a memória de Meh Gaj e|continuaria a viagem que começaram juntos.|Estava decidido a dar orgulho ao velho.{A1}"
 world:m.105,DFDB5FBA,"{C6 05}Meh Gaj, dos Bandidos Listrados, faleceu.||Morreu com coragem, sacrificando-se para|salvar Bal Dat de um monstro.||Pode parecer frieza, mas fico feliz que tenha|morrido com honra. Antes isso do que ter|seu fim em um roubo malfeito.{A1}"
 world:m.106,3C53FDCD,"{C6 05}Hoje {E3}encontrei{E6}encontramos{E7} a caravana de Alfitaria. A|cidade já fervilhava com a história do Cavaleiro|Negro, mas Sol tinha mais casos para contar.||Falava com tanto entusiasmo que parecia|até admirá-lo.||É espantoso como a fama do Cavaleiro Negro|se espalhou depressa, mesmo com o miasma|isolando cada cidade.{A1}"
@@ -9135,7 +9134,7 @@ world:m.114,2760BACC,"{C6 05}Não acredito! Eu sabia que havia algo suspeito|em 
 world:m.115,AD8168B0,{C6 05}Será que sonhei? Ou vi mesmo alguma coisa nas|costas de Gurdy?||Ele disse algo bem estranho. Contou que tem|um irmão que nunca conheceu. O que será|que ele quis dizer?||   Três rochas esperam o beijo do inverno|   Uma a uma encontram o sossego eterno{A1}
 world:m.116,C28B6520,"{C6 05}Um bando de ladrões e um vigarista!||   O raio faz o cacto sofrer|   Da pousada caída, quem vai lembrar?|   Explode em chamas o cogumelo sozinho|   Três rochas esperam o beijo do inverno|   No fim uma flor há de desabrochar|   A luz sagrada seu poder vai mostrar||Talvez {E3}eu ache{E6}a gente ache{E7} um tesouro enterrado lá.{A1}"
 world:m.117,1F19D542,"{C6 05}Os Bandidos Listrados {E3}me{E6}nos{E7} cercaram e levaram|tudo o que havia de valor.||Na verdade, foi mais como se {E3}eu tivesse{E6}nós tivéssemos{E7}|dado tudo a eles. Por que {E3}fiz{E6}fizemos{E7} isso?||É melhor eu dormir um pouco.{A1}"
-world:m.118,7B4CAF37,"{C6 05}Por que alguém iria querer viajar pelo miasma?|Gurdy, o homem que quase {E3}dei{E6}demos{E7} por morto,|era um sujeito esquisito.||    O raio faz o cacto sofrer|    E tudo volta a acontecer||Não sei bem o que isso quer dizer, mas|{E3}aceitei{E6}aceitamos{E7} como pagamento pela carona até|a próxima aldeia.{A1}"
+world:m.118,7B4CAF37,"{C6 05}Por que alguém iria querer viajar pelo miasma?|Gurdy, o homem que quase {E3}deixei{E6}deixamos{E7} para|morrer, era um sujeito esquisito.||    O raio faz o cacto sofrer|    E tudo volta a acontecer||Não sei bem o que isso quer dizer, mas|{E3}aceitei{E6}aceitamos{E7} como pagamento pela carona até|a próxima aldeia.{A1}"
 world:m.119,BA57A0EE,"{C6 05}Gurdy de novo. Hoje ele discutia com uma moça|de Fum. Por que brigar com caravaneiros se não|dá para viajar sem eles?||    Da pousada caída, quem vai lembrar?|    Suas vigas tortas ninguém vai chorar||Ele leu o verso como se fosse famoso, mas|{E3}eu nunca tinha{E6}nunca tínhamos{E7} ouvido aquilo.{A1}"
 world:m.120,C28B6520,"{C6 05}Um bando de ladrões e um vigarista!||   O raio faz o cacto sofrer|   Da pousada caída, quem vai lembrar?|   Explode em chamas o cogumelo sozinho|   Três rochas esperam o beijo do inverno|   No fim uma flor há de desabrochar|   A luz sagrada seu poder vai mostrar||Talvez {E3}eu ache{E6}a gente ache{E7} um tesouro enterrado lá.{A1}"
 world:m.121,B5D74DBF,"{C6 05}Não muito longe da aldeia, alguém {E3}me{E6}nos{E7} chamou.||O homem se apresentou como Sol Racht, líder da|caravana de Alfitaria. Pelo jeito, a notícia da|{E3}minha{E6}nossa{E7} caravana já tinha chegado até eles. Foram|muito gentis, e um Moogle chamado Stiltzkin {E3}me{E6}nos{E7}|deu uma aula de combate.{A1}"
@@ -9172,14 +9171,14 @@ world:m.160,FC988A58,"{C6 05}Segundo o antigo saber yuke, os mus vêm da|Trilha 
 world:m.161,BE2F76CD,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Mu, é? Deixa eu ver... O que eles têm? Acho|que não cacei muitos. Alguns parecem de|fogo, outros de gelo, mas nenhum tem gel|gelado nem rochas de magma.""{A1}"
 world:m.162,7910F53A,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os ouriços.||Os espinhos das costas são sua principal|arma em batalha.||Apesar do corpo pequeno, lançam inimigos|pelos ares com as ondas de choque que criam|ao se jogar no chão.||Ouriços sombrios sabem lançar maldições.{A1}"
 world:m.163,89C400D5,"{C6 05}Segundo o antigo saber yuke, todos os ouriços|resistem ao fogo.||Os comuns não têm outra resistência. Já os|ouriços de pedra só sentem a magia Gravidade,|e Sagrado é a única magia que os ouriços|sombrios temem.{A1}"
-world:m.164,A26DCEB3,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Ouriços costumam ter ouro, prata e bolas de|cristal. Os de pedra preferem ferro e mitril.|Mas os ouriços sombrios têm rubis, jade e até|kits de fada! Cace esses sempre que puder!""{A1}"
+world:m.164,A26DCEB3,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Ouriços costumam ter ouro, prata e bolas de|cristal. Os de pedra preferem ferro e mitril.|Mas os ouriços sombrios têm rubis, jade e até|kits de fera! Cace esses sempre que puder!""{A1}"
 world:m.165,18327269,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os esqueletos.||Por serem ossos que se movem, muitos acham|que são mortos-vivos. Na verdade, não passam|de matéria movida por magia.||Usam vários tipos de arma e, de vez em|quando, dão um golpe poderoso. Alguns|concentram seu poder para lançar|magias ou maldições.{A1}"
 world:m.166,AB27B0F9,"{C6 05}Segundo o antigo saber yuke, esqueletos|odeiam fogo.||Se quiser tentar a fusão de magias, use gelo|para congelar as juntas deles e raio para|perturbar as forças mágicas que os animam.{A1}"
 world:m.167,1877D8E5,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Não sei por quê, mas quase todo esqueleto|carrega uma engrenagem. Será que é um osso?|Pensando bem, prefiro nem saber.""{A1}"
 world:m.168,7D23A943,{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os vermes carniceiros.||Eles atiram o corpo enorme contra os inimigos.|As antenas da cabeça são venenosas e|cobertas de fósforo.||Parece que o fósforo conduz eletricidade e|aumenta o choque de suas magias de raio.{A1}
 world:m.169,290F4408,"{C6 05}Segundo o antigo saber yuke, o raio não afeta|os vermes carniceiros. As antenas levam a|corrente para a terra e anulam o choque.||À primeira vista, gelo parece uma boa escolha,|mas só magias fundidas atravessam sua|carapaça grossa.{A1}"
 world:m.170,2E2A6EF3,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Ai, como eu odeio vermes carniceiros! Fico|com arrepios. Mas eles têm uma coisa que|não se acha em nenhuma outra criatura: a|antena de verme. Vou pedir para Lyne pegar|uma para mim.""{A1}"
-world:m.171,912E4CFA,"Hoje {E3}aprendi{E6}aprendemos{E7} sobre os homens-lagarto.||Como o nome indica, são metade homem e|metade lagarto. Sabem usar armas tão bem|quanto nós, ou até melhor!||É preciso manter a guarda ao enfrentá-los.|Alguns são ótimos em magia, e outros lançam|maldições terríveis.{A1}"
+world:m.171,912E4CFA,"Hoje {E3}aprendi{E6}aprendemos{E7} sobre os homens-lagarto.||Como o nome diz, são metade homem|e metade lagarto. Manejam armas tão|bem quanto nós, se não melhor!||É preciso ficar em guarda ao|enfrentá-los. Alguns são ótimos em magia,|e outros lançam maldições terríveis.{A1}"
 world:m.172,74D5F752,"{C6 05}O antigo saber yuke lembra que, por mais|hábeis que sejam com armas, homens-lagarto|ainda são lagartos.||Como têm sangue frio, são bem vulneráveis ao|gelo. Congelados, nem suas técnicas mais|mortais poderão ajudá-los.{A1}"
 world:m.173,7C07B584,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Homens-lagarto? Nada de especial. São tão|sem graça... Os que parecem mais fortes têm|queda por ferro e mitril, e alguns até levam|liga metálica, mas é só isso. Com tanto metal,|devem fazer as próprias armas.""{A1}"
 world:m.174,D59FCC2C,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os sapos gigantes.||Parecem rãs enormes, mas cresceram de um|jeito tão estranho que têm cauda.||Usam a língua para pegar presas e lançar|inimigos longe. Por incrível que pareça,|lançam magias de gelo. Cuidado quando|mexerem a pata direita da frente: vem aí|uma rajada gelada.{A1}"
@@ -9199,7 +9198,7 @@ world:m.187,6F324C47,"{C6 05}Segundo o antigo saber yuke, as águas-vivas|elétr
 world:m.188,B0F26639,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""As águas-vivas elétricas são lindas, né?|Adoro como elas brilham. Elas têm bolas de|trovão, lascas brilhantes, bolas de cristal, rubis|e jade. Viu só? Estão cheias de coisas bonitas|e brilhantes.""{A1}"
 world:m.189,9FF2CE21,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os espectros.||Seu núcleo é uma alma viva, presa a uma|maldade ainda maior que a dos fantasmas.||Eles tentam reforçar esses laços sugando a|vitalidade dos vivos.{A1}"
 world:m.190,F166387C,"{C6 05}Segundo o antigo saber yuke, os espectros|foram criados para algum fim sombrio.||Ao que parece, a maldade não se une a uma|alma viva de forma natural.||Venham de onde vierem, são mortos-vivos,|então é preciso lançar Sagrado antes que|sofram algum dano.{A1}"
-world:m.191,8F25209E,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Acredite se quiser, espectros deixam pó|celestial. Eles também carregam água benta. Dá|até para imaginar o que eles eram em vida. E|deixam outras coisas também.""{A1}"
+world:m.191,8F25209E,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Acredite se quiser, espectros deixam pó|celestial. Eles também carregam água benta. Fico|pensando no que eles eram em vida. E|deixam outras coisas também.""{A1}"
 world:m.192,198793D7,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os goblins.||São criaturinhas inquietas, mas têm a força de|um homem e inteligência para usar magia e|armas. Só que não têm nem um pingo de|sensibilidade ou de razão.||São espertos em batalha: muitas vezes atiram|pedras de longe, bem fora de alcance.{A1}"
 world:m.193,FD20C665,"{C6 05}Segundo o antigo saber yuke, os goblins|vieram da Trilha River Belle e hoje infestam|todos os cantos do mundo.||Resistem um pouco ao frio, mas não há|muito mais que dizer.{A1}"
 world:m.194,0990EF16,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Os goblins são uns danadinhos atrevidos e|fogem num piscar de olhos. Nunca têm|nada de especial, nem os maiores. Se bem|que uma vez eu tive sorte e achei liga|metálica e mitril.""{A1}"
@@ -9215,7 +9214,7 @@ world:m.203,DB3BE3D3,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselh
 world:m.204,449D5A6A,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre o gigas.||O enorme gigas vive na Caverna Selepation.|Dizem que ele devora suas pobres vítimas.||Seus golpes são mortais. Muito cuidado com o|gancho de direita, que deixa qualquer um|desacordado. Ele sempre respira fundo antes|de soltar seu gigassopro gelado.{A1}"
 world:m.205,9B173FB1,"{C6 05}Segundo o antigo saber yuke, o gigas|detesta fogo.||Ele resiste muito a tudo o que é frio. Nem|magias de gelo fundidas podem feri-lo.{A1}"
 world:m.206,5B958FF0,"{C6 05}Leuts, do Passo de Marr, comentou:||""Será que o gigas come gente mesmo? Vai ver|aquelas presas afiadas são para mastigar as|pessoas bem devagar. Deve doer! Ai, só de|pensar! Mas eu quero garras de gigas, então|vou arriscar e lutar com ele.""{A1}"
-world:m.207,0F510D19,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os coeurls.||Têm o corpo esguio e a barba comprida. Como|sugere esse ar de sábio, também lançam magias.||A barba é resistente e bate com força para|lançar um homem pelos ares, e seu repertório|de magias é mesmo de dar medo.{A1}"
+world:m.207,0F510D19,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre os coeurls.||Têm o corpo esguio e a barba comprida. Como|sugere esse ar de sábio, também lançam magias.||A barba é resistente e bate tão forte que|lança um homem pelos ares, e seu repertório|de magias é mesmo de dar medo.{A1}"
 world:m.208,2494CCF7,"{C6 05}Segundo o antigo saber yuke, coeurls resistem|muito à magia do tempo e do espaço.||Dizem que Lentidão, Parar e Gravidade não os|atingem, nem os efeitos de ataques encantados.||Eles ficam vulneráveis enquanto preparam|magias, então aproveite esse momento para|atacar com armas.{A1}"
 world:m.209,A1CEF2BD,"{C6 05}Leuts, do Passo de Marr, {E3}me{E6}nos{E7} aconselhou:||""Eu queria um coeurl de estimação. Eles são|tão elegantes! Costumam ter prata, rubis e,|às vezes, água benta. Mas eu caçaria um só|pelos bigodes!""{A1}"
 world:m.210,363F6C85,"{C6 05}Hoje {E3}aprendi{E6}aprendemos{E7} sobre o zu.||É chamado de rei dos céus e pode ficar do|tamanho de uma casa. Já atacou caravanas e|levou carroças inteiras!||Suas garras cruéis são do tamanho de um|homem. Batendo as asas, solta rajadas de|vento, e também ataca com projéteis mágicos.{A1}"
@@ -9297,17 +9296,17 @@ world:m.285,BF3A56D2,"{C6 05}{E3}Ouvi{E6}Ouvimos{E7} a história do tonberry, qu
 world:m.286,658206FA,"{C6 05}{E3}Ouvi{E6}Ouvimos{E7} a história da sombra, que só existe nos|antigos escritos dos Yukes.||Sinos fúnebres anunciam sua chegada. Não tocam|para agradar a essa morta-viva, mas para|chorar por sua presa condenada. Por causa dela,|os pais dizem: ""Seja bonzinho, senão a sombra|vem pegar você!""{A1}"
 world:m.287,F9C26766,"{C6 05}{E3}Ouvi{E6}Ouvimos{E7} a história do cavaleiro da morte, que só|existe nos antigos escritos dos Yukes.||Eles descrevem esse missionário da morte como|um gigante de armadura feita de ossos. Em cada|mão, ele leva uma arma enorme.||Dizem que chamas rubras tremulam pelas|frestas da armadura.{A1}"
 world:m.288,A89F26AC,"{C6 05}{E3}Ouvi{E6}Ouvimos{E7} a história da esfera, que só existe nos|antigos escritos dos Yukes.||Esse ser redondo flutua pelo ar. Quando|concentra seus poderes mágicos, transforma a|superfície do corpo num espelho. Quem vê nele o|próprio reflexo encontra a morte.{A1}"
-world:m.303,7EB95B66,"{C6 05}Com a primeira viagem já para trás, a {E3}minha{E6}nossa{E7}|caravana enfim voltou para casa.||Antes de partir, {E3}eu só conhecia{E6}nós só conhecíamos{E7}|histórias sobre o mundo lá fora. Na estrada,|{E3}encontrei{E6}encontramos{E7} emoção, surpresa e um pouco|de dificuldade. Quando fecho os olhos, lembro|vivamente de cada aventura em busca da mirra.||Hoje à noite é o festival. É hora de festejar!{A1}"
-world:m.304,36F1D9A6,"{C6 05}Assim termina o segundo ano da {E3}minha{E6}nossa{E7} caravana.||O miasma atrapalhou {E3}meus{E6}nossos{E7} passos, e monstros|atacaram pelas costas. Mas sempre {E3}vou{E6}vamos{E7} lembrar|com carinho dos sorrisos calorosos em cada|aldeia, e era sempre uma alegria encontrar outras|caravanas na longa e solitária estrada.||Espero revê-las no ano que vem.{A1}"
-world:m.305,E4E076D4,"{C6 05}O {E3}meu{E6}nosso{E7} terceiro ano com a caravana termina.||Com as novas memórias, as do ano passado|começaram a se apagar. Em um conto de fadas,|as que perdem o brilho são devoradas por|um demônio. O que acontece com as que são|esquecidas de vez...||Acho que se apegar ao passado pode trazer|tristeza na hora de encarar o futuro.{A1}"
-world:m.306,0E62E0C3,"{C6 05}O {E3}meu{E6}nosso{E7} quarto ano com a caravana acabou.||Tantas memórias das primeiras aventuras se|apagaram, da alegria dos encontros ao acaso à|tensão das primeiras batalhas. Seria uma pena se|juntar mirra virasse a única coisa que {E3}me{E6}nos{E7} move.||Mas não {E3}posso{E6}podemos{E7} olhar só para o passado. A busca|pela mirra é esperança para o futuro.{A1}"
-world:m.307,61D0F0B4,"{C6 05}Passaram-se cinco anos desde a {E3}minha{E6}nossa{E7}|primeira partida.||Houve um homem que perdeu a memória e passava|os dias perseguindo uma espécie de luz. Como|alguém consegue viver sem memória? Talvez ele|persiga a luz porque não lhe restou mais nada.||Se ainda tivesse suas memórias, com certeza teria|escolhido outro caminho.{A1}"
-world:m.308,5C07CE7D,"{C6 05}Hoje foi o fim do {E3}meu{E6}nosso{E7} sexto ano.||Mais tarde, {E3}eu soube{E6}nós soubemos{E7} mais sobre o garoto que|matou o Cavaleiro Negro. Parece que o pai dele foi|embora antes mesmo de ele nascer.||Será que o garoto só queria algum tipo de ligação|com o pai? Ao vingar sua morte, criaria um laço|inquebrável com um homem que nunca teve a|chance de conhecer.{A1}"
-world:m.309,4E68BD7F,"{C6 05}Hoje à noite {E3}celebro{E6}celebramos{E7} o fim do {E3}meu{E6}nosso{E7}|sétimo ano.||""Em eras passadas não havia miasma, e o mundo|inteiro era um paraíso. Uma princesa tirava luz das|memórias e, com elas, fazia o cristal brilhar.""||O nosso mundo já foi esse paraíso. Como|pudemos esquecer de sonhar com um mundo|sem miasma?{A1}"
-world:m.310,E99218D7,"{C6 05}O {E3}meu{E6}nosso{E7} oitavo ano chega ao fim.||""Um dia, uma estrela caiu do céu. As memórias|perderam o brilho, e o cristal se apagou. Da|escuridão, logo surgiu um grande mal.""||O resto pode ser ouvido em Shella, mas isto não|é historinha de criança. O meteoro foi tão real|quanto os monstros e o miasma.{A1}"
-world:m.311,87114B59,"{C6 05}Cai o pano sobre o {E3}meu{E6}nosso{E7} nono ano.||""O demônio acordou faminto e começou a engolir|as sombras. Monstros brotaram em seu rastro.""||A história é cheia de opostos, como a estrela|e a escuridão, a princesa e o demônio, o brilho|do cristal e os monstros. E por trás de todos|estão as memórias. {E3}Acho{E6}Achamos{E7} que ela tenta dizer|algo importante.{A1}"
-world:m.312,035A4470,"{C6 05}O {E3}meu{E6}nosso{E7} décimo ano com a caravana acabou.||""Depois que os monstros escureceram nossas|memórias, o demônio as devorou. Da escuridão,|nasceram monstros outra vez.""||Como era o resto da história? Havia alguma coisa|sobre uma princesa, mas não {E3}consigo{E6}conseguimos{E7} lembrar|como termina.{A1}"
-world:m.313,45335AA6,"{C6 05}Mais um ano com a caravana chega ao fim.||Em todo festival da mirra, o {E3}meu{E6}nosso{E7} ancião conta|a história da primeira partida da caravana. Nem|{E3}eu lembro{E6}nós lembramos{E7} de tudo sem espiar o diário.|Mas tanto a alegria de ver a caravana partir|quanto a tristeza de ter que {E3}me{E6}nos{E7} mandar|de volta ao perigo são emoções que ele não|consegue esquecer.{A1}"
+world:m.303,7EB95B66,"{C6 05}Terminada a primeira viagem, {E3}minha{E6}nossa{E7}|caravana enfim voltou para casa.||Antes de partir, {E3}eu só conhecia{E6}só conhecíamos{E7} histórias do|mundo lá fora. Nele, {E3}encontrei{E6}encontramos{E7} emoção,|surpresa e alguns apertos. Sempre que|fecho os olhos, lembro bem das aventuras|em busca da mirra.||Hoje à noite é o festival. É hora de festejar!{A1}"
+world:m.304,36F1D9A6,"{C6 05}Assim termina o segundo ano da {E3}minha{E6}nossa{E7} caravana.||O miasma atrasou {E3}meus{E6}nossos{E7} passos, e monstros|atacaram pelas costas. Mesmo assim, sempre|{E3}lembrarei{E6}lembraremos{E7} com carinho dos sorrisos que|{E3}recebi{E6}recebemos{E7} nas aldeias, e era uma alegria encontrar|outras caravanas na longa e solitária estrada.||Tomara que {E3}eu veja{E6}a gente veja{E7} todos no ano que vem.{A1}"
+world:m.305,E4E076D4,"{C6 05}{E3}Meu{E6}Nosso{E7} terceiro ano na caravana chega ao fim.||Enquanto novas memórias nasciam, as do ano|passado começaram a sumir. Num conto de fadas,|um terrível demônio come as memórias que se|apagam. O que será que acontece com elas quando|são esquecidas de vez...||Acho que guardar o passado com carinho pode|trazer tristeza na hora de encarar o futuro.{A1}"
+world:m.306,0E62E0C3,"{C6 05}{E3}Meu{E6}Nosso{E7} quarto ano na caravana acabou.||Tantas memórias já se apagaram, da alegria dos|encontros ao suspense das primeiras batalhas.|Seria uma pena se juntar mirra fosse a única coisa|a {E3}me{E6}nos{E7} mover.||Mas não {E3}posso{E6}podemos{E7} olhar só para o passado.|Buscar mirra é ter esperança no futuro.{A1}"
+world:m.307,61D0F0B4,"{C6 05}Já se passaram cinco anos desde a {E3}minha{E6}nossa{E7} partida.||Houve um homem que perdeu a memória e passava|os dias atrás de uma luz. Como alguém consegue|viver sem lembrança alguma? Talvez ele cace a luz|porque, sem memória, não lhe resta mais nada.||Se ainda se lembrasse, com certeza teria escolhido|outro caminho.{A1}"
+world:m.308,5C07CE7D,"{C6 05}Hoje acabou o {E3}meu{E6}nosso{E7} sexto ano.||Depois, {E3}ouvi{E6}ouvimos{E7} mais sobre o menino que matou|o Cavaleiro Negro. Parece que o pai partiu|antes de ele nascer.||Será que o menino só queria algum laço com o|pai? Ao vingar sua morte, criaria um vínculo|inquebrável com um homem que nunca teve a|chance de conhecer.{A1}"
+world:m.309,4E68BD7F,"{C6 05}Esta noite {E3}festejo{E6}festejamos{E7} o fim do {E3}meu{E6}nosso{E7} sétimo ano.||""Em eras passadas não havia miasma, e o mundo|todo era um paraíso. Uma princesa tirava luz das|memórias e, com elas, fazia o cristal brilhar.""||Nosso mundo já foi esse paraíso. Como fomos|esquecer de sonhar com um mundo sem miasma?{A1}"
+world:m.310,E99218D7,"{C6 05}{E3}Meu{E6}Nosso{E7} oitavo ano chega ao fim.||""Um dia, uma estrela caiu dos céus. As memórias|perderam o brilho, e o cristal se apagou. Da|escuridão, logo surgiu um grande mal.""||O resto se pode ouvir em Shella, mas isto não é|historinha de criança. O meteoro foi tão real|quanto os monstros e o miasma.{A1}"
+world:m.311,87114B59,"{C6 05}Cai o pano sobre o {E3}meu{E6}nosso{E7} nono ano.||""O demônio acordou faminto e pôs-se a engolir as|sombras. Por onde passava, brotavam monstros.""||A história é cheia de opostos: a estrela e a|escuridão, a princesa e o demônio, o brilho do|cristal e os monstros. E por trás de tudo|estão as memórias. {E3}Acho{E6}Achamos{E7} que ela tenta|dizer algo importante.{A1}"
+world:m.312,035A4470,"{C6 05}{E3}Meu{E6}Nosso{E7} décimo ano na caravana acabou.||""Depois que os monstros enegreceram nossas|memórias, o demônio as devorou. Da escuridão,|nasceram novos monstros.""||Como era o resto da história? Tinha alguma coisa|sobre uma princesa, mas não {E3}consigo{E6}conseguimos{E7} lembrar|como termina.{A1}"
+world:m.313,45335AA6,"{C6 05}Mais um ano com a caravana chega ao fim.||Em todo festival da mirra, o ancião conta a|história da {E3}minha{E6}nossa{E7} primeira partida. Nem|{E3}eu lembro{E6}nós lembramos{E7} de tudo sem espiar o diário. Mas a|alegria de ver a caravana partir e a tristeza de|ter que {E3}me{E6}nos{E7} mandar de volta ao perigo são|emoções que ele não consegue esquecer.{A1}"
 world:m.315,564D5EB2,E agora?|{A7 0303}Mudar o elemento para {B1}água{B3}.|Mudar o elemento para {B0}vento{B3}.|Entrar: {AA 010000}{CC 0001}.|Nada.{A1}
 world:m.316,729BAA24,E agora?|{A7 0303}Mudar o elemento para {AE}fogo{B3}.|Mudar o elemento para {B2}terra{B3}.|Entrar: {AA 010001}{CC 0001}.|Nada.{A1}
 world:m.317,BEDB3F26,E agora?|{A7 0303}Mudar o elemento para {B0}vento{B3}.|Mudar o elemento para {B2}terra{B3}.|Entrar: {AA 010004}{CC 0001}.|Nada.{A1}

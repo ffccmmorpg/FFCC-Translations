@@ -145,7 +145,7 @@ You are the host now.,Agora você lidera a caravana.
 The caravan moves on...,A caravana segue viagem...
 No players here,Ninguém aqui
 1 player here,1 jogador aqui
-Your friends are on the world map.,Seus amigos estão no mapa-múndi.
+Your friends are on the world map.,Seus amigos estão no mapa do mundo.
 "The host has saved. Your character is saved, too.",O líder salvou. Seu personagem também está salvo.
 Your character could not be saved to this PC!,Não foi possível salvar seu personagem no PC!
 The caravan's progress could not be saved to this PC!,Não foi possível salvar o progresso da caravana no PC!
@@ -232,10 +232,10 @@ Cross,Xis
 Circle,Círculo
 Square,Quadrado
 Triangle,Triângulo
-Cross up,Cruz cima
-Cross down,Cruz baixo
-Cross left,Cruz esq.
-Cross right,Cruz dir.
+Cross up,D-pad cima
+Cross down,D-pad baixo
+Cross left,D-pad esq.
+Cross right,D-pad dir.
 Up,Cima
 Down,Baixo
 Left,Esquerda
@@ -252,14 +252,14 @@ Right Alt,Alt dir.
 "Player {}   {}, Tailor's family   Plays already","Jogador {}   {}, família de alfaiate   Já está jogando"
 "Player {}   {}, Farmer's family   {}: Travel   {}: Back","Jogador {}   {}, família de agricultor   {}: Viajar   {}: Voltar"
 "Player {}   {}, Farmer's family   Plays already","Jogador {}   {}, família de agricultor   Já está jogando"
-"Player {}   {}, Rancher's family   {}: Travel   {}: Back","Jogador {}   {}, família de pecuarista   {}: Viajar   {}: Voltar"
-"Player {}   {}, Rancher's family   Plays already","Jogador {}   {}, família de pecuarista   Já está jogando"
+"Player {}   {}, Rancher's family   {}: Travel   {}: Back","Jogador {}   {}, família de fazendeiro   {}: Viajar   {}: Voltar"
+"Player {}   {}, Rancher's family   Plays already","Jogador {}   {}, família de fazendeiro   Já está jogando"
 "Player {}   {}, Miller's family   {}: Travel   {}: Back","Jogador {}   {}, família de moleiro   {}: Viajar   {}: Voltar"
 "Player {}   {}, Miller's family   Plays already","Jogador {}   {}, família de moleiro   Já está jogando"
 "Player {}   {}, Fisherman's family   {}: Travel   {}: Back","Jogador {}   {}, família de pescador   {}: Viajar   {}: Voltar"
 "Player {}   {}, Fisherman's family   Plays already","Jogador {}   {}, família de pescador   Já está jogando"
-"Player {}   {}, Merchant's family   {}: Travel   {}: Back","Jogador {}   {}, família de mercador   {}: Viajar   {}: Voltar"
-"Player {}   {}, Merchant's family   Plays already","Jogador {}   {}, família de mercador   Já está jogando"
+"Player {}   {}, Merchant's family   {}: Travel   {}: Back","Jogador {}   {}, família de comerciante   {}: Viajar   {}: Voltar"
+"Player {}   {}, Merchant's family   Plays already","Jogador {}   {}, família de comerciante   Já está jogando"
 "Player {}   {}, Alchemist's family   {}: Travel   {}: Back","Jogador {}   {}, família de alquimista   {}: Viajar   {}: Voltar"
 "Player {}   {}, Alchemist's family   Plays already","Jogador {}   {}, família de alquimista   Já está jogando"
 "{}, Blacksmith's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de ferreiro   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
@@ -268,14 +268,14 @@ Right Alt,Alt dir.
 "{}, Tailor's family   {}: Travel   {}: Farewell","{}, família de alfaiate   {}: Viajar   {}: Despedida"
 "{}, Farmer's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de agricultor   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
 "{}, Farmer's family   {}: Travel   {}: Farewell","{}, família de agricultor   {}: Viajar   {}: Despedida"
-"{}, Rancher's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de pecuarista   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
-"{}, Rancher's family   {}: Travel   {}: Farewell","{}, família de pecuarista   {}: Viajar   {}: Despedida"
+"{}, Rancher's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de fazendeiro   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Rancher's family   {}: Travel   {}: Farewell","{}, família de fazendeiro   {}: Viajar   {}: Despedida"
 "{}, Miller's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de moleiro   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
 "{}, Miller's family   {}: Travel   {}: Farewell","{}, família de moleiro   {}: Viajar   {}: Despedida"
 "{}, Fisherman's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de pescador   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
 "{}, Fisherman's family   {}: Travel   {}: Farewell","{}, família de pescador   {}: Viajar   {}: Despedida"
-"{}, Merchant's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de mercador   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
-"{}, Merchant's family   {}: Travel   {}: Farewell","{}, família de mercador   {}: Viajar   {}: Despedida"
+"{}, Merchant's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de comerciante   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
+"{}, Merchant's family   {}: Travel   {}: Farewell","{}, família de comerciante   {}: Viajar   {}: Despedida"
 "{}, Alchemist's family   {}: Travel   {}: Farewell   L, R: Page {} of {}","{}, família de alquimista   {}: Viajar   {}: Despedida   L, R: Página {} de {}"
 "{}, Alchemist's family   {}: Travel   {}: Farewell","{}, família de alquimista   {}: Viajar   {}: Despedida"
 Player {}   {}: Create a character   {}: Back,Jogador {}   {}: Criar um personagem   {}: Voltar
@@ -297,7 +297,7 @@ Player {},Jogador {}
 "LEFT, RIGHT: Change   {}: Done","ESQUERDA, DIREITA: Mudar   {}: Pronto"
 Only the caravan's host can change these.   {}: Back,Só o líder da caravana pode mudar isto.   {}: Voltar
 This needs the connection to the server.   {}: Back,Isto precisa da conexão com o servidor.   {}: Voltar
-Begin on the world map.   {}: Options,Comece no mapa-múndi.   {}: Opções
+Begin on the world map.   {}: Options,Comece no mapa do mundo.   {}: Opções
 Go straight to where your friends are.   {}: Options,Vá direto para onde seus amigos estão.   {}: Opções
 {}: Go to your friends   {}: Options   {}: Leave the camp,{}: Ir até os amigos   {}: Opções   {}: Sair do acampamento
 {}: Set out   {}: Options   {}: Leave the camp,{}: Partir   {}: Opções   {}: Sair do acampamento
@@ -315,7 +315,7 @@ Go straight to where your friends are.   {}: Options,Vá direto para onde seus a
 {}: green A   {}: red B   {}: Y   {}: X   {}: Start,{}: A verde   {}: B vermelho   {}: Y   {}: X   {}: Start
 {}: Back,{}: Voltar
 "Your game: v{}, for servers v{}","Seu jogo: v{}, para servidores v{}"
-Your game is too old for v{},Seu jogo é antigo para v{}
+Your game is too old for v{},Jogo antigo demais para v{}
 Still has v{},Ainda tem a v{}
 "Outdated client. This server has version {}, and your game (v{}) is made for servers of version {}. Please update the game.","Jogo desatualizado. Este servidor tem a versão {}, e o seu jogo (v{}) é feito para servidores da versão {}. Atualize o jogo."
 Outdated client. This server needs version {} of the game.,Jogo desatualizado. Este servidor precisa da versão {} do jogo.
